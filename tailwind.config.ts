@@ -128,7 +128,8 @@ export default {
 			backgroundImage: {
 				'gradient-hero': 'var(--gradient-hero)',
 				'gradient-card': 'var(--gradient-card)', 
-				'gradient-accent': 'var(--gradient-accent)'
+				'gradient-accent': 'var(--gradient-accent)',
+				'gradient-white': 'var(--gradient-white)'
 			},
 			boxShadow: {
 				'glow': 'var(--shadow-glow)',

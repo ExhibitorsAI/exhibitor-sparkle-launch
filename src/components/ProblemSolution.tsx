@@ -72,7 +72,7 @@ const ProblemSolution = () => {
                       <span className="text-primary-foreground font-bold text-sm">✓</span>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-foreground mb-2">24-Hour Automation</h4>
+                      <h4 className="font-semibold bg-gradient-white bg-clip-text text-transparent mb-2">24-Hour Automation</h4>
                       <p className="text-muted-foreground">Complete lead enrichment and follow-up in one day</p>
                     </div>
                   </div>
