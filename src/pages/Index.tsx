@@ -1,12 +1,43 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import Navigation from "@/components/Navigation";
+import Hero from "@/components/Hero";
+import ProblemSolution from "@/components/ProblemSolution";
+import ValueProposition from "@/components/ValueProposition";
+import WaitlistForm from "@/components/WaitlistForm";
 
 const Index = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="min-h-screen">
+      <Navigation />
+      
+      <main>
+        <div id="hero">
+          <Hero />
+        </div>
+        
+        <div id="problem">
+          <ProblemSolution />
+        </div>
+        
+        <div id="value">
+          <ValueProposition />
+        </div>
+        
+        <div id="waitlist">
+          <WaitlistForm />
+        </div>
+      </main>
+      
+      {/* Footer */}
+      <footer className="bg-foreground text-background py-8">
+        <div className="container mx-auto px-6 text-center">
+          <div className="text-lg font-semibold mb-2 bg-gradient-accent bg-clip-text text-transparent">
+            Exhibitors.ai
+          </div>
+          <p className="text-sm opacity-80">
+            © 2024 Exhibitors.ai. All rights reserved.
+          </p>
+        </div>
+      </footer>
     </div>
   );
 };
