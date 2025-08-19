@@ -1,6 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import aiAutomation from "@/assets/ai-automation.jpg";
+import dashboardInterface from "@/assets/dashboard-interface.jpg";
 
 const ValueProposition = () => {
   const features = [
@@ -57,8 +57,8 @@ const ValueProposition = () => {
           {/* Main Value Image */}
           <div className="max-w-4xl mx-auto mb-12">
             <img 
-              src={aiAutomation} 
-              alt="AI-powered email automation dashboard" 
+              src={dashboardInterface} 
+              alt="Exhibitors.ai dashboard showing contact list management and email automation" 
               className="w-full h-auto rounded-lg shadow-elegant" 
             />
           </div>
