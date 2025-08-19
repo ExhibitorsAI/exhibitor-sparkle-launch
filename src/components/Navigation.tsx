@@ -14,11 +14,9 @@ const Navigation = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center space-x-2">
-            <img 
-              src="/lovable-uploads/72b286fb-2b8b-41ab-9b33-a1700afa0eb0.png" 
-              alt="Exhibitors.ai logo" 
-              className="h-8 w-auto"
-            />
+            <div className="text-2xl font-bold bg-gradient-hero bg-clip-text text-transparent">
+              Exhibitors.ai
+            </div>
           </div>
 
           {/* Navigation Links */}

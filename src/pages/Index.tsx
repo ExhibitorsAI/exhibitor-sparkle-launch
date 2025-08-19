@@ -30,12 +30,8 @@ const Index = () => {
       {/* Footer */}
       <footer className="bg-foreground text-background py-8">
         <div className="container mx-auto px-6 text-center">
-          <div className="flex justify-center mb-2">
-            <img 
-              src="/lovable-uploads/72b286fb-2b8b-41ab-9b33-a1700afa0eb0.png" 
-              alt="Exhibitors.ai logo" 
-              className="h-6 w-auto"
-            />
+          <div className="text-lg font-semibold mb-2 bg-gradient-accent bg-clip-text text-transparent">
+            Exhibitors.ai
           </div>
           <p className="text-sm opacity-80">
             © 2024 Exhibitors.ai. All rights reserved.
