@@ -40,7 +40,7 @@ const ProblemSolution = () => {
                     </div>
                     <div>
                       <h4 className="font-semibold text-foreground mb-2">Generic Outreach</h4>
-                      <p className="text-muted-foreground">One-size-fits-all emails that get ignored</p>
+                      <p className="text-foreground">One-size-fits-all emails that get ignored</p>
                     </div>
                   </div>
                   
