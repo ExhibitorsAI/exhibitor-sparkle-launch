@@ -21,7 +21,7 @@ const ProblemSolution = () => {
               <h3 className="text-3xl font-bold text-destructive mb-6">Without Exhibitors.ai</h3>
             </div>
             
-            <Card className="bg-gradient-card border-destructive/20">
+            <Card className="bg-gradient-accent border-destructive/20">
               <CardContent className="p-8">
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
@@ -64,7 +64,7 @@ const ProblemSolution = () => {
               <h3 className="text-3xl font-bold text-primary mb-6">With Exhibitors.ai</h3>
             </div>
             
-            <Card className="bg-gradient-accent border-primary/20 shadow-glow">
+            <Card className="bg-gradient-card border-primary/20 shadow-glow">
               <CardContent className="p-8">
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
