@@ -30,7 +30,7 @@ const ProblemSolution = () => {
                     </div>
                     <div>
                       <h4 className="font-semibold text-foreground mb-2">3-5 Week Delay</h4>
-                      <p className="text-muted-foreground/80">Manual research and follow-up process takes forever</p>
+                      <p className="text-muted-foreground">Manual research and follow-up process takes forever</p>
                     </div>
                   </div>
                   
@@ -40,7 +40,7 @@ const ProblemSolution = () => {
                     </div>
                     <div>
                       <h4 className="font-semibold text-foreground mb-2">Generic Outreach</h4>
-                      <p className="text-muted-foreground/80">One-size-fits-all emails that get ignored</p>
+                      <p className="text-muted-foreground">One-size-fits-all emails that get ignored</p>
                     </div>
                   </div>
                   
@@ -50,7 +50,7 @@ const ProblemSolution = () => {
                     </div>
                     <div>
                       <h4 className="font-semibold text-foreground mb-2">Lost Opportunities</h4>
-                      <p className="text-muted-foreground/80">75% of deals go to companies that follow-up first</p>
+                      <p className="text-muted-foreground">75% of deals go to companies that follow-up first</p>
                     </div>
                   </div>
                 </div>
