@@ -30,7 +30,7 @@ const ProblemSolution = () => {
                     </div>
                     <div>
                       <h4 className="font-semibold text-foreground mb-2">3-5 Week Delay</h4>
-                      <p className="text-muted-foreground">Manual research and follow-up process takes forever</p>
+                      <p className="text-foreground">Manual research and follow-up process takes forever</p>
                     </div>
                   </div>
                   
