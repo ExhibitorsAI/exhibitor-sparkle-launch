@@ -50,7 +50,7 @@ const ProblemSolution = () => {
                     </div>
                     <div>
                       <h4 className="font-semibold text-foreground mb-2">Lost Opportunities</h4>
-                      <p className="text-muted-foreground">75% of deals go to companies that follow-up first</p>
+                      <p className="text-foreground">75% of deals go to companies that follow-up first</p>
                     </div>
                   </div>
                 </div>
