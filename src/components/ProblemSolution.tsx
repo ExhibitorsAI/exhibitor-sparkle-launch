@@ -1,14 +1,10 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-
 const ProblemSolution = () => {
-  return (
-    <section className="py-24 bg-background">
+  return <section className="py-24 bg-background">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            The Exhibition Follow-up Problem
-          </h2>
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">The Exhibitor Follow-up Problem</h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Most exhibitors lose deals because follow-up takes weeks, not hours
           </p>
@@ -109,8 +105,6 @@ const ProblemSolution = () => {
           </Button>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default ProblemSolution;
