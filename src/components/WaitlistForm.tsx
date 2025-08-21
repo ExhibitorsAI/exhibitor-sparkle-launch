@@ -1,10 +1,53 @@
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { useToast } from "@/hooks/use-toast";
 
 const WaitlistForm = () => {
+  const [formData, setFormData] = useState({
+    firstName: "",
+    lastName: "",
+    email: "",
+    company: "",
+    showsPerYear: ""
+  });
+  const { toast } = useToast();
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    
+    // Basic validation
+    if (!formData.firstName || !formData.lastName || !formData.email) {
+      toast({
+        title: "Missing Information",
+        description: "Please fill in all required fields.",
+        variant: "destructive"
+      });
+      return;
+    }
+
+    // Success message
+    toast({
+      title: "Welcome to the Waitlist! 🎉",
+      description: "You'll be the first to know when Exhibitors.ai launches.",
+    });
+
+    // Reset form
+    setFormData({
+      firstName: "",
+      lastName: "",
+      email: "",
+      company: "",
+      showsPerYear: ""
+    });
+  };
+
   return (
     <section id="waitlist" className="py-24 bg-background">
       <div className="container mx-auto px-6">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-2xl mx-auto">
           <Card className="bg-gradient-card shadow-glow border-primary/20">
             <CardHeader className="text-center">
               <CardTitle className="text-3xl md:text-4xl font-bold text-foreground mb-4">
@@ -15,18 +58,105 @@ const WaitlistForm = () => {
               </p>
             </CardHeader>
             
-            <CardContent className="p-4">
-              <iframe 
-                width="100%" 
-                height="480px" 
-                src="https://forms.office.com/Pages/ResponsePage.aspx?id=iT0_b4dQE0iDBs1OAI5Ya0rkX4KzkUpDqIg1hc6QNG9UN0lJMk1VQjA4SFNBOTJCNEVSQ1pZU1dGWi4u&embed=true" 
-                frameBorder="0" 
-                marginWidth={0} 
-                marginHeight={0} 
-                style={{border: 'none', maxWidth:'100%', maxHeight:'100vh'}} 
-                allowFullScreen 
-                title="Waitlist Form"
-              />
+            <CardContent className="p-8">
+              <form onSubmit={handleSubmit} className="space-y-6">
+                <div className="grid md:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-sm font-medium text-foreground mb-2">
+                      First Name *
+                    </label>
+                    <Input
+                      type="text"
+                      value={formData.firstName}
+                      onChange={(e) => setFormData({...formData, firstName: e.target.value})}
+                      placeholder="Enter your first name"
+                      required
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-foreground mb-2">
+                      Last Name *
+                    </label>
+                    <Input
+                      type="text"
+                      value={formData.lastName}
+                      onChange={(e) => setFormData({...formData, lastName: e.target.value})}
+                      placeholder="Enter your last name"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium text-foreground mb-2">
+                    Email *
+                  </label>
+                  <Input
+                    type="email"
+                    value={formData.email}
+                    onChange={(e) => setFormData({...formData, email: e.target.value})}
+                    placeholder="you@company.com"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium text-foreground mb-2">
+                    Company
+                  </label>
+                  <Input
+                    type="text"
+                    value={formData.company}
+                    onChange={(e) => setFormData({...formData, company: e.target.value})}
+                    placeholder="Your company name"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-sm font-medium text-foreground mb-2">
+                    How many shows do you exhibit at every year?
+                  </label>
+                  <Select value={formData.showsPerYear} onValueChange={(value) => setFormData({...formData, showsPerYear: value})}>
+                    <SelectTrigger>
+                      <SelectValue placeholder="Select number of shows" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="1-10">1-10</SelectItem>
+                      <SelectItem value="11-50">11-50</SelectItem>
+                      <SelectItem value="50+">50+</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+
+                <Button 
+                  type="submit" 
+                  variant="waitlist" 
+                  size="lg" 
+                  className="w-full text-lg py-6"
+                >
+                  Join Waitlist - Be First to Launch
+                </Button>
+              </form>
+
+              <div className="mt-8 text-center">
+                <div className="text-sm text-muted-foreground mb-4">
+                  Contact Us
+                </div>
+                <div className="space-y-2">
+                  <div className="flex items-center justify-center gap-2">
+                    <span className="text-sm font-medium">📞</span>
+                    <a href="tel:+14158413027" className="text-primary hover:underline">
+                      (415) 841-3027
+                    </a>
+                  </div>
+                  <div className="flex items-center justify-center gap-2">
+                    <span className="text-sm font-medium">✉️</span>
+                    <a href="mailto:sales@exhibitors.ai" className="text-primary hover:underline">
+                      sales@exhibitors.ai
+                    </a>
+                  </div>
+                </div>
+              </div>
             </CardContent>
           </Card>
         </div>
