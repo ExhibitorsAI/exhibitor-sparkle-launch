@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
 
 const WaitlistForm = () => {
   const [formData, setFormData] = useState({
@@ -13,9 +14,10 @@ const WaitlistForm = () => {
     company: "",
     showsPerYear: ""
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     
     // Basic validation
@@ -28,20 +30,58 @@ const WaitlistForm = () => {
       return;
     }
 
-    // Success message
-    toast({
-      title: "Welcome to the Waitlist! 🎉",
-      description: "You'll be the first to know when Exhibitors.ai launches.",
-    });
+    setIsSubmitting(true);
 
-    // Reset form
-    setFormData({
-      firstName: "",
-      lastName: "",
-      email: "",
-      company: "",
-      showsPerYear: ""
-    });
+    try {
+      const { error } = await supabase
+        .from('waitlist_submissions')
+        .insert({
+          first_name: formData.firstName,
+          last_name: formData.lastName,
+          email: formData.email,
+          company: formData.company || null,
+          shows_per_year: formData.showsPerYear || null
+        });
+
+      if (error) {
+        // Handle duplicate email case
+        if (error.code === '23505' && error.message.includes('email')) {
+          toast({
+            title: "Already Registered",
+            description: "This email is already on our waitlist. You'll be notified when we launch!",
+            variant: "destructive"
+          });
+          return;
+        }
+        
+        throw error;
+      }
+
+      // Success message
+      toast({
+        title: "Welcome to the Waitlist! 🎉",
+        description: "You'll be the first to know when Exhibitors.ai launches.",
+      });
+
+      // Reset form
+      setFormData({
+        firstName: "",
+        lastName: "",
+        email: "",
+        company: "",
+        showsPerYear: ""
+      });
+
+    } catch (error) {
+      console.error('Submission error:', error);
+      toast({
+        title: "Submission Failed",
+        description: "Something went wrong. Please try again or contact us directly.",
+        variant: "destructive"
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -133,8 +173,9 @@ const WaitlistForm = () => {
                   variant="waitlist" 
                   size="lg" 
                   className="w-full text-lg py-6"
+                  disabled={isSubmitting}
                 >
-                  Join Waitlist - Be First to Launch
+                  {isSubmitting ? "Joining..." : "Join Waitlist - Be First to Launch"}
                 </Button>
               </form>
 
