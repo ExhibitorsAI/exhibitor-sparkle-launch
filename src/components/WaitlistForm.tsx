@@ -4,7 +4,6 @@ import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import { supabase } from "@/integrations/supabase/client";
 
 const WaitlistForm = () => {
   const [formData, setFormData] = useState({
@@ -16,6 +15,11 @@ const WaitlistForm = () => {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
+
+  // TODO: Replace this URL with your Microsoft Forms submission URL
+  // To get this URL: Create a form at forms.office.com, go to Share > Get a link to fill out your form > Copy the link
+  // Then replace "YOUR_MICROSOFT_FORMS_URL" with that link
+  const MICROSOFT_FORMS_URL = "YOUR_MICROSOFT_FORMS_URL";
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -30,33 +34,36 @@ const WaitlistForm = () => {
       return;
     }
 
+    // Check if Microsoft Forms URL is configured
+    if (MICROSOFT_FORMS_URL === "YOUR_MICROSOFT_FORMS_URL") {
+      toast({
+        title: "Configuration Needed",
+        description: "Please configure your Microsoft Forms URL in the code.",
+        variant: "destructive"
+      });
+      return;
+    }
+
     setIsSubmitting(true);
 
     try {
-      const { error } = await supabase
-        .from('waitlist_submissions')
-        .insert({
-          first_name: formData.firstName,
-          last_name: formData.lastName,
-          email: formData.email,
-          company: formData.company || null,
-          shows_per_year: formData.showsPerYear || null
-        });
+      // Create form data for Microsoft Forms
+      const formDataToSubmit = new FormData();
+      formDataToSubmit.append('firstName', formData.firstName);
+      formDataToSubmit.append('lastName', formData.lastName);
+      formDataToSubmit.append('email', formData.email);
+      formDataToSubmit.append('company', formData.company || '');
+      formDataToSubmit.append('showsPerYear', formData.showsPerYear || '');
 
-      if (error) {
-        // Handle duplicate email case
-        if (error.code === '23505' && error.message.includes('email')) {
-          toast({
-            title: "Already Registered",
-            description: "This email is already on our waitlist. You'll be notified when we launch!",
-            variant: "destructive"
-          });
-          return;
-        }
-        
-        throw error;
-      }
+      const response = await fetch(MICROSOFT_FORMS_URL, {
+        method: 'POST',
+        body: formDataToSubmit,
+        mode: 'no-cors' // Microsoft Forms requires this
+      });
 
+      // With no-cors mode, we can't check the response status
+      // So we assume success if no error was thrown
+      
       // Success message
       toast({
         title: "Welcome to the Waitlist! 🎉",
