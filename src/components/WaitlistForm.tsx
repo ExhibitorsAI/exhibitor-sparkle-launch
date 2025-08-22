@@ -19,7 +19,7 @@ const WaitlistForm = () => {
   // TODO: Replace this URL with your Microsoft Forms submission URL
   // To get this URL: Create a form at forms.office.com, go to Share > Get a link to fill out your form > Copy the link
   // Then replace "YOUR_MICROSOFT_FORMS_URL" with that link
-  const MICROSOFT_FORMS_URL = "YOUR_MICROSOFT_FORMS_URL";
+  const MICROSOFT_FORMS_URL = "https://forms.office.com/r/8p2RCmq6nG";
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -29,16 +29,6 @@ const WaitlistForm = () => {
       toast({
         title: "Missing Information",
         description: "Please fill in all required fields.",
-        variant: "destructive"
-      });
-      return;
-    }
-
-    // Check if Microsoft Forms URL is configured
-    if (MICROSOFT_FORMS_URL === "YOUR_MICROSOFT_FORMS_URL") {
-      toast({
-        title: "Configuration Needed",
-        description: "Please configure your Microsoft Forms URL in the code.",
         variant: "destructive"
       });
       return;
