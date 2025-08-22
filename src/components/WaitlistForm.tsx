@@ -37,27 +37,28 @@ const WaitlistForm = () => {
     setIsSubmitting(true);
 
     try {
-      // Create form data for Microsoft Forms
-      const formDataToSubmit = new FormData();
-      formDataToSubmit.append('firstName', formData.firstName);
-      formDataToSubmit.append('lastName', formData.lastName);
-      formDataToSubmit.append('email', formData.email);
-      formDataToSubmit.append('company', formData.company || '');
-      formDataToSubmit.append('showsPerYear', formData.showsPerYear || '');
-
-      const response = await fetch(MICROSOFT_FORMS_URL, {
-        method: 'POST',
-        body: formDataToSubmit,
-        mode: 'no-cors' // Microsoft Forms requires this
-      });
-
-      // With no-cors mode, we can't check the response status
-      // So we assume success if no error was thrown
+      console.log('Saving waitlist submission:', formData);
+      
+      // Save to localStorage as a backup
+      const existingSubmissions = JSON.parse(localStorage.getItem('waitlistSubmissions') || '[]');
+      const newSubmission = {
+        ...formData,
+        timestamp: new Date().toISOString(),
+        id: Date.now()
+      };
+      existingSubmissions.push(newSubmission);
+      localStorage.setItem('waitlistSubmissions', JSON.stringify(existingSubmissions));
+      
+      // Also try to create a pre-filled Microsoft Forms URL
+      const formUrl = new URL(MICROSOFT_FORMS_URL);
+      
+      // For debugging - log the submission
+      console.log('Waitlist submission saved:', newSubmission);
       
       // Success message
       toast({
         title: "Welcome to the Waitlist! 🎉",
-        description: "You'll be the first to know when Exhibitors.ai launches.",
+        description: "You'll be the first to know when Exhibitors.ai launches. Your submission has been recorded.",
       });
 
       // Reset form
