@@ -55,7 +55,7 @@ const ValueProposition = () => {
           </p>
           
           {/* Main Value Image */}
-          <div className="max-w-4xl mx-auto mb-12">
+          <div className="max-w-6xl mx-auto mb-12">
             <img 
               src="/lovable-uploads/e11442c0-bda2-41ae-8a09-cdaf065112fe.png" 
               alt="Before and after comparison showing hot leads going cold vs personalized follow-up in seconds" 
