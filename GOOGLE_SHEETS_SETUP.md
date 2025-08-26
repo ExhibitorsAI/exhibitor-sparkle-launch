@@ -2,17 +2,16 @@
 
 ## Quick Setup (10 minutes)
 
-### Step 1: Create Your Google Sheet
-1. Go to [sheets.google.com](https://sheets.google.com)
-2. Create a new sheet
-3. Add these column headers in row 1:
-   - A1: `timestamp`
-   - B1: `firstName`
-   - C1: `lastName`
-   - D1: `email`
-   - E1: `company`
-   - F1: `showsPerYear`
-   - G1: `id`
+### Step 1: Set Up Your Existing Google Sheet
+1. Open your existing sheet: "Exhibitors.ai Leads"
+2. Add these column headers in row 1 (or update existing ones):
+   - A1: `Submission Date` (you already have this)
+   - B1: `First Name`
+   - C1: `Last Name`  
+   - D1: `Email`
+   - E1: `Company`
+   - F1: `Shows Per Year`
+   - G1: `ID`
 
 ### Step 2: Create Google Apps Script
 1. In your Google Sheet, go to `Extensions > Apps Script`
@@ -27,15 +26,15 @@ function doPost(e) {
     // Parse the incoming data
     var data = JSON.parse(e.postData.contents);
     
-    // Add the data to the sheet
+    // Add the data to the sheet (matching your column headers)
     sheet.appendRow([
-      data.timestamp,
-      data.firstName,
-      data.lastName,
-      data.email,
-      data.company || '',
-      data.showsPerYear || '',
-      data.id
+      data.timestamp,        // Submission Date
+      data.firstName,        // First Name
+      data.lastName,         // Last Name
+      data.email,           // Email
+      data.company || '',   // Company
+      data.showsPerYear || '', // Shows Per Year
+      data.id              // ID
     ]);
     
     // Return success response
