@@ -16,10 +16,9 @@ const WaitlistForm = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
 
-  // TODO: Replace this URL with your Microsoft Forms submission URL
-  // To get this URL: Create a form at forms.office.com, go to Share > Get a link to fill out your form > Copy the link
-  // Then replace "YOUR_MICROSOFT_FORMS_URL" with that link
-  const MICROSOFT_FORMS_URL = "https://forms.office.com/r/8p2RCmq6nG";
+  // TODO: Replace this URL with your Google Apps Script web app URL
+  // Instructions for setup are in GOOGLE_SHEETS_SETUP.md
+  const GOOGLE_SHEETS_URL = "YOUR_GOOGLE_APPS_SCRIPT_URL";
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -39,21 +38,37 @@ const WaitlistForm = () => {
     try {
       console.log('Saving waitlist submission:', formData);
       
-      // Save to localStorage as a backup
-      const existingSubmissions = JSON.parse(localStorage.getItem('waitlistSubmissions') || '[]');
-      const newSubmission = {
+      // Prepare submission data
+      const submissionData = {
         ...formData,
         timestamp: new Date().toISOString(),
         id: Date.now()
       };
-      existingSubmissions.push(newSubmission);
+
+      // Try to send to Google Sheets
+      if (GOOGLE_SHEETS_URL && GOOGLE_SHEETS_URL !== "YOUR_GOOGLE_APPS_SCRIPT_URL") {
+        try {
+          await fetch(GOOGLE_SHEETS_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(submissionData)
+          });
+          console.log('Data sent to Google Sheets');
+        } catch (sheetError) {
+          console.error('Failed to send to Google Sheets:', sheetError);
+        }
+      }
+      
+      // Save to localStorage as backup
+      const existingSubmissions = JSON.parse(localStorage.getItem('waitlistSubmissions') || '[]');
+      existingSubmissions.push(submissionData);
       localStorage.setItem('waitlistSubmissions', JSON.stringify(existingSubmissions));
       
-      // Also try to create a pre-filled Microsoft Forms URL
-      const formUrl = new URL(MICROSOFT_FORMS_URL);
-      
       // For debugging - log the submission
-      console.log('Waitlist submission saved:', newSubmission);
+      console.log('Waitlist submission saved:', submissionData);
       
       // Success message
       toast({
