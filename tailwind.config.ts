@@ -132,7 +132,7 @@ export default {
 				'fade-in': 'fade-in 0.6s ease-out',
 				'slide-up': 'slide-up 0.8s ease-out',
 				'glow-pulse': 'glow-pulse 2s ease-in-out infinite',
-				'wiggle': 'wiggle 0.2s ease-in-out infinite'
+				'wiggle': 'wiggle 1s ease-in-out 5s infinite'
 			},
 			backgroundImage: {
 				'gradient-hero': 'var(--gradient-hero)',
