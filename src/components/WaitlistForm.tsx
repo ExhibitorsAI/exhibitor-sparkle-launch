@@ -18,7 +18,7 @@ const WaitlistForm = () => {
 
   // TODO: Replace this URL with your Google Apps Script web app URL
   // Instructions for setup are in GOOGLE_SHEETS_SETUP.md
-  const GOOGLE_SHEETS_URL = "YOUR_GOOGLE_APPS_SCRIPT_URL";
+  const GOOGLE_SHEETS_URL = "https://script.google.com/macros/s/AKfycbyjVgdGt-JAMYPXgR0eNFFsb5Y7v-qUjHwgTuPUECGq4ShB2Pa66oEg8RKPKifFB74WkA/exec";
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -46,7 +46,7 @@ const WaitlistForm = () => {
       };
 
       // Try to send to Google Sheets
-      if (GOOGLE_SHEETS_URL && GOOGLE_SHEETS_URL !== "YOUR_GOOGLE_APPS_SCRIPT_URL") {
+      if (GOOGLE_SHEETS_URL) {
         try {
           await fetch(GOOGLE_SHEETS_URL, {
             method: 'POST',
