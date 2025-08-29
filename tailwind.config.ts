@@ -118,11 +118,26 @@ export default {
 					}
 				},
 				'wiggle': {
-					'0%, 100%': {
+					'0%': {
 						transform: 'rotate(-3deg)'
 					},
-					'50%': {
+					'5.5%': {
 						transform: 'rotate(3deg)'
+					},
+					'11%': {
+						transform: 'rotate(-3deg)'
+					},
+					'11.1%, 66.6%': {
+						transform: 'rotate(0deg)'
+					},
+					'66.7%': {
+						transform: 'rotate(-3deg)'
+					},
+					'72.2%': {
+						transform: 'rotate(3deg)'
+					},
+					'77.7%, 100%': {
+						transform: 'rotate(0deg)'
 					}
 				}
 			},
@@ -132,7 +147,7 @@ export default {
 				'fade-in': 'fade-in 0.6s ease-out',
 				'slide-up': 'slide-up 0.8s ease-out',
 				'glow-pulse': 'glow-pulse 2s ease-in-out infinite',
-				'wiggle': 'wiggle 1s ease-in-out 5s infinite'
+				'wiggle': 'wiggle 9s ease-in-out infinite'
 			},
 			backgroundImage: {
 				'gradient-hero': 'var(--gradient-hero)',
