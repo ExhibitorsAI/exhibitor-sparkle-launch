@@ -1,16 +1,10 @@
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-exhibition.jpg";
-
 const Hero = () => {
-  return (
-    <section className="relative min-h-screen flex items-center justify-center bg-gradient-hero overflow-hidden">
+  return <section className="relative min-h-screen flex items-center justify-center bg-gradient-hero overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
-        <img 
-          src={heroImage} 
-          alt="Modern exhibition hall with networking professionals" 
-          className="w-full h-full object-cover opacity-20" 
-        />
+        <img src={heroImage} alt="Modern exhibition hall with networking professionals" className="w-full h-full object-cover opacity-20" />
         <div className="absolute inset-0 bg-gradient-hero opacity-90"></div>
       </div>
       
@@ -31,9 +25,7 @@ const Hero = () => {
             </span>
           </h1>
           
-          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed">
-            Engage every lead instantly—by automating research and personalized emails, the moment a show ends.
-          </p>
+          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed">Engage every lead instantly—by automating follow-up emails, the moment a show ends.</p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-slide-up">
             <Button variant="waitlist" size="lg" className="text-lg px-8 py-6">
@@ -52,8 +44,6 @@ const Hero = () => {
           <div className="w-1 h-3 bg-primary-foreground/50 rounded-full mt-2 animate-glow-pulse"></div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Hero;
