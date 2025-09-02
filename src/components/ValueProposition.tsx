@@ -33,7 +33,7 @@ const ValueProposition = () => {
     description: "75% of deals go to the company that follows-up first",
     icon: "🏆"
   }];
-  return <section className="py-24 bg-gradient-card">
+  return <section className="pt-8 pb-24 bg-gradient-card">
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
