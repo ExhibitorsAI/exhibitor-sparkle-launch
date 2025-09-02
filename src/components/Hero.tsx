@@ -28,7 +28,12 @@ const Hero = () => {
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed">Create personalized follow-up emails for all your trade show leads—in seconds.</p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-slide-up">
-            <Button variant="waitlist" size="lg" className="text-lg px-8 py-6">
+            <Button 
+              variant="waitlist" 
+              size="lg" 
+              className="text-lg px-8 py-6"
+              onClick={() => document.getElementById('waitlist')?.scrollIntoView({ behavior: 'smooth' })}
+            >
               Join Waitlist
             </Button>
             <p className="text-primary-foreground/80 text-sm">

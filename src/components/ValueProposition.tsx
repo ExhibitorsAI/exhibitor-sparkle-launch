@@ -89,7 +89,12 @@ const ValueProposition = () => {
             </div>
           </div>
           
-          <Button variant="waitlist" size="lg" className="text-lg px-12 py-6">
+          <Button 
+            variant="waitlist" 
+            size="lg" 
+            className="text-lg px-12 py-6"
+            onClick={() => document.getElementById('waitlist')?.scrollIntoView({ behavior: 'smooth' })}
+          >
             Join the Waitlist Today
           </Button>
         </div>

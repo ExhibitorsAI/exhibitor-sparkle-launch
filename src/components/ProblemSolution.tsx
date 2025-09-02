@@ -98,7 +98,12 @@ const ProblemSolution = () => {
 
         {/* CTA */}
         <div className="text-center">
-          <Button variant="cta" size="lg" className="text-lg px-8 py-6">
+          <Button 
+            variant="cta" 
+            size="lg" 
+            className="text-lg px-8 py-6"
+            onClick={() => document.getElementById('waitlist')?.scrollIntoView({ behavior: 'smooth' })}
+          >
             Transform Your Follow-up Process
           </Button>
         </div>
