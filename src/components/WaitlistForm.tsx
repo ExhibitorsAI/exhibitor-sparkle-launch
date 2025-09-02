@@ -188,7 +188,7 @@ const WaitlistForm = () => {
                   className="w-full text-lg py-6"
                   disabled={isSubmitting}
                 >
-                  {isSubmitting ? "Joining..." : "Join Waitlist - Be First to Launch"}
+                  {isSubmitting ? "Joining..." : "Join Waitlist"}
                 </Button>
               </form>
 
