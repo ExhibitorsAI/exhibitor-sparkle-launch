@@ -98,6 +98,90 @@ const ValueProposition = () => {
             Join the Waitlist Today
           </Button>
         </div>
+
+        {/* Services Section */}
+        <div className="mt-20">
+          <div className="text-center mb-12">
+            <h3 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
+              Our Services
+            </h3>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+              Complete AI-powered solutions for modern exhibitors
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {/* AI Follow-up */}
+            <Card className="bg-card hover:shadow-glow transition-all duration-300 transform hover:scale-105 border-primary/10">
+              <CardHeader className="text-center">
+                <div className="text-4xl mb-4">🤖</div>
+                <CardTitle className="text-xl font-bold text-foreground mb-2">
+                  AI Follow-up
+                </CardTitle>
+                <div className="text-sm font-semibold text-primary bg-secondary px-3 py-1 rounded-full inline-block">
+                  Core Service
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground text-center">
+                  Automatically generate hyper-personalized follow-up emails for every lead within 24 hours. 
+                  AI analyzes prospect data and creates compelling outreach that converts.
+                </p>
+              </CardContent>
+            </Card>
+
+            {/* Universal Lead Capture */}
+            <Card className="bg-card hover:shadow-glow transition-all duration-300 transform hover:scale-105 border-primary/10 relative">
+              <div className="absolute -top-3 -right-3 bg-accent text-accent-foreground px-3 py-1 rounded-full text-sm font-semibold shadow-lg z-10">
+                Coming Soon
+              </div>
+              <CardHeader className="text-center">
+                <div className="text-4xl mb-4">📋</div>
+                <CardTitle className="text-xl font-bold text-foreground mb-2">
+                  Universal Lead Capture
+                </CardTitle>
+                <div className="text-sm font-semibold text-muted-foreground bg-muted px-3 py-1 rounded-full inline-block">
+                  Next Release
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground text-center">
+                  Capture any business card, badge, or nametag instantly with AI-powered recognition. 
+                  No more manual data entry or lost leads.
+                </p>
+              </CardContent>
+            </Card>
+
+            {/* Additional AI Services */}
+            <Card className="bg-card hover:shadow-glow transition-all duration-300 transform hover:scale-105 border-primary/10">
+              <CardHeader className="text-center">
+                <div className="text-4xl mb-4">⚡</div>
+                <CardTitle className="text-xl font-bold text-foreground mb-2">
+                  Additional AI Services
+                </CardTitle>
+                <div className="text-sm font-semibold text-primary bg-secondary px-3 py-1 rounded-full inline-block">
+                  Enhanced Suite
+                </div>
+              </CardHeader>
+              <CardContent>
+                <div className="text-muted-foreground text-center space-y-2">
+                  <div className="flex items-center justify-center gap-2">
+                    <span className="w-2 h-2 bg-primary rounded-full"></span>
+                    <span>AI Contact Enrichment</span>
+                  </div>
+                  <div className="flex items-center justify-center gap-2">
+                    <span className="w-2 h-2 bg-primary rounded-full"></span>
+                    <span>AI Lead Suggestion</span>
+                  </div>
+                  <div className="flex items-center justify-center gap-2">
+                    <span className="w-2 h-2 bg-primary rounded-full"></span>
+                    <span>AI Research & Insights</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
       </div>
     </section>;
 };
