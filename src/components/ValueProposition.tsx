@@ -164,6 +164,10 @@ const ValueProposition = () => {
                 <div className="text-muted-foreground text-center space-y-2">
                   <div className="flex items-center justify-center gap-2">
                     <span className="w-2 h-2 bg-primary rounded-full"></span>
+                    <span>Trade Show Pre-Engagement</span>
+                  </div>
+                  <div className="flex items-center justify-center gap-2">
+                    <span className="w-2 h-2 bg-primary rounded-full"></span>
                     <span>AI Contact Enrichment</span>
                   </div>
                   <div className="flex items-center justify-center gap-2">
