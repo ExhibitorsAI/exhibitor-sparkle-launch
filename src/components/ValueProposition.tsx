@@ -89,12 +89,9 @@ const ValueProposition = () => {
             </div>
           </div>
           
-          <Button 
-            variant="waitlist" 
-            size="lg" 
-            className="text-lg px-12 py-6"
-            onClick={() => document.getElementById('waitlist')?.scrollIntoView({ behavior: 'smooth' })}
-          >
+          <Button variant="waitlist" size="lg" className="text-lg px-12 py-6" onClick={() => document.getElementById('waitlist')?.scrollIntoView({
+          behavior: 'smooth'
+        })}>
             Join the Waitlist Today
           </Button>
         </div>
@@ -114,7 +111,7 @@ const ValueProposition = () => {
             {/* AI Follow-up */}
             <Card className="bg-card hover:shadow-glow transition-all duration-300 transform hover:scale-105 border-primary/10">
               <CardHeader className="text-center">
-                <div className="text-4xl mb-4">🤖</div>
+                <div className="text-4xl mb-4">⚡️</div>
                 <CardTitle className="text-xl font-bold text-foreground mb-2">
                   AI Follow-up
                 </CardTitle>
@@ -136,7 +133,7 @@ const ValueProposition = () => {
                 Coming Soon
               </div>
               <CardHeader className="text-center">
-                <div className="text-4xl mb-4">📋</div>
+                <div className="text-4xl mb-4">📱</div>
                 <CardTitle className="text-xl font-bold text-foreground mb-2">
                   Universal Lead Capture
                 </CardTitle>
@@ -155,7 +152,7 @@ const ValueProposition = () => {
             {/* Additional AI Services */}
             <Card className="bg-card hover:shadow-glow transition-all duration-300 transform hover:scale-105 border-primary/10">
               <CardHeader className="text-center">
-                <div className="text-4xl mb-4">⚡</div>
+                <div className="text-4xl mb-4">❤️</div>
                 <CardTitle className="text-xl font-bold text-foreground mb-2">
                   Additional AI Services
                 </CardTitle>
