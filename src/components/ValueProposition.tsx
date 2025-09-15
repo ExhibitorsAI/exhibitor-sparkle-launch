@@ -112,9 +112,7 @@ const ValueProposition = () => {
             <Card className="bg-card hover:shadow-glow transition-all duration-300 transform hover:scale-105 border-primary/10">
               <CardHeader className="text-center">
                 <div className="text-4xl mb-4">⚡️</div>
-                <CardTitle className="text-xl font-bold text-foreground mb-2">
-                  AI Follow-up
-                </CardTitle>
+                <CardTitle className="text-xl font-bold text-foreground mb-2">AI Exhibitor Engagement</CardTitle>
                 <div className="text-sm font-semibold text-primary bg-secondary px-3 py-1 rounded-full inline-block">
                   Core Service
                 </div>
