@@ -1,7 +1,51 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { Carousel, CarouselContent, CarouselItem } from "@/components/ui/carousel";
+import hyattLogo from "@/assets/logos/hyatt-logo.jpg";
+import visitIndyLogo from "@/assets/logos/visit-indy-logo.png";
+import clarityLogo from "@/assets/logos/clarity-logo.png";
+import ineventLogo from "@/assets/logos/inevent-logo.png";
 const ProblemSolution = () => {
-  return <section className="py-24 bg-background">
+  const clientLogos = [
+    { src: hyattLogo, alt: "Hyatt Hotels", name: "Hyatt" },
+    { src: visitIndyLogo, alt: "Visit Indy", name: "Visit Indy" },
+    { src: clarityLogo, alt: "Clarity", name: "Clarity" },
+    { src: ineventLogo, alt: "InEvent", name: "InEvent" }
+  ];
+
+  return <>
+    {/* Working With Section */}
+    <section className="py-16 bg-muted/20">
+      <div className="container mx-auto px-6">
+        <div className="text-center mb-12">
+          <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-8">Working with:</h2>
+          <Carousel
+            opts={{
+              align: "center",
+              loop: true,
+            }}
+            className="w-full max-w-5xl mx-auto"
+          >
+            <CarouselContent className="-ml-2 md:-ml-4">
+              {clientLogos.map((logo, index) => (
+                <CarouselItem key={index} className="pl-2 md:pl-4 basis-1/2 md:basis-1/4">
+                  <div className="flex items-center justify-center p-6 h-24">
+                    <img
+                      src={logo.src}
+                      alt={logo.alt}
+                      className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300 grayscale hover:grayscale-0"
+                    />
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+          </Carousel>
+        </div>
+      </div>
+    </section>
+
+    {/* Problem Section */}
+    <section className="py-24 bg-background">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">The Exhibitor Follow-up Problem</h2>
@@ -108,6 +152,7 @@ const ProblemSolution = () => {
           </Button>
         </div>
       </div>
-    </section>;
+    </section>
+  </>;
 };
 export default ProblemSolution;
