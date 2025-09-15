@@ -1,17 +1,30 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Carousel, CarouselContent, CarouselItem } from "@/components/ui/carousel";
+import { Carousel, CarouselContent, CarouselItem, CarouselApi } from "@/components/ui/carousel";
+import { useEffect, useState } from "react";
 import hyattLogo from "@/assets/logos/hyatt-logo.jpg";
 import visitIndyLogo from "@/assets/logos/visit-indy-logo.png";
 import clarityLogo from "@/assets/logos/clarity-logo.png";
 import ineventLogo from "@/assets/logos/inevent-logo.png";
 const ProblemSolution = () => {
+  const [api, setApi] = useState<CarouselApi>();
+
   const clientLogos = [
     { src: hyattLogo, alt: "Hyatt Hotels", name: "Hyatt" },
     { src: visitIndyLogo, alt: "Visit Indy", name: "Visit Indy" },
     { src: clarityLogo, alt: "Clarity", name: "Clarity" },
     { src: ineventLogo, alt: "InEvent", name: "InEvent" }
   ];
+
+  useEffect(() => {
+    if (!api) return;
+
+    const interval = setInterval(() => {
+      api.scrollNext();
+    }, 3000);
+
+    return () => clearInterval(interval);
+  }, [api]);
 
   return <>
     {/* Working With Section */}
@@ -20,6 +33,7 @@ const ProblemSolution = () => {
         <div className="text-center mb-12">
           <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-8">Working with:</h2>
           <Carousel
+            setApi={setApi}
             opts={{
               align: "center",
               loop: true,
@@ -29,11 +43,11 @@ const ProblemSolution = () => {
             <CarouselContent className="-ml-2 md:-ml-4">
               {clientLogos.map((logo, index) => (
                 <CarouselItem key={index} className="pl-2 md:pl-4 basis-1/2 md:basis-1/4">
-                  <div className="flex items-center justify-center p-6 h-24">
+                  <div className="flex items-center justify-center p-6 h-32">
                     <img
                       src={logo.src}
                       alt={logo.alt}
-                      className="max-h-16 max-w-full object-contain opacity-70 hover:opacity-100 transition-opacity duration-300 grayscale hover:grayscale-0"
+                      className="max-h-24 max-w-full object-contain opacity-90 hover:opacity-100 transition-opacity duration-300"
                     />
                   </div>
                 </CarouselItem>
