@@ -125,28 +125,6 @@ const ValueProposition = () => {
               </CardContent>
             </Card>
 
-            {/* Universal Lead Capture */}
-            <Card className="bg-card hover:shadow-glow transition-all duration-300 transform hover:scale-105 border-primary/10 relative">
-              <div className="absolute -top-3 -right-3 bg-accent text-accent-foreground px-3 py-1 rounded-full text-sm font-semibold shadow-lg z-10">
-                Coming Soon
-              </div>
-              <CardHeader className="text-center">
-                <div className="text-4xl mb-4">📱</div>
-                <CardTitle className="text-xl font-bold text-foreground mb-2">
-                  Universal Lead Capture
-                </CardTitle>
-                <div className="text-sm font-semibold text-muted-foreground bg-muted px-3 py-1 rounded-full inline-block">
-                  Next Release
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground text-center">
-                  Capture any business card, badge, or nametag instantly with AI-powered recognition. 
-                  No more manual data entry or lost leads.
-                </p>
-              </CardContent>
-            </Card>
-
             {/* Additional AI Services */}
             <Card className="bg-card hover:shadow-glow transition-all duration-300 transform hover:scale-105 border-primary/10">
               <CardHeader className="text-center">
@@ -177,6 +155,28 @@ const ValueProposition = () => {
                     <span>AI Research & Insights</span>
                   </div>
                 </div>
+              </CardContent>
+            </Card>
+
+            {/* Universal Lead Capture */}
+            <Card className="bg-card hover:shadow-glow transition-all duration-300 transform hover:scale-105 border-primary/10 relative">
+              <div className="absolute -top-3 -right-3 bg-accent text-accent-foreground px-3 py-1 rounded-full text-sm font-semibold shadow-lg z-10">
+                Coming Soon
+              </div>
+              <CardHeader className="text-center">
+                <div className="text-4xl mb-4">📱</div>
+                <CardTitle className="text-xl font-bold text-foreground mb-2">
+                  Universal Lead Capture
+                </CardTitle>
+                <div className="text-sm font-semibold text-muted-foreground bg-muted px-3 py-1 rounded-full inline-block">
+                  Next Release
+                </div>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground text-center">
+                  Capture any business card, badge, or nametag instantly with AI-powered recognition. 
+                  No more manual data entry or lost leads.
+                </p>
               </CardContent>
             </Card>
           </div>
