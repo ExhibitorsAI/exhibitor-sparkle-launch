@@ -4,6 +4,9 @@ import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
+import { waitlistSchema } from "@/lib/validations";
+import { z } from "zod";
 
 const WaitlistForm = () => {
   const [formData, setFormData] = useState({
@@ -16,64 +19,44 @@ const WaitlistForm = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
 
-  // TODO: Replace this URL with your Google Apps Script web app URL
-  // Instructions for setup are in GOOGLE_SHEETS_SETUP.md
-  const GOOGLE_SHEETS_URL = "https://script.google.com/macros/s/AKfycbyjVgdGt-JAMYPXgR0eNFFsb5Y7v-qUjHwgTuPUECGq4ShB2Pa66oEg8RKPKifFB74WkA/exec";
-
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     
-    // Basic validation
-    if (!formData.firstName || !formData.lastName || !formData.email) {
-      toast({
-        title: "Missing Information",
-        description: "Please fill in all required fields.",
-        variant: "destructive"
-      });
-      return;
+    // Validate input with Zod
+    try {
+      waitlistSchema.parse(formData);
+    } catch (error) {
+      if (error instanceof z.ZodError) {
+        toast({
+          title: "Validation Error",
+          description: error.errors[0].message,
+          variant: "destructive"
+        });
+        return;
+      }
     }
 
     setIsSubmitting(true);
 
     try {
-      console.log('Saving waitlist submission:', formData);
-      
-      // Prepare submission data
-      const submissionData = {
-        ...formData,
-        timestamp: new Date().toISOString(),
-        id: Date.now()
-      };
+      // Insert directly into Supabase
+      const { error } = await supabase
+        .from("waitlist_submissions")
+        .insert({
+          first_name: formData.firstName.trim(),
+          last_name: formData.lastName.trim(),
+          email: formData.email.trim().toLowerCase(),
+          company: formData.company?.trim() || null,
+          shows_per_year: formData.showsPerYear || null,
+        });
 
-      // Try to send to Google Sheets
-      if (GOOGLE_SHEETS_URL) {
-        try {
-          await fetch(GOOGLE_SHEETS_URL, {
-            method: 'POST',
-            mode: 'no-cors',
-            headers: {
-              'Content-Type': 'application/json',
-            },
-            body: JSON.stringify(submissionData)
-          });
-          console.log('Data sent to Google Sheets');
-        } catch (sheetError) {
-          console.error('Failed to send to Google Sheets:', sheetError);
-        }
+      if (error) {
+        throw error;
       }
       
-      // Save to localStorage as backup
-      const existingSubmissions = JSON.parse(localStorage.getItem('waitlistSubmissions') || '[]');
-      existingSubmissions.push(submissionData);
-      localStorage.setItem('waitlistSubmissions', JSON.stringify(existingSubmissions));
-      
-      // For debugging - log the submission
-      console.log('Waitlist submission saved:', submissionData);
-      
-      // Success message
       toast({
         title: "Welcome to the Waitlist! 🎉",
-        description: "You'll be the first to know when Exhibitors.ai launches. Your submission has been recorded.",
+        description: "You'll be the first to know when Exhibitors.ai launches.",
       });
 
       // Reset form
@@ -86,7 +69,6 @@ const WaitlistForm = () => {
       });
 
     } catch (error) {
-      console.error('Submission error:', error);
       toast({
         title: "Submission Failed",
         description: "Something went wrong. Please try again or contact us directly.",
