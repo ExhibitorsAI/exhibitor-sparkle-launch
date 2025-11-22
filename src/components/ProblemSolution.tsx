@@ -2,6 +2,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Carousel, CarouselContent, CarouselItem, CarouselApi } from "@/components/ui/carousel";
 import { useEffect, useState } from "react";
+import { Clock, AlertCircle, TrendingDown, Zap, Users, TrendingUp } from "lucide-react";
 import hyattLogo from "@/assets/logos/hyatt-logo.jpg";
 import visitIndyLogo from "@/assets/logos/visit-indy-logo.png";
 import clarityLogo from "@/assets/logos/clarity-logo.png";
@@ -73,35 +74,35 @@ const ProblemSolution = () => {
               <h3 className="text-3xl font-bold text-destructive mb-6">Status Quo for Exhibitors</h3>
             </div>
             
-            <Card className="bg-card border-border">
+            <Card className="bg-card border-destructive/30">
               <CardContent className="p-8">
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 bg-muted rounded-lg flex items-center justify-center flex-shrink-0">
-                      <span className="text-muted-foreground font-bold text-lg">×</span>
+                    <div className="w-12 h-12 bg-destructive/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <Clock className="w-6 h-6 text-destructive" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-foreground mb-2">3-5 Week Follow-up</h4>
+                      <h4 className="font-bold text-foreground mb-2 text-lg">3-5 Week Follow-up</h4>
                       <p className="text-muted-foreground">Manual research and email writing creates massive delays</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 bg-muted rounded-lg flex items-center justify-center flex-shrink-0">
-                      <span className="text-muted-foreground font-bold text-lg">×</span>
+                    <div className="w-12 h-12 bg-destructive/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <AlertCircle className="w-6 h-6 text-destructive" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-foreground mb-2">Generic Messages</h4>
+                      <h4 className="font-bold text-foreground mb-2 text-lg">Generic Messages</h4>
                       <p className="text-muted-foreground">One-size-fits-all emails get ignored and deleted</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 bg-muted rounded-lg flex items-center justify-center flex-shrink-0">
-                      <span className="text-muted-foreground font-bold text-lg">×</span>
+                    <div className="w-12 h-12 bg-destructive/10 rounded-full flex items-center justify-center flex-shrink-0">
+                      <TrendingDown className="w-6 h-6 text-destructive" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-foreground mb-2">Lost Sales Opportunities</h4>
+                      <h4 className="font-bold text-foreground mb-2 text-lg">Lost Sales Opportunities</h4>
                       <p className="text-muted-foreground">Potential revenue is wasted when leads aren't captured efficiently</p>
                     </div>
                   </div>
@@ -116,35 +117,35 @@ const ProblemSolution = () => {
               <h3 className="text-3xl font-bold text-primary mb-6">Exhibitors.ai Solutions</h3>
             </div>
             
-            <Card className="bg-gradient-card border-primary/20 shadow-glow">
+            <Card className="bg-gradient-card border-primary/30">
               <CardContent className="p-8">
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
-                      <span className="text-primary-foreground font-bold text-lg">✓</span>
+                    <div className="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center flex-shrink-0">
+                      <Zap className="w-6 h-6 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-foreground mb-2">24-Hour Follow-up</h4>
+                      <h4 className="font-bold text-foreground mb-2 text-lg">24-Hour Follow-up</h4>
                       <p className="text-muted-foreground">AI automatically enriches leads and generates personalized emails</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
-                      <span className="text-primary-foreground font-bold text-lg">✓</span>
+                    <div className="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center flex-shrink-0">
+                      <Users className="w-6 h-6 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-foreground mb-2">Hyper-Personalization</h4>
+                      <h4 className="font-bold text-foreground mb-2 text-lg">Hyper-Personalization</h4>
                       <p className="text-muted-foreground">AI crafts unique emails based on role, grade level, and interests</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start gap-4">
-                    <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
-                      <span className="text-primary-foreground font-bold text-lg">✓</span>
+                    <div className="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center flex-shrink-0">
+                      <TrendingUp className="w-6 h-6 text-primary" />
                     </div>
                     <div>
-                      <h4 className="font-bold text-foreground mb-2">Increase Sales Opportunities</h4>
+                      <h4 className="font-bold text-foreground mb-2 text-lg">Increase Sales Opportunities</h4>
                       <p className="text-muted-foreground">Hot and cold leads are engaged before competitors do</p>
                     </div>
                   </div>
