@@ -70,7 +70,7 @@ const ProblemSolution = () => {
           {/* Problem Side */}
           <div className="space-y-8">
             <div className="text-center md:text-left">
-              <h3 className="text-3xl font-bold text-destructive mb-6">Without Exhibitors.ai</h3>
+              <h3 className="text-3xl font-bold text-destructive mb-6">Status Quo for Exhibitors</h3>
             </div>
             
             <Card className="bg-gradient-accent border-destructive/20">
@@ -113,7 +113,7 @@ const ProblemSolution = () => {
           {/* Solution Side */}
           <div className="space-y-8">
             <div className="text-center md:text-left">
-              <h3 className="text-3xl font-bold text-primary mb-6">With Exhibitors.ai</h3>
+              <h3 className="text-3xl font-bold text-primary mb-6">Exhibitors.ai Solutions</h3>
             </div>
             
             <Card className="bg-gradient-card border-primary/20 shadow-glow">
