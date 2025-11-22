@@ -73,36 +73,36 @@ const ProblemSolution = () => {
               <h3 className="text-3xl font-bold text-destructive mb-6">Status Quo for Exhibitors</h3>
             </div>
             
-            <Card className="bg-gradient-accent border-destructive/20">
+            <Card className="bg-card border-border">
               <CardContent className="p-8">
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
-                    <div className="w-8 h-8 bg-destructive rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                      <span className="text-destructive-foreground font-bold text-sm">×</span>
+                    <div className="w-10 h-10 bg-muted rounded-lg flex items-center justify-center flex-shrink-0">
+                      <span className="text-muted-foreground font-bold text-lg">×</span>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-foreground mb-2">3-5 Week Delay</h4>
-                      <p className="text-foreground">Manual research and follow-up process takes forever</p>
+                      <h4 className="font-bold text-foreground mb-2">3-5 Week Follow-up</h4>
+                      <p className="text-muted-foreground">Manual research and email writing creates massive delays</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start gap-4">
-                    <div className="w-8 h-8 bg-destructive rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                      <span className="text-destructive-foreground font-bold text-sm">×</span>
+                    <div className="w-10 h-10 bg-muted rounded-lg flex items-center justify-center flex-shrink-0">
+                      <span className="text-muted-foreground font-bold text-lg">×</span>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-foreground mb-2">Generic Outreach</h4>
-                      <p className="text-foreground">One-size-fits-all emails that get ignored</p>
+                      <h4 className="font-bold text-foreground mb-2">Generic Messages</h4>
+                      <p className="text-muted-foreground">One-size-fits-all emails get ignored and deleted</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start gap-4">
-                    <div className="w-8 h-8 bg-destructive rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                      <span className="text-destructive-foreground font-bold text-sm">×</span>
+                    <div className="w-10 h-10 bg-muted rounded-lg flex items-center justify-center flex-shrink-0">
+                      <span className="text-muted-foreground font-bold text-lg">×</span>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-foreground mb-2">Lost Opportunities</h4>
-                      <p className="text-foreground">75% of deals go to companies that follow-up first</p>
+                      <h4 className="font-bold text-foreground mb-2">Lost Sales Opportunities</h4>
+                      <p className="text-muted-foreground">Potential revenue is wasted when leads aren't captured efficiently</p>
                     </div>
                   </div>
                 </div>
@@ -120,32 +120,32 @@ const ProblemSolution = () => {
               <CardContent className="p-8">
                 <div className="space-y-6">
                   <div className="flex items-start gap-4">
-                    <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                      <span className="text-primary-foreground font-bold text-sm">✓</span>
+                    <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                      <span className="text-primary-foreground font-bold text-lg">✓</span>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-foreground mb-2">24-Hour Automation</h4>
-                      <p className="text-muted-foreground">Complete lead enrichment and follow-up in one day</p>
+                      <h4 className="font-bold text-foreground mb-2">24-Hour Follow-up</h4>
+                      <p className="text-muted-foreground">AI automatically enriches leads and generates personalized emails</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start gap-4">
-                    <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                      <span className="text-primary-foreground font-bold text-sm">✓</span>
+                    <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                      <span className="text-primary-foreground font-bold text-lg">✓</span>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-foreground mb-2">Hyper-Personalized</h4>
-                      <p className="text-muted-foreground">AI-crafted emails tailored to each prospect's business</p>
+                      <h4 className="font-bold text-foreground mb-2">Hyper-Personalization</h4>
+                      <p className="text-muted-foreground">AI crafts unique emails based on role, grade level, and interests</p>
                     </div>
                   </div>
                   
                   <div className="flex items-start gap-4">
-                    <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center flex-shrink-0 mt-1">
-                      <span className="text-primary-foreground font-bold text-sm">✓</span>
+                    <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                      <span className="text-primary-foreground font-bold text-lg">✓</span>
                     </div>
                     <div>
-                      <h4 className="font-semibold text-foreground mb-2">Immediate ROI</h4>
-                      <p className="text-muted-foreground">Be first to follow-up and win more deals</p>
+                      <h4 className="font-bold text-foreground mb-2">Increase Sales Opportunities</h4>
+                      <p className="text-muted-foreground">Hot and cold leads are engaged before competitors do</p>
                     </div>
                   </div>
                 </div>
