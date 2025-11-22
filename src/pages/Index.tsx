@@ -1,6 +1,6 @@
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
-import ProblemSolution from "@/components/ProblemSolution";
+import ProblemsAndSolutions from "@/components/ProblemsAndSolutions";
 import ValueProposition from "@/components/ValueProposition";
 import WaitlistForm from "@/components/WaitlistForm";
 
@@ -15,7 +15,7 @@ const Index = () => {
         </div>
         
         <div id="problem">
-          <ProblemSolution />
+          <ProblemsAndSolutions />
         </div>
         
         <div id="value">
