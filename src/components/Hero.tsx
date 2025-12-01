@@ -4,7 +4,7 @@ const Hero = () => {
   return <section className="relative min-h-screen flex items-center justify-center bg-gradient-hero overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
-        <img src={heroImage} alt="Modern exhibition hall with networking professionals" className="w-full h-full object-cover object-top opacity-50" />
+        <img src={heroImage} alt="Modern exhibition hall with networking professionals" className="w-full h-full object-cover object-[center_30%] opacity-50" />
         <div className="absolute inset-0 bg-gradient-hero opacity-70"></div>
       </div>
       
