@@ -1,7 +1,5 @@
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-exhibition.jpg";
-
-// Force rebuild - expo hall image updated
 const Hero = () => {
   return <section className="relative min-h-screen flex items-center justify-center bg-gradient-hero overflow-hidden">
       {/* Background Image with Overlay */}
