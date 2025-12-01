@@ -20,7 +20,7 @@ const Testimonial = () => {
               <p className="text-lg text-muted-foreground mb-4">
                 Melanie Lucero
               </p>
-              <p className="text-sm text-muted-foreground mb-6">Director of Sales Optimization, Bally's Corporation</p>
+              <p className="text-sm text-muted-foreground mb-6">"A Game Changer"</p>
               <img src={ballysLogo} alt="Bally's Corporation" className="h-12 mx-auto md:mx-0 object-contain" />
             </div>
           </div>
