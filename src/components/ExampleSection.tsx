@@ -6,24 +6,21 @@ import { Card } from "@/components/ui/card";
 const ExampleSection = () => {
   const leads = [
     {
-      name: "Christine Weaver",
-      email: "cweaver@sample.edu",
-      district: "Sample School District",
-      title: "Technology Director",
+      name: "Jennifer Martinez",
+      email: "j.martinez@apple.com",
+      notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
       badge: { text: "Hot Lead", color: "bg-red-500" }
     },
     {
-      name: "John Martinez",
-      email: "jmartinez@example.edu",
-      district: "Example District",
-      title: "IT Manager",
+      name: "Michael Chen",
+      email: "m.chen@techcorp.com",
+      notes: "No notes captured",
       badge: { text: "Cold Lead", color: "bg-gray-400" }
     },
     {
       name: "Sarah Johnson",
-      email: "sjohnson@demo.edu",
-      district: "Demo County Schools",
-      title: "CTO",
+      email: "s.johnson@startup.io",
+      notes: "Interested in nurture campaigns for Q1 launch. Wants demo next week.",
       badge: { text: "Marketing Funnel", color: "bg-blue-500" }
     }
   ];
@@ -49,65 +46,69 @@ const ExampleSection = () => {
         <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
           {/* Lead Capture Table */}
           <Card className="p-6">
-            <h3 className="text-xl font-bold mb-4 text-foreground">Lead Capture</h3>
-            <div className="space-y-3">
-              {leads.map((lead, index) => (
-                <div key={index} className="flex items-start gap-3 p-4 bg-muted/50 rounded-lg">
-                  <Checkbox className="mt-1" />
-                  <div className="flex-1 min-w-0">
-                    <div className="font-semibold text-foreground">{lead.name}</div>
-                    <div className="text-sm text-muted-foreground truncate">{lead.email}</div>
-                    <div className="text-sm text-muted-foreground">{lead.district}</div>
-                    <div className="text-sm text-muted-foreground">{lead.title}</div>
-                    <Badge className={`${lead.badge.color} text-white mt-2`}>
-                      {lead.badge.text}
-                    </Badge>
-                  </div>
-                </div>
-              ))}
+            <h3 className="text-xl font-bold mb-4 text-foreground">Leads Captured at Event</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full">
+                <thead>
+                  <tr className="border-b border-border">
+                    <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Lead Type</th>
+                    <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Name</th>
+                    <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Email</th>
+                    <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Notes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {leads.map((lead, index) => (
+                    <tr key={index} className="border-b border-border/50">
+                      <td className="py-4 px-2">
+                        <Badge className={`${lead.badge.color} text-white`}>
+                          {lead.badge.text}
+                        </Badge>
+                      </td>
+                      <td className="py-4 px-2 text-sm text-foreground">{lead.name}</td>
+                      <td className="py-4 px-2 text-sm text-foreground">{lead.email}</td>
+                      <td className="py-4 px-2 text-sm text-muted-foreground">{lead.notes}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </Card>
 
           {/* AI-Generated Email */}
           <Card className="p-6">
-            <div className="flex items-center gap-2 mb-4">
-              <Mail className="w-5 h-5 text-purple-600" />
-              <h3 className="text-xl font-bold text-foreground">AI-generated email</h3>
-            </div>
-            <div className="bg-muted/50 rounded-lg p-4 space-y-3">
+            <div className="bg-muted/50 rounded-lg p-4 space-y-4">
               <div>
-                <span className="text-sm text-muted-foreground">To:</span>
-                <span className="ml-2 text-foreground font-medium">cweaver@sample.edu</span>
+                <span className="text-sm font-semibold text-foreground">To:</span>
+                <span className="ml-2 text-foreground">j.martinez@apple.com</span>
               </div>
               <div>
-                <span className="text-sm text-muted-foreground">Subject:</span>
-                <span className="ml-2 text-foreground font-medium">
-                  Great meeting you at the EdTech Conference!
-                </span>
+                <span className="text-sm font-semibold text-foreground">Subject:</span>
+                <span className="ml-2 text-foreground">Streamline Your WWDC 2026 Event Planning</span>
               </div>
-              <div className="border-t border-border pt-3">
+              <div className="border-t border-border pt-4">
                 <p className="text-sm text-foreground leading-relaxed">
-                  Hi Christine,
+                  Hi Jennifer,
                   <br /><br />
-                  It was great connecting with you at the EdTech Conference yesterday! I enjoyed learning about Sample School District's technology initiatives.
+                  Great meeting you at the expo yesterday! You mentioned you're planning WWDC 2026 with 6,000+ attendees and need a better way to handle lead capture and personalized follow-up.
                   <br /><br />
-                  Based on our conversation about improving student engagement, I think our platform could be a great fit for your district's needs.
+                  That's what Exhibitors.ai automates - fast lead collection, instant enrichment, and tailored outreach your partners will love.
                   <br /><br />
-                  Would you be available for a quick 15-minute call next week to discuss how we can help?
+                  Does this cover everything you need? Let's discuss on a follow-up call next Monday at 11am.
                   <br /><br />
-                  Best regards,<br />
-                  [Your Name]
+                  Best,<br />
+                  Your Event Solutions Team
                 </p>
               </div>
-              <Badge className="bg-red-500 text-white">Hot Lead</Badge>
+              <div className="border-t border-border pt-4">
+                <p className="text-sm text-muted-foreground italic">
+                  ✨ Every email is uniquely crafted using AI to reference specific details from your booth conversations
+                </p>
+              </div>
             </div>
           </Card>
         </div>
 
-        {/* Disclaimer */}
-        <p className="text-center text-sm text-muted-foreground mt-8 italic">
-          Disclaimer: this is an AI-generated email that has not been reviewed or approved by the prospect
-        </p>
       </div>
     </section>
   );
