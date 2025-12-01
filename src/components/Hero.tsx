@@ -34,17 +34,13 @@ const Hero = () => {
             .
           </h1>
           
-          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-12 max-w-4xl mx-auto leading-relaxed">
-            Automatically generate personalized sales emails for every single trade show lead in seconds. AI-Powered to follow-up with leads faster than anyone.
-          </p>
+          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-12 max-w-4xl mx-auto leading-relaxed">Turns every booth conversation into a personalized email—in seconds.</p>
         </div>
       </div>
 
       {/* Pink CTA Banner */}
       <div className="absolute bottom-0 left-0 right-0 z-20 bg-gradient-to-r from-pink-500 to-pink-600 py-4">
-        <p className="text-center text-white font-semibold text-lg px-6">
-          Trade shows leads move fast. Exhibitors.ai follows-up faster.
-        </p>
+        
       </div>
 
       {/* Scroll Indicator */}
