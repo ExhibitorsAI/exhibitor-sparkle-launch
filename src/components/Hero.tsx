@@ -25,7 +25,7 @@ const Hero = () => {
             .
             <br />
             Exhibitors.ai{" "}
-            <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-200 to-purple-300 bg-clip-text text-transparent">
               follows-up
             </span>{" "}
             <span className="bg-gradient-to-r from-pink-400 to-pink-600 bg-clip-text text-transparent">
