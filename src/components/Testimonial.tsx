@@ -1,20 +1,14 @@
 import { Quote } from "lucide-react";
 import melaniePhoto from "@/assets/melanie-lucero.jpg";
 import ballysLogo from "@/assets/logos/ballys-logo.png";
-
 const Testimonial = () => {
-  return (
-    <section className="py-20 bg-background">
+  return <section className="py-20 bg-background">
       <div className="container mx-auto px-6">
         <div className="max-w-4xl mx-auto bg-card border border-border rounded-2xl p-12 shadow-lg">
           <div className="flex flex-col md:flex-row items-center gap-8">
             {/* Photo */}
             <div className="flex-shrink-0">
-              <img 
-                src={melaniePhoto} 
-                alt="Melanie Lucero" 
-                className="w-32 h-32 rounded-full object-cover border-4 border-purple-light"
-              />
+              <img src={melaniePhoto} alt="Melanie Lucero" className="w-32 h-32 rounded-full object-cover border-4 border-purple-light" />
             </div>
             
             {/* Content */}
@@ -26,20 +20,12 @@ const Testimonial = () => {
               <p className="text-lg text-muted-foreground mb-4">
                 Melanie Lucero
               </p>
-              <p className="text-sm text-muted-foreground mb-6">
-                Vice President Trade Shows, Bally's Corporation
-              </p>
-              <img 
-                src={ballysLogo} 
-                alt="Bally's Corporation" 
-                className="h-12 mx-auto md:mx-0 object-contain"
-              />
+              <p className="text-sm text-muted-foreground mb-6">Director of Sales Optimization, Bally's Corporation</p>
+              <img src={ballysLogo} alt="Bally's Corporation" className="h-12 mx-auto md:mx-0 object-contain" />
             </div>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Testimonial;
