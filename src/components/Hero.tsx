@@ -11,7 +11,8 @@ const Hero = () => {
       {/* Animated Background Elements */}
       <div className="absolute inset-0 z-10">
         <div className="absolute top-20 right-20 w-64 h-64 bg-blue-500 rounded-full opacity-20 animate-glow-pulse blur-3xl"></div>
-        <div className="absolute top-32 right-40 w-64 h-64 bg-pink-500 rounded-full opacity-10 animate-glow-pulse delay-1000 blur-3xl"></div>
+        <div className="absolute top-32 right-10 w-64 h-64 bg-pink-500 rounded-full opacity-10 animate-glow-pulse delay-1000 blur-3xl"></div>
+        <div className="absolute top-24 right-32 w-48 h-48 bg-pink-400 rounded-full opacity-8 animate-glow-pulse delay-500 blur-3xl"></div>
       </div>
 
       {/* Content */}
