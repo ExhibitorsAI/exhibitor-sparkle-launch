@@ -14,13 +14,13 @@ const ExampleSection = () => {
     {
       name: "Michael Chen",
       email: "m.chen@techcorp.com",
-      notes: "No notes captured",
+      notes: "",
       badge: { text: "Cold Lead", color: "bg-gray-400" }
     },
     {
       name: "Sarah Johnson",
       email: "s.johnson@startup.io",
-      notes: "No notes captured",
+      notes: "",
       badge: { text: "Marketing Funnel", color: "bg-blue-500" }
     }
   ];
