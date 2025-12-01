@@ -2,11 +2,11 @@ import { Card, CardContent } from "@/components/ui/card";
 import { TrendingDown, AlertCircle, Clock, Users, Zap, TrendingUp } from "lucide-react";
 
 const ProblemsAndSolutions = () => {
-  return <section className="py-20 px-6 bg-card">
+  return <section id="problem" className="py-20 px-6 bg-background">
       <div className="container max-w-6xl mx-auto space-y-12">
         <div className="text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-2">
-              Turn 1 Exhibitor into 100
+              Immediate engagement with prospects
           </h2>
           
         </div>
@@ -15,19 +15,21 @@ const ProblemsAndSolutions = () => {
           {/* Headers */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="text-center">
-              <h3 className="text-2xl font-bold text-destructive">Status Quo for Exhibitors</h3>
+              <h3 className="text-2xl font-bold text-red-600">Current State for Exhibitors</h3>
             </div>
             <div className="text-center">
-              <h3 className="text-2xl font-bold text-primary">Exhibitors.ai Solutions</h3>
+              <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Using EXHIBITORS.AI platform</h3>
             </div>
           </div>
 
           {/* Row 1 */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <Card className="border-destructive/30 bg-destructive/5">
+            <Card className="border-2 border-red-200 bg-red-50">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
-                  <Clock className="w-6 h-6 text-destructive flex-shrink-0 mt-1" />
+                  <div className="p-2 bg-white rounded-lg border-2 border-red-400">
+                    <Clock className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
+                  </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">3-5 Week Follow-up</h4>
                     <p className="text-muted-foreground text-sm">
@@ -38,10 +40,12 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
 
-            <Card className="border-primary/30 bg-primary/5">
+            <Card className="border-2 border-blue-200 bg-blue-50">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
-                  <Zap className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
+                  <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
+                    <Zap className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                  </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">24-Hour Follow-up</h4>
                     <p className="text-muted-foreground text-sm">
@@ -55,10 +59,12 @@ const ProblemsAndSolutions = () => {
 
           {/* Row 2 */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <Card className="border-destructive/30 bg-destructive/5">
+            <Card className="border-2 border-red-200 bg-red-50">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
-                  <AlertCircle className="w-6 h-6 text-destructive flex-shrink-0 mt-1" />
+                  <div className="p-2 bg-white rounded-lg border-2 border-red-400">
+                    <AlertCircle className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
+                  </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Generic Messages</h4>
                     <p className="text-muted-foreground text-sm">
@@ -69,10 +75,12 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
 
-            <Card className="border-primary/30 bg-primary/5">
+            <Card className="border-2 border-blue-200 bg-blue-50">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
-                  <Users className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
+                  <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
+                    <Users className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                  </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Hyper-Personalization</h4>
                     <p className="text-muted-foreground text-sm">
@@ -86,10 +94,12 @@ const ProblemsAndSolutions = () => {
 
           {/* Row 3 */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <Card className="border-destructive/30 bg-destructive/5">
+            <Card className="border-2 border-red-200 bg-red-50">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
-                  <TrendingDown className="w-6 h-6 text-destructive flex-shrink-0 mt-1" />
+                  <div className="p-2 bg-white rounded-lg border-2 border-red-400">
+                    <TrendingDown className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
+                  </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Lost Sales Opportunities</h4>
                     <p className="text-muted-foreground text-sm">
@@ -100,10 +110,12 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
 
-            <Card className="border-primary/30 bg-primary/5">
+            <Card className="border-2 border-blue-200 bg-blue-50">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
-                  <TrendingUp className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
+                  <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
+                    <TrendingUp className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                  </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Increase Sales Opportunities</h4>
                     <p className="text-muted-foreground text-sm">

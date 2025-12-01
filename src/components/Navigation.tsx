@@ -8,6 +8,10 @@ const Navigation = () => {
     }
   };
 
+  const handleJoinBeta = () => {
+    window.open('https://5j5ywgl6e54.typeform.com/to/C9LUHQ2t', '_blank');
+  };
+
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
       <div className="container mx-auto px-6 py-4">
@@ -34,17 +38,23 @@ const Navigation = () => {
               Solutions
             </button>
             <button 
-              onClick={() => scrollToSection('value')}
+              onClick={() => scrollToSection('examples')}
               className="text-foreground hover:text-primary transition-colors"
             >
-              The Value
+              Examples
+            </button>
+            <button 
+              onClick={() => scrollToSection('pricing')}
+              className="text-foreground hover:text-primary transition-colors"
+            >
+              Pricing
             </button>
             <Button 
               variant="hero" 
               size="sm"
-              onClick={() => scrollToSection('waitlist')}
+              onClick={handleJoinBeta}
             >
-              Sign Up & Contact
+              Join Beta
             </Button>
           </div>
 
@@ -53,9 +63,9 @@ const Navigation = () => {
             <Button 
               variant="hero" 
               size="sm"
-              onClick={() => scrollToSection('waitlist')}
+              onClick={handleJoinBeta}
             >
-              Join Waitlist
+              Join Beta
             </Button>
           </div>
         </div>
