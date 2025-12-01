@@ -10,32 +10,41 @@ const Hero = () => {
       
       {/* Animated Background Elements */}
       <div className="absolute inset-0 z-10">
-        <div className="absolute top-20 left-20 w-32 h-32 bg-purple-light rounded-full opacity-20 animate-glow-pulse"></div>
-        <div className="absolute bottom-32 right-32 w-24 h-24 bg-accent rounded-full opacity-30 animate-glow-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/4 w-16 h-16 bg-purple-blue rounded-full opacity-25 animate-glow-pulse delay-500"></div>
+        <div className="absolute top-20 right-20 w-64 h-64 bg-blue-500 rounded-full opacity-20 animate-glow-pulse blur-3xl"></div>
+        <div className="absolute bottom-20 left-20 w-80 h-80 bg-pink-500 rounded-full opacity-20 animate-glow-pulse delay-1000 blur-3xl"></div>
       </div>
 
       {/* Content */}
       <div className="relative z-20 text-center max-w-6xl mx-auto px-6">
         <div className="animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-bold text-primary-foreground mb-6 leading-tight">
-            Exhibitor Follow-up
-            <span className="block bg-gradient-accent bg-clip-text text-transparent animate-glow-pulse">
-              Automated
+            Trade shows leads move{" "}
+            <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+              fast
             </span>
+            .
+            <br />
+            Exhibitors.ai{" "}
+            <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+              follows-up
+            </span>{" "}
+            <span className="bg-gradient-to-r from-pink-400 to-pink-600 bg-clip-text text-transparent">
+              faster
+            </span>
+            .
           </h1>
           
-          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed">Create personalized follow-up emails for all your trade show leads—in seconds.</p>
-          
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-slide-up">
-            <Button variant="waitlist" size="lg" className="text-lg px-8 py-6" onClick={() => document.getElementById('waitlist')?.scrollIntoView({
-            behavior: 'smooth'
-          })}>
-              Join Waitlist
-            </Button>
-            
-          </div>
+          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-12 max-w-4xl mx-auto leading-relaxed">
+            Automatically generate personalized sales emails for every single trade show lead in seconds. AI-Powered to follow-up with leads faster than anyone.
+          </p>
         </div>
+      </div>
+
+      {/* Pink CTA Banner */}
+      <div className="absolute bottom-0 left-0 right-0 z-20 bg-gradient-to-r from-pink-500 to-pink-600 py-4">
+        <p className="text-center text-white font-semibold text-lg px-6">
+          Trade shows leads move fast. Exhibitors.ai follows-up faster.
+        </p>
       </div>
 
       {/* Scroll Indicator */}
