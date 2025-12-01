@@ -20,7 +20,7 @@ const ExampleSection = () => {
     {
       name: "Sarah Johnson",
       email: "s.johnson@startup.io",
-      notes: "Interested in nurture campaigns for Q1 launch. Wants demo next week.",
+      notes: "No notes captured",
       badge: { text: "Marketing Funnel", color: "bg-blue-500" }
     }
   ];
