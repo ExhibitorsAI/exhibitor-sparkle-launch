@@ -17,9 +17,7 @@ const Testimonial = () => {
               <h3 className="text-3xl font-bold text-foreground mb-4">
                 A Game Changer
               </h3>
-              <p className="text-lg text-muted-foreground mb-4">
-                Melanie Lucero
-              </p>
+              <p className="text-lg text-muted-foreground mb-4">Melanie Lucero</p>
               <p className="text-sm text-muted-foreground mb-6">"A Game Changer"</p>
               <img src={ballysLogo} alt="Bally's Corporation" className="h-12 mx-auto md:mx-0 object-contain" />
             </div>
