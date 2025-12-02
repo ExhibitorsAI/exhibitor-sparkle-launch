@@ -81,7 +81,7 @@ const ProblemsAndSolutions = () => {
                     <Users className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">Hyper-Personalization</h4>
+                    <h4 className="font-semibold text-foreground mb-2">Personalized Emails in Seconds</h4>
                     <p className="text-muted-foreground text-sm">
                       AI crafts unique emails based on role, grade level, and interests
                     </p>
