@@ -17,7 +17,7 @@ const ProblemsAndSolutions = () => {
               <h3 className="text-2xl font-bold text-red-600">Your Process Today</h3>
             </div>
             <div className="text-center">
-              <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Exhibitors.ai Solution</h3>
+              <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">1-Hour Solution</h3>
             </div>
           </div>
 
@@ -96,7 +96,7 @@ const ProblemsAndSolutions = () => {
                     <TrendingDown className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">3-5 Week Workload</h4>
+                    <h4 className="font-semibold text-foreground mb-2">3-5 Week Manual Workload</h4>
                     <p className="text-muted-foreground text-sm">Manual sorting, chasing notes, and writing emails drags down your whole team, costing ROI</p>
                   </div>
                 </div>
