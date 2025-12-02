@@ -96,8 +96,8 @@ const ProblemsAndSolutions = () => {
                     <TrendingDown className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">4+ People for Weeks</h4>
-                    <p className="text-muted-foreground text-sm">Manual follow-up requires multiple coordinators, sales reps, and managers</p>
+                    <h4 className="font-semibold text-foreground mb-2">Team-Sized Workload</h4>
+                    <p className="text-muted-foreground text-sm">Traditional post-show follow-up drains coordinators, managers, and reps for weeks</p>
                   </div>
                 </div>
               </CardContent>
