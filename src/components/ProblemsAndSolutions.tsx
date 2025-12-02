@@ -1,6 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { TrendingDown, AlertCircle, Clock, Users, Zap, TrendingUp } from "lucide-react";
-
 const ProblemsAndSolutions = () => {
   return <section id="problem" className="py-20 px-6 bg-background">
       <div className="container max-w-6xl mx-auto space-y-12">
@@ -31,7 +30,7 @@ const ProblemsAndSolutions = () => {
                     <Clock className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">3-5 Days to Process Leads</h4>
+                    <h4 className="font-semibold text-foreground mb-2">1-3 Days to Process Leads</h4>
                     <p className="text-muted-foreground text-sm">
                       Sorting leads in Excel, prioritizing, assigning reps, and researching companies takes days
                     </p>
@@ -130,5 +129,4 @@ const ProblemsAndSolutions = () => {
       </div>
     </section>;
 };
-
 export default ProblemsAndSolutions;
