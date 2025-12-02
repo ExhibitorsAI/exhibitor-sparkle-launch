@@ -110,7 +110,7 @@ const ProblemsAndSolutions = () => {
                     <TrendingUp className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">1 Person in 1 Day</h4>
+                    <h4 className="font-semibold text-foreground mb-2">Simple Automation</h4>
                     <p className="text-muted-foreground text-sm">Cut costs—one person handles what used to take an entire team</p>
                   </div>
                 </div>
