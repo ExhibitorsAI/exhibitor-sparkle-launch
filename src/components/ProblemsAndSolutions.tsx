@@ -65,9 +65,9 @@ const ProblemsAndSolutions = () => {
                     <AlertCircle className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">Generic Messages</h4>
+                    <h4 className="font-semibold text-foreground mb-2">2-3 Weeks to Write Emails</h4>
                     <p className="text-muted-foreground text-sm">
-                      One-size-fits-all emails get ignored and deleted
+                      Writing personalized emails based on booth notes and lead priority takes weeks
                     </p>
                   </div>
                 </div>
