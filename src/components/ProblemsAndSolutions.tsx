@@ -1,5 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { TrendingDown, AlertCircle, Clock, Users, Zap, TrendingUp } from "lucide-react";
+import { Mail, Sparkles, Table, CheckCircle, Users, Bot } from "lucide-react";
 const ProblemsAndSolutions = () => {
   return <section id="problem" className="py-20 px-6 bg-background">
       <div className="container max-w-6xl mx-auto space-y-12">
@@ -27,7 +27,7 @@ const ProblemsAndSolutions = () => {
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white rounded-lg border-2 border-red-400">
-                    <AlertCircle className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
+                    <Mail className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">2-3 Weeks to Write Emails</h4>
@@ -41,7 +41,7 @@ const ProblemsAndSolutions = () => {
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
-                    <Users className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                    <Sparkles className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Personalized Emails in Seconds</h4>
@@ -58,7 +58,7 @@ const ProblemsAndSolutions = () => {
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white rounded-lg border-2 border-red-400">
-                    <Clock className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
+                    <Table className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">1-3 Days to Process Leads</h4>
@@ -74,7 +74,7 @@ const ProblemsAndSolutions = () => {
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
-                    <Zap className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                    <CheckCircle className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Zero Spreadsheet Work</h4>
@@ -93,7 +93,7 @@ const ProblemsAndSolutions = () => {
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white rounded-lg border-2 border-red-400">
-                    <TrendingDown className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
+                    <Users className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">3-5 Week Manual Workload</h4>
@@ -107,7 +107,7 @@ const ProblemsAndSolutions = () => {
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
-                    <TrendingUp className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                    <Bot className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Simple Automation</h4>
