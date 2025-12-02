@@ -46,7 +46,7 @@ const ProblemsAndSolutions = () => {
                     <Zap className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">5-Minute Lead Management</h4>
+                    <h4 className="font-semibold text-foreground mb-2">Zero Spreadsheet Work</h4>
                     <p className="text-muted-foreground text-sm">
                       AI immediately enriches, prioritizes, and researches leads
                     </p>
