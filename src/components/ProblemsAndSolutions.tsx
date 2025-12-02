@@ -47,9 +47,7 @@ const ProblemsAndSolutions = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Personalized Emails in Seconds</h4>
-                    <p className="text-muted-foreground text-sm">
-                      AI crafts unique emails based on role, grade level, and interests
-                    </p>
+                    <p className="text-muted-foreground text-sm">AI crafts sales-tailored emails based on notes, company, role, and interests</p>
                   </div>
                 </div>
               </CardContent>
@@ -115,7 +113,7 @@ const ProblemsAndSolutions = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Same-Day Outreach Wins</h4>
-                    <p className="text-muted-foreground text-sm">Reach hot, warm, and cold leads first with instant, sales-tailored messages with clear CTAs</p>
+                    <p className="text-muted-foreground text-sm">Reach hot, warm, and cold leads first with instant, sales tailored messages with clear CTAs</p>
                   </div>
                 </div>
               </CardContent>
