@@ -96,8 +96,8 @@ const ProblemsAndSolutions = () => {
                     <TrendingDown className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">1-3 Months to Get Responses</h4>
-                    <p className="text-muted-foreground text-sm">Your prospects have already received hundreds of sales emails from the trade show, delaying ROI</p>
+                    <h4 className="font-semibold text-foreground mb-2">3-5 Weeks & 4+ Team Members</h4>
+                    <p className="text-muted-foreground text-sm">Manual follow-up requires multiple coordinators, sales reps, and managers over weeks</p>
                   </div>
                 </div>
               </CardContent>
@@ -110,8 +110,8 @@ const ProblemsAndSolutions = () => {
                     <TrendingUp className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">Same-Day Outreach Wins</h4>
-                    <p className="text-muted-foreground text-sm">Reach hot, warm, and cold leads first with instant, sales tailored messages with clear CTAs</p>
+                    <h4 className="font-semibold text-foreground mb-2">1 Day & 1 Person</h4>
+                    <p className="text-muted-foreground text-sm">Cut follow-up costs dramatically—one person handles what used to take a whole team</p>
                   </div>
                 </div>
               </CardContent>
