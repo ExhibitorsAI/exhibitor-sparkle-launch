@@ -27,41 +27,6 @@ const ProblemsAndSolutions = () => {
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white rounded-lg border-2 border-red-400">
-                    <Clock className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-2">1-3 Days to Process Leads</h4>
-                    <p className="text-muted-foreground text-sm">
-                      Sorting leads in Excel, prioritizing, assigning reps, and researching companies takes days
-                    </p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-
-            <Card className="border-2 border-blue-200 bg-blue-50">
-              <CardContent className="p-6">
-                <div className="flex items-start gap-3">
-                  <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
-                    <Zap className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground mb-2">Zero Spreadsheet Work</h4>
-                    <p className="text-muted-foreground text-sm">
-                      AI immediately enriches, prioritizes, and researches leads
-                    </p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-
-          {/* Row 2 */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <Card className="border-2 border-red-200 bg-red-50">
-              <CardContent className="p-6">
-                <div className="flex items-start gap-3">
-                  <div className="p-2 bg-white rounded-lg border-2 border-red-400">
                     <AlertCircle className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
@@ -84,6 +49,41 @@ const ProblemsAndSolutions = () => {
                     <h4 className="font-semibold text-foreground mb-2">Personalized Emails in Seconds</h4>
                     <p className="text-muted-foreground text-sm">
                       AI crafts unique emails based on role, grade level, and interests
+                    </p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Row 2 */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <Card className="border-2 border-red-200 bg-red-50">
+              <CardContent className="p-6">
+                <div className="flex items-start gap-3">
+                  <div className="p-2 bg-white rounded-lg border-2 border-red-400">
+                    <Clock className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-foreground mb-2">1-3 Days to Process Leads</h4>
+                    <p className="text-muted-foreground text-sm">
+                      Sorting leads in Excel, prioritizing, assigning reps, and researching companies takes days
+                    </p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-2 border-blue-200 bg-blue-50">
+              <CardContent className="p-6">
+                <div className="flex items-start gap-3">
+                  <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
+                    <Zap className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-foreground mb-2">Zero Spreadsheet Work</h4>
+                    <p className="text-muted-foreground text-sm">
+                      AI immediately enriches, prioritizes, and researches leads
                     </p>
                   </div>
                 </div>
