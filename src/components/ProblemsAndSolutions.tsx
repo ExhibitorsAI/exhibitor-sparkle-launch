@@ -14,10 +14,10 @@ const ProblemsAndSolutions = () => {
           {/* Headers */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="text-center">
-              <h3 className="text-2xl font-bold text-red-600">Current State for Exhibitors</h3>
+              <h3 className="text-2xl font-bold text-red-600">Your Process Today</h3>
             </div>
             <div className="text-center">
-              <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Using EXHIBITORS.AI platform</h3>
+              <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Exhibitors.ai Solution</h3>
             </div>
           </div>
 
@@ -114,7 +114,7 @@ const ProblemsAndSolutions = () => {
                     <TrendingUp className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">Increase Sales Opportunities</h4>
+                    <h4 className="font-semibold text-foreground mb-2">Same-Day Outreach Wins</h4>
                     <p className="text-muted-foreground text-sm">
                       Hot and cold leads are engaged before competitors do
                     </p>
