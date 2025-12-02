@@ -115,7 +115,7 @@ const ProblemsAndSolutions = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Same-Day Outreach Wins</h4>
-                    <p className="text-muted-foreground text-sm">Reach hot, warm, and cold leads first with instant, tailored messages with clear CTAs</p>
+                    <p className="text-muted-foreground text-sm">Reach hot, warm, and cold leads first with instant, sales-tailored messages with clear CTAs</p>
                   </div>
                 </div>
               </CardContent>
