@@ -100,9 +100,9 @@ const ProblemsAndSolutions = () => {
                     <TrendingDown className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">Lost Sales Opportunities</h4>
+                    <h4 className="font-semibold text-foreground mb-2">1-3 Months to Get Responses</h4>
                     <p className="text-muted-foreground text-sm">
-                      Potential revenue is wasted when leads aren't captured efficiently
+                      Prospects have already received hundreds of sales emails from the trade show
                     </p>
                   </div>
                 </div>
