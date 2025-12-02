@@ -7,18 +7,21 @@ const ExampleSection = () => {
   const leads = [
     {
       name: "Jennifer Martinez",
+      title: "Event Director",
       email: "j.martinez@apple.com",
       notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
       badge: { text: "Hot Lead", color: "bg-red-500" }
     },
     {
       name: "Michael Chen",
+      title: "Marketing Manager",
       email: "m.chen@techcorp.com",
       notes: "",
       badge: { text: "Cold Lead", color: "bg-gray-400" }
     },
     {
       name: "Sarah Johnson",
+      title: "CEO",
       email: "s.johnson@startup.io",
       notes: "",
       badge: { text: "Marketing Funnel", color: "bg-blue-500" }
@@ -53,6 +56,7 @@ const ExampleSection = () => {
                   <tr className="border-b border-border">
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Lead Type</th>
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Name</th>
+                    <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Title</th>
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Email</th>
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Notes</th>
                   </tr>
@@ -66,6 +70,7 @@ const ExampleSection = () => {
                         </Badge>
                       </td>
                       <td className="py-4 px-2 text-sm text-foreground">{lead.name}</td>
+                      <td className="py-4 px-2 text-sm text-foreground">{lead.title}</td>
                       <td className="py-4 px-2 text-sm text-foreground">{lead.email}</td>
                       <td className="py-4 px-2 text-sm text-muted-foreground">{lead.notes}</td>
                     </tr>
