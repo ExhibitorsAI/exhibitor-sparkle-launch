@@ -31,9 +31,7 @@ const ProblemsAndSolutions = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">2-3 Weeks to Write Emails</h4>
-                    <p className="text-muted-foreground text-sm">
-                      Writing personalized emails based on booth notes and lead priority takes weeks
-                    </p>
+                    <p className="text-muted-foreground text-sm">Writing personalized emails based on messy notes and lead priority takes weeks</p>
                   </div>
                 </div>
               </CardContent>
@@ -47,7 +45,7 @@ const ProblemsAndSolutions = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Personalized Emails in Seconds</h4>
-                    <p className="text-muted-foreground text-sm">AI crafts sales-tailored emails based on notes, company, role, and interests</p>
+                    <p className="text-muted-foreground text-sm">AI crafts sales-tailored emails based on company, role, interests, and enhanced notes</p>
                   </div>
                 </div>
               </CardContent>
