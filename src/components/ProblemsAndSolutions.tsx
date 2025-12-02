@@ -31,9 +31,9 @@ const ProblemsAndSolutions = () => {
                     <Clock className="w-6 h-6 text-red-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">3-5 Days of Manual Lead Management</h4>
+                    <h4 className="font-semibold text-foreground mb-2">3-5 Days to Process Leads</h4>
                     <p className="text-muted-foreground text-sm">
-                      Managing lead data in Excel, determining lead priority, assigning leads to sales reps, and researching leads/companies takes days of manual work
+                      Sorting leads in Excel, prioritizing, assigning reps, and researching companies takes days
                     </p>
                   </div>
                 </div>
