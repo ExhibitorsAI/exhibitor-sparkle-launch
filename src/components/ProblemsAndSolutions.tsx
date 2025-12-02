@@ -97,7 +97,7 @@ const ProblemsAndSolutions = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">3-5 Week Workload</h4>
-                    <p className="text-muted-foreground text-sm">Traditional post-show follow-up bottlenecks your whole sales/marketing team for weeks</p>
+                    <p className="text-muted-foreground text-sm">Manual sorting, chasing notes, and writing emails drags down your whole team, costing ROI</p>
                   </div>
                 </div>
               </CardContent>
