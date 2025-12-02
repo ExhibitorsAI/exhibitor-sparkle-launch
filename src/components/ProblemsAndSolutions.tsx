@@ -101,9 +101,7 @@ const ProblemsAndSolutions = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">1-3 Months to Get Responses</h4>
-                    <p className="text-muted-foreground text-sm">
-                      Prospects have already received hundreds of sales emails from the trade show
-                    </p>
+                    <p className="text-muted-foreground text-sm">Your prospects have already received hundreds of sales emails from the trade show</p>
                   </div>
                 </div>
               </CardContent>
