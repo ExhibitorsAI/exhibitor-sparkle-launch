@@ -1,5 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Mail, Rocket, Table, CheckCircle, Users, Cloud } from "lucide-react";
+import { Mail, Zap, Table, CheckCircle, Users, Cloud } from "lucide-react";
 const ProblemsAndSolutions = () => {
   return <section id="problem" className="py-20 px-6 bg-background">
       <div className="container max-w-6xl mx-auto space-y-12">
@@ -41,7 +41,7 @@ const ProblemsAndSolutions = () => {
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
-                    <Rocket className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                    <Zap className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
                     <h4 className="font-semibold text-foreground mb-2">Personalized Emails in Seconds</h4>
