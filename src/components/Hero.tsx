@@ -41,11 +41,11 @@ const Hero = () => {
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed">Turns every booth conversation into a personalized email—in seconds.</p>
           
           {/* Melanie Lucero */}
-          <div className="flex items-center justify-center gap-4 mt-8">
+          <div className="flex items-center justify-center gap-6 mt-8">
             <img 
               src={melanieLucero} 
               alt="Melanie Lucero" 
-              className="w-16 h-16 rounded-full object-cover border-2 border-primary-foreground/30 shadow-lg"
+              className="w-24 h-24 rounded-full object-cover border-4 border-pink-500 shadow-lg"
             />
             <div className="text-left">
               <p className="text-primary-foreground font-semibold italic text-2xl mb-2">"A Game Changer"</p>
