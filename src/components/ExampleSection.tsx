@@ -70,7 +70,7 @@ const ExampleSection = () => {
                   <span className="ml-2 text-sm text-foreground">Hyatt Denver Properties for WWDC 2026</span>
                 </div>
               </div>
-              <p className="text-sm text-foreground leading-relaxed">Hi Jennifer,
+              <p className="text-sm text-foreground leading-relaxed whitespace-pre-line">Hi Jennifer,
 
 Great meeting you and John at the expo yesterday! You mentioned you're planning WWDC 2026 with 2,000+ attendees and considering Denver as the destination.
 
@@ -80,17 +80,7 @@ For next steps, let's schedule to discuss your vision and share our award-winnin
 
 Warm regards,
 Sarah Thomas
-Sales Manager, Hyatt Hotels — Denver<br /><br />
-                It was wonderful connecting with you and John Thomas at the expo! I understand you're planning WWDC 2026 in Denver with 2,000 attendees — what an exciting event to bring to our city.
-                <br /><br />
-                Hyatt can help make your event exceptional for your 2,000 guests at properties like the Grand Hyatt or the Hyatt Regency Denver.
-                <br /><br />
-                May I schedule a brief call to discuss your vision and how we can tailor a proposal for your group? I'm available at your convenience.
-                <br /><br />
-                Warm regards,<br />
-                Sarah Thomas<br />
-                Sales Manager, Hyatt Hotels — Denver
-              </p>
+Sales Manager, Hyatt Hotels — Denver</p>
               <div className="mt-4">
                 <p className="text-sm text-blue-600 italic">
                   ✨ Every email is uniquely crafted using AI to reference specific details from your booth conversations
