@@ -30,6 +30,24 @@ const ExampleSection = () => {
       text: "Marketing Funnel",
       color: "bg-blue-500"
     }
+  }, {
+    name: "David Thompson",
+    title: "VP of Operations",
+    email: "d.thompson@acme.com",
+    notes: "",
+    badge: {
+      text: "Warm Lead",
+      color: "bg-orange-500"
+    }
+  }, {
+    name: "Emily Rodriguez",
+    title: "Conference Planner",
+    email: "e.rodriguez@events.co",
+    notes: "",
+    badge: {
+      text: "Hot Lead",
+      color: "bg-red-500"
+    }
   }];
   return <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
       <div className="container mx-auto px-6">
