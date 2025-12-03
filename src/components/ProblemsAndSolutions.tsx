@@ -37,15 +37,15 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
 
-            <Card className="border-2 border-blue-200 bg-blue-50">
+            <Card className="bg-gradient-to-r from-blue-600 to-purple-600 border-0">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
-                  <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
-                    <Zap className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                  <div className="p-2 bg-white/20 rounded-lg">
+                    <Zap className="w-6 h-6 text-white flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">Personalized Emails in Seconds</h4>
-                    <p className="text-muted-foreground text-sm">AI crafts sales-tailored emails based on company, role, interests, and enhanced notes</p>
+                    <h4 className="font-semibold text-white mb-2">Personalized Emails in Seconds</h4>
+                    <p className="text-white/80 text-sm">AI crafts sales-tailored emails based on company, role, interests, and enhanced notes</p>
                   </div>
                 </div>
               </CardContent>
@@ -70,15 +70,15 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
 
-            <Card className="border-2 border-blue-200 bg-blue-50">
+            <Card className="bg-gradient-to-r from-blue-600 to-purple-600 border-0">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
-                  <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
-                    <ChevronsRight className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                  <div className="p-2 bg-white/20 rounded-lg">
+                    <ChevronsRight className="w-6 h-6 text-white flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">Zero Spreadsheet Work</h4>
-                    <p className="text-muted-foreground text-sm">
+                    <h4 className="font-semibold text-white mb-2">Zero Spreadsheet Work</h4>
+                    <p className="text-white/80 text-sm">
                       AI immediately enriches, prioritizes, and researches leads
                     </p>
                   </div>
@@ -103,15 +103,15 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
 
-            <Card className="border-2 border-blue-200 bg-blue-50">
+            <Card className="bg-gradient-to-r from-blue-600 to-purple-600 border-0">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
-                  <div className="p-2 bg-white rounded-lg border-2 border-blue-400">
-                    <Cloud className="w-6 h-6 text-blue-600 flex-shrink-0" strokeWidth={2} />
+                  <div className="p-2 bg-white/20 rounded-lg">
+                    <Cloud className="w-6 h-6 text-white flex-shrink-0" strokeWidth={2} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground mb-2">Simple Automation</h4>
-                    <p className="text-muted-foreground text-sm">Cut costs—one person handles what used to take an entire team</p>
+                    <h4 className="font-semibold text-white mb-2">Simple Automation</h4>
+                    <p className="text-white/80 text-sm">Cut costs—one person handles what used to take an entire team</p>
                   </div>
                 </div>
               </CardContent>
