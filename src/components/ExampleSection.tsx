@@ -7,7 +7,7 @@ const ExampleSection = () => {
     name: "Jennifer Martinez",
     title: "Event Director",
     email: "j.martinez@apple.com",
-    notes: "Her and John Thomas are planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
+    notes: "Her and John Thomas are planning WWDC 2026 - 2000 attendees - in city of Denver. Looking for venue recommendations.",
     badge: {
       text: "Hot Lead",
       color: "bg-red-500"
@@ -78,20 +78,21 @@ const ExampleSection = () => {
               </div>
               <div>
                 <span className="text-sm font-semibold text-foreground">Subject:</span>
-                <span className="ml-2 text-foreground">Streamline Your WWDC 2026 Event Planning</span>
+                <span className="ml-2 text-foreground">Hyatt Denver Properties for WWDC 2026</span>
               </div>
               <div className="border-t border-border pt-4">
                 <p className="text-sm text-foreground leading-relaxed">
                   Hi Jennifer,
                   <br /><br />
-                  Great meeting you at the expo yesterday! You mentioned you're planning WWDC 2026 with 6,000+ attendees and need a better way to handle lead capture and personalized follow-up.
+                  It was wonderful connecting with you and John Thomas at the expo! I understand you're planning WWDC 2026 in Denver with 2,000 attendees — what an exciting event to bring to our city.
                   <br /><br />
-                  That's what Exhibitors.ai automates - fast lead collection, instant enrichment, and tailored outreach your partners will love.
+                  I'd love to share how Hyatt can help make your event exceptional. Our Denver properties — including the Grand Hyatt Denver and Hyatt Regency Denver at Colorado Convention Center — offer world-class meeting spaces, seamless group accommodations, and the thoughtful care Hyatt is known for.
                   <br /><br />
-                  Does this cover everything you need? Let's discuss on a follow-up call next Monday at 11am.
+                  May I schedule a brief call to discuss your vision and how we can tailor a proposal for your group? I'm available at your convenience.
                   <br /><br />
-                  Best,<br />
-                  Your Event Solutions Team
+                  Warm regards,<br />
+                  Sarah Thomas<br />
+                  Sales Manager, Hyatt Hotels — Denver
                 </p>
               </div>
               <div className="border-t border-border pt-4">
