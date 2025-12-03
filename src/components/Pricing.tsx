@@ -55,7 +55,7 @@ const Pricing = () => {
   ];
 
   return (
-    <section id="pricing" className="py-20 bg-gradient-to-b from-purple-100 via-purple-50 to-white">
+    <section id="pricing" className="py-20 bg-gradient-to-b from-white via-purple-50 to-purple-100">
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
