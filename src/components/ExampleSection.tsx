@@ -84,15 +84,12 @@ const ExampleSection = () => {
                 <p className="text-sm text-foreground leading-relaxed">
                   Hi Jennifer,
                   <br /><br />
-                  It was wonderful connecting with you and John Thomas at the expo! I understand you're planning WWDC 2026 in Denver with 2,000 attendees — what an exciting event to bring to our city.
+                  Great connecting at the expo! For WWDC 2026 with 2,000 attendees in Denver, I recommend the Grand Hyatt Denver or Hyatt Regency at the Convention Center.
                   <br /><br />
-                  I'd love to share how Hyatt can help make your event exceptional. Our Denver properties — including the Grand Hyatt Denver and Hyatt Regency Denver at Colorado Convention Center — offer world-class meeting spaces, seamless group accommodations, and the thoughtful care Hyatt is known for.
+                  Can we schedule a quick call this week?
                   <br /><br />
-                  May I schedule a brief call to discuss your vision and how we can tailor a proposal for your group? I'm available at your convenience.
-                  <br /><br />
-                  Warm regards,<br />
                   Sarah Thomas<br />
-                  Sales Manager, Hyatt Hotels — Denver
+                  Sales Manager, Hyatt Denver
                 </p>
               </div>
               <div className="border-t border-border pt-4">
