@@ -45,7 +45,7 @@ const Hero = () => {
             <img 
               src={melanieLucero} 
               alt="Melanie Lucero" 
-              className="w-24 h-24 rounded-full object-cover border-4 border-pink-500 shadow-lg"
+              className="w-24 h-24 rounded-full object-cover border-4 border-pink-300 shadow-lg"
             />
             <div className="text-left">
               <p className="text-primary-foreground font-semibold italic text-2xl mb-2">"A Game Changer"</p>
