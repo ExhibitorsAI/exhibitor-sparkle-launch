@@ -46,9 +46,9 @@ const ExampleSection = () => {
         </div>
 
         {/* Content Grid */}
-        <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-1 gap-6 max-w-4xl mx-auto">
           {/* Lead Capture Table */}
-          <Card className="p-6">
+          <Card className="p-6 h-[350px] overflow-auto">
             <h3 className="text-xl font-bold mb-4 text-foreground">Leads Captured at Event</h3>
             <div className="overflow-x-auto">
               <table className="w-full">
@@ -73,7 +73,7 @@ const ExampleSection = () => {
           </Card>
 
           {/* AI-Generated Email */}
-          <Card className="p-6">
+          <Card className="p-6 h-[350px] overflow-auto">
             <div className="bg-muted/50 rounded-lg p-4 space-y-4">
               <div>
                 <span className="text-sm font-semibold text-foreground">To:</span>
