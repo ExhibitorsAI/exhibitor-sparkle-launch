@@ -51,7 +51,6 @@ const ExampleSection = () => {
               <table className="w-full">
                 <thead>
                   <tr className="border-b border-border">
-                    <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Lead Type</th>
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Name</th>
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Title</th>
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Email</th>
@@ -60,11 +59,6 @@ const ExampleSection = () => {
                 </thead>
                 <tbody>
                   {leads.map((lead, index) => <tr key={index} className="border-b border-border/50">
-                      <td className="py-4 px-2">
-                        <Badge className={`${lead.badge.color} text-white`}>
-                          {lead.badge.text}
-                        </Badge>
-                      </td>
                       <td className="py-4 px-2 text-sm text-foreground">{lead.name}</td>
                       <td className="py-4 px-2 text-sm text-foreground">{lead.title}</td>
                       <td className="py-4 px-2 text-sm text-foreground">{lead.email}</td>
