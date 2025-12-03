@@ -1,7 +1,9 @@
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-exhibition.jpg";
+import melanieLucero from "@/assets/melanie-lucero.jpg";
+
 const Hero = () => {
-  return <section className="relative min-h-[75vh] flex items-center justify-center bg-gradient-hero overflow-hidden">
+  return <section className="relative min-h-[94vh] flex items-center justify-center bg-gradient-hero overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img src={heroImage} alt="Modern exhibition hall with networking professionals" className="w-full h-full object-cover object-top opacity-50" />
@@ -35,7 +37,20 @@ const Hero = () => {
             .
           </h1>
           
-          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-12 max-w-4xl mx-auto leading-relaxed">Turns every booth conversation into a personalized email—in seconds.</p>
+          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed">Turns every booth conversation into a personalized email—in seconds.</p>
+          
+          {/* Melanie Lucero */}
+          <div className="flex items-center justify-center gap-4 mt-8">
+            <img 
+              src={melanieLucero} 
+              alt="Melanie Lucero" 
+              className="w-16 h-16 rounded-full object-cover border-2 border-primary-foreground/30 shadow-lg"
+            />
+            <div className="text-left">
+              <p className="text-primary-foreground font-semibold">Melanie Lucero</p>
+              <p className="text-primary-foreground/70 text-sm">Founder, Exhibitors.ai</p>
+            </div>
+          </div>
         </div>
       </div>
 
