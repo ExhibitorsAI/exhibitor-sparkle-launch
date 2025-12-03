@@ -50,12 +50,12 @@ const Hero = () => {
             <div className="text-left">
               <p className="text-primary-foreground font-semibold">Melanie Lucero</p>
               <p className="text-primary-foreground/70 text-sm">Director of Sales Optimization</p>
+              <img 
+                src={ballysLogo} 
+                alt="Bally's" 
+                className="h-6 object-contain mt-1"
+              />
             </div>
-            <img 
-              src={ballysLogo} 
-              alt="Bally's" 
-              className="h-10 object-contain ml-2"
-            />
           </div>
         </div>
       </div>
