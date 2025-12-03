@@ -2,47 +2,44 @@ import { Sparkles, Mail } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Card } from "@/components/ui/card";
-
 const ExampleSection = () => {
-  const leads = [
-    {
-      name: "Jennifer Martinez",
-      title: "Event Director",
-      email: "j.martinez@apple.com",
-      notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
-      badge: { text: "Hot Lead", color: "bg-red-500" }
-    },
-    {
-      name: "Michael Chen",
-      title: "Marketing Manager",
-      email: "m.chen@techcorp.com",
-      notes: "",
-      badge: { text: "Cold Lead", color: "bg-gray-400" }
-    },
-    {
-      name: "Sarah Johnson",
-      title: "CEO",
-      email: "s.johnson@startup.io",
-      notes: "",
-      badge: { text: "Marketing Funnel", color: "bg-blue-500" }
+  const leads = [{
+    name: "Jennifer Martinez",
+    title: "Event Director",
+    email: "j.martinez@apple.com",
+    notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
+    badge: {
+      text: "Hot Lead",
+      color: "bg-red-500"
     }
-  ];
-
-  return (
-    <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
+  }, {
+    name: "Michael Chen",
+    title: "Marketing Manager",
+    email: "m.chen@techcorp.com",
+    notes: "",
+    badge: {
+      text: "Cold Lead",
+      color: "bg-gray-400"
+    }
+  }, {
+    name: "Sarah Johnson",
+    title: "CEO",
+    email: "s.johnson@startup.io",
+    notes: "",
+    badge: {
+      text: "Marketing Funnel",
+      color: "bg-blue-500"
+    }
+  }];
+  return <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-3 rounded-full mb-6">
-            <Sparkles className="w-5 h-5" />
-            <span className="font-semibold">AI-Powered Personalization</span>
-          </div>
+          
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
             Sales personalization at scale
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Imagine if all your leads received a personalized email instantly after meeting you at the trade show
-          </p>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">Turn your messy lead list into immediate, personalized, sales engagement. </p>
         </div>
 
         {/* Content Grid */}
@@ -62,8 +59,7 @@ const ExampleSection = () => {
                   </tr>
                 </thead>
                 <tbody>
-                  {leads.map((lead, index) => (
-                    <tr key={index} className="border-b border-border/50">
+                  {leads.map((lead, index) => <tr key={index} className="border-b border-border/50">
                       <td className="py-4 px-2">
                         <Badge className={`${lead.badge.color} text-white`}>
                           {lead.badge.text}
@@ -73,8 +69,7 @@ const ExampleSection = () => {
                       <td className="py-4 px-2 text-sm text-foreground">{lead.title}</td>
                       <td className="py-4 px-2 text-sm text-foreground">{lead.email}</td>
                       <td className="py-4 px-2 text-sm text-muted-foreground">{lead.notes}</td>
-                    </tr>
-                  ))}
+                    </tr>)}
                 </tbody>
               </table>
             </div>
@@ -115,8 +110,6 @@ const ExampleSection = () => {
         </div>
 
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default ExampleSection;
