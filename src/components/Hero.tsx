@@ -22,18 +22,15 @@ const Hero = () => {
       <div className="relative z-20 text-center max-w-6xl mx-auto px-6">
         <div className="animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-bold text-primary-foreground mb-6 leading-tight bg-primary/10 backdrop-blur-md px-8 py-6 rounded-2xl border border-primary/20 shadow-xl">
-            Trade shows leads move{" "}
+            Trade Show leads move{" "}
             <span className="bg-gradient-to-r from-blue-200 to-purple-300 bg-clip-text text-transparent">
               fast
             </span>
             .
             <br />
-            Exhibitors.ai{" "}
-            <span className="bg-gradient-to-r from-blue-200 to-purple-300 bg-clip-text text-transparent">
-              follows-up
-            </span>{" "}
+            Slow follow-up{" "}
             <span className="bg-gradient-to-r from-pink-400 to-pink-600 bg-clip-text text-transparent">
-              faster
+              kills deals
             </span>
             .
           </h1>
