@@ -6,48 +6,33 @@ const ExampleSection = () => {
   const leads = [{
     name: "Jennifer Martinez",
     title: "Event Director",
+    company: "Apple",
     email: "j.martinez@apple.com",
-    notes: "Her and John Thomas are planning WWDC 2026 - 2000 attendees - in city of Denver. Looking for venue recommendations.",
-    badge: {
-      text: "Hot Lead",
-      color: "bg-red-500"
-    }
+    notes: "Planning WWDC 2026 - 2000 attendees - Denver. Looking for venue recommendations.",
   }, {
     name: "Michael Chen",
     title: "Marketing Manager",
+    company: "TechCorp",
     email: "m.chen@techcorp.com",
-    notes: "",
-    badge: {
-      text: "Cold Lead",
-      color: "bg-gray-400"
-    }
+    notes: "Annual sales kickoff - 500 attendees - Austin, TX.",
   }, {
     name: "Sarah Johnson",
     title: "CEO",
+    company: "StartupIO",
     email: "s.johnson@startup.io",
     notes: "",
-    badge: {
-      text: "Marketing Funnel",
-      color: "bg-blue-500"
-    }
   }, {
     name: "David Thompson",
     title: "VP of Operations",
+    company: "Acme Inc",
     email: "d.thompson@acme.com",
-    notes: "",
-    badge: {
-      text: "Warm Lead",
-      color: "bg-orange-500"
-    }
+    notes: "Leadership retreat - 150 executives - San Diego.",
   }, {
     name: "Emily Rodriguez",
     title: "Conference Planner",
+    company: "EventsPro",
     email: "e.rodriguez@events.co",
     notes: "",
-    badge: {
-      text: "Hot Lead",
-      color: "bg-red-500"
-    }
   }];
   return <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
       <div className="container mx-auto px-6">
@@ -70,16 +55,16 @@ const ExampleSection = () => {
                 <thead>
                   <tr className="border-b border-border">
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Name</th>
+                    <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Company</th>
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Title</th>
-                    <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Email</th>
                     <th className="text-left py-3 px-2 text-sm font-semibold text-foreground">Notes</th>
                   </tr>
                 </thead>
                 <tbody>
                   {leads.map((lead, index) => <tr key={index} className="border-b border-border/50">
                       <td className="py-4 px-2 text-sm text-foreground">{lead.name}</td>
+                      <td className="py-4 px-2 text-sm text-foreground">{lead.company}</td>
                       <td className="py-4 px-2 text-sm text-foreground">{lead.title}</td>
-                      <td className="py-4 px-2 text-sm text-foreground">{lead.email}</td>
                       <td className="py-4 px-2 text-sm text-muted-foreground">{lead.notes}</td>
                     </tr>)}
                 </tbody>
