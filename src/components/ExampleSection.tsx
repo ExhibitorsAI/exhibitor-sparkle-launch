@@ -35,9 +35,11 @@ const ExampleSection = () => {
         {/* Content Grid - Side by side */}
         <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
           {/* Lead Capture Table */}
-          <Card className="bg-white border border-border/50 shadow-sm">
+          <Card className="bg-white border border-border/50 shadow-sm overflow-hidden">
+            <div className="bg-blue-50 px-5 py-3 border-b border-blue-100">
+              <h3 className="text-lg font-semibold text-foreground">Leads Captured at Event</h3>
+            </div>
             <div className="p-5">
-              <h3 className="text-lg font-semibold text-foreground mb-4">Leads Captured at Event</h3>
               <div className="overflow-x-auto">
                 <table className="w-full">
                   <thead>
@@ -62,7 +64,10 @@ const ExampleSection = () => {
           </Card>
 
           {/* AI-Generated Email */}
-          <Card className="bg-white border border-border/50 shadow-sm">
+          <Card className="bg-white border border-border/50 shadow-sm overflow-hidden">
+            <div className="bg-blue-50 px-5 py-3 border-b border-blue-100">
+              <h3 className="text-lg font-semibold text-foreground">AI-Generated Email</h3>
+            </div>
             <div className="p-5">
               <div className="space-y-1 mb-4">
                 <div>
@@ -74,20 +79,18 @@ const ExampleSection = () => {
                   <span className="ml-2 text-sm text-foreground">Streamline Your WWDC 2026 Event Planning</span>
                 </div>
               </div>
-              <div className="bg-blue-50/50 rounded-lg p-4">
-                <p className="text-sm text-foreground leading-relaxed">
-                  Hi Jennifer,
-                  <br /><br />
-                  Great meeting you at the expo yesterday! You mentioned you're planning WWDC 2026 with 6,000+ attendees and need a better way to handle lead capture and personalized follow-up.
-                  <br /><br />
-                  That's what Exhibitors.ai automates - fast lead collection, instant enrichment, and tailored outreach your partners will love.
-                  <br /><br />
-                  Does this cover everything you need? Let's discuss on a follow-up call next Monday at 11am.
-                  <br /><br />
-                  Best,<br />
-                  Your Event Solutions Team
-                </p>
-              </div>
+              <p className="text-sm text-foreground leading-relaxed">
+                Hi Jennifer,
+                <br /><br />
+                Great meeting you at the expo yesterday! You mentioned you're planning WWDC 2026 with 6,000+ attendees and need a better way to handle lead capture and personalized follow-up.
+                <br /><br />
+                That's what Exhibitors.ai automates - fast lead collection, instant enrichment, and tailored outreach your partners will love.
+                <br /><br />
+                Does this cover everything you need? Let's discuss on a follow-up call next Monday at 11am.
+                <br /><br />
+                Best,<br />
+                Your Event Solutions Team
+              </p>
               <div className="mt-4">
                 <p className="text-sm text-blue-600 italic">
                   ✨ Every email is uniquely crafted using AI to reference specific details from your booth conversations
