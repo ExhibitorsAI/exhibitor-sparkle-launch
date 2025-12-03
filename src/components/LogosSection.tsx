@@ -9,21 +9,21 @@ const LogosSection = () => {
         <h3 className="text-center text-xl font-semibold text-muted-foreground mb-12">
           Working with:
         </h3>
-        <div className="flex flex-wrap justify-center items-center gap-12 md:gap-16">
+        <div className="flex flex-wrap justify-center items-center gap-16 md:gap-24">
           <img 
             src={hyattLogo} 
             alt="Hyatt" 
-            className="h-12 object-contain grayscale hover:grayscale-0 transition-all"
+            className="h-24 md:h-32 object-contain hover:scale-110 transition-all duration-300 drop-shadow-lg rounded-lg"
           />
           <img 
             src={visitIndyLogo} 
             alt="Visit Indy" 
-            className="h-12 object-contain grayscale hover:grayscale-0 transition-all"
+            className="h-24 md:h-32 object-contain hover:scale-110 transition-all duration-300 drop-shadow-lg rounded-lg"
           />
           <img 
             src={clarityLogo} 
             alt="Clarity" 
-            className="h-12 object-contain grayscale hover:grayscale-0 transition-all"
+            className="h-24 md:h-32 object-contain hover:scale-110 transition-all duration-300 drop-shadow-lg rounded-lg"
           />
         </div>
       </div>
