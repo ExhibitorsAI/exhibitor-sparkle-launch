@@ -7,7 +7,7 @@ const ExampleSection = () => {
     name: "Jennifer Martinez",
     title: "Event Director",
     email: "j.martinez@apple.com",
-    notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
+    notes: "Her and John Thomas are planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
     badge: {
       text: "Hot Lead",
       color: "bg-red-500"
