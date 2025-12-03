@@ -81,31 +81,12 @@ const ExampleSection = () => {
                 <span className="ml-2 text-foreground">Hyatt Denver Properties for WWDC 2026</span>
               </div>
               <div className="border-t border-border pt-4">
-                <p className="text-sm text-foreground leading-relaxed">Hi Jennifer, It was wonderful connecting with you and John Thomas at the expo! I understand you're planning WWDC 2026 in Denver, an exciting event to bring to our city. 
-
-
-Hyatt can help make your event exceptional for your 200 guests. Whether that means elevating the experience right here in Denver at a property like the Grand Hyatt or the Hyatt Regency Denver at Colorado Convention Center.  ,Our Denver properties — including the Grand Hyatt Denver and Hyatt Regency Denver at Colorado Convention Center — offer world-class meeting spaces, seamless group accommodations, and the thoughtful care Hyatt is known for. It was particularly interesting to hear that you are open to exploring new options. Whether that means elevating the experience right here in Denver at a property like the Grand Hyatt, May I schedule a brief call to discuss your vision and how we can tailor a proposal for your group? I'm available at your convenience. Warm regards, Sarah Thomas Sales Manager, Hyatt Hotels — Denver
-
-It was wonderful connecting with you and John Thomas at the expo! I understand you're planning WWDC 2026 in Denver, an exciting event to bring to our city.
-
-Hyatt can help make your event exceptional for your 200 guests. Whether that means elevating the experience right here in Denver at a property like the Grand Hyatt or the Hyatt Regency Denver at Colorado Convention Center.
-
-
-
-
- ,Our Denver properties — including the Grand Hyatt Denver and Hyatt Regency Denver at Colorado Convention Center — offer world-class meeting spaces, seamless group accommodations, and the thoughtful care Hyatt is known for.
-
-
-It was particularly interesting to hear that you are open to exploring new options. Whether that means elevating the experience right here in Denver at a property like the Grand Hyatt,
-
-May I schedule a brief call to discuss your vision and how we can tailor a proposal for your group? I'm available at your convenience.
-
-Warm regards,
-Sarah Thomas
-Sales Manager, Hyatt Hotels — Denver<br /><br />
+                <p className="text-sm text-foreground leading-relaxed">
+                  Hi Jennifer,
+                  <br /><br />
                   It was wonderful connecting with you and John Thomas at the expo! I understand you're planning WWDC 2026 in Denver with 2,000 attendees — what an exciting event to bring to our city.
                   <br /><br />
-                  I'd love to share how Hyatt can help make your event exceptional. Our Denver properties — including the Grand Hyatt Denver and Hyatt Regency Denver at Colorado Convention Center — offer world-class meeting spaces, seamless group accommodations, and the thoughtful care Hyatt is known for.
+                  Hyatt can help make your event exceptional for your 2,000 guests at properties like the Grand Hyatt or the Hyatt Regency Denver at Colorado Convention Center.
                   <br /><br />
                   May I schedule a brief call to discuss your vision and how we can tailor a proposal for your group? I'm available at your convenience.
                   <br /><br />
