@@ -35,7 +35,7 @@ const Hero = () => {
             .
           </h1>
           
-          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed bg-primary/10 backdrop-blur-md px-6 py-4 rounded-xl border border-primary/20 shadow-lg">Turns every booth conversation into a personalized sales engagement—in seconds.</p>
+          <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed bg-pink-200/40 backdrop-blur-md px-6 py-4 rounded-xl border border-pink-300/30 shadow-lg">Turns every booth conversation into a personalized sales engagement—in seconds.</p>
           
           {/* Melanie Lucero */}
           <div className="flex items-center justify-center gap-8 mt-16">
