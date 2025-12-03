@@ -38,20 +38,20 @@ const Hero = () => {
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed">Turns every booth conversation into a personalized sales engagement—in seconds.</p>
           
           {/* Melanie Lucero */}
-          <div className="flex items-center justify-center gap-6 mt-8">
+          <div className="flex items-center justify-center gap-8 mt-10">
             <img 
               src={melanieLucero} 
               alt="Melanie Lucero" 
-              className="w-24 h-24 rounded-full object-cover border-4 border-pink-300 shadow-lg"
+              className="w-32 h-32 rounded-full object-cover border-4 border-pink-300 shadow-lg"
             />
             <div className="text-left">
-              <p className="text-primary-foreground font-semibold italic text-2xl mb-2">"A Game Changer"</p>
-              <p className="text-primary-foreground font-medium">Melanie Lucero</p>
-              <p className="text-primary-foreground/70 text-sm">Director of Sales Optimization</p>
+              <p className="text-primary-foreground font-semibold italic text-3xl mb-3">"A Game Changer"</p>
+              <p className="text-primary-foreground font-medium text-lg">Melanie Lucero</p>
+              <p className="text-primary-foreground/70 text-base">Director of Sales Optimization</p>
               <img 
                 src={ballysLogo} 
                 alt="Bally's" 
-                className="h-6 object-contain mt-1"
+                className="h-8 object-contain mt-2"
               />
             </div>
           </div>
