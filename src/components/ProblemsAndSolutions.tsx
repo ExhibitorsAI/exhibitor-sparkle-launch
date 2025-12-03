@@ -37,7 +37,7 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
 
-            <Card className="bg-gradient-to-r from-blue-600 to-purple-600 border-0">
+            <Card className="bg-gradient-to-r from-blue-600 to-purple-600 border-0 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-purple-500/25">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white/20 rounded-lg">
@@ -70,7 +70,7 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
 
-            <Card className="bg-gradient-to-r from-blue-600 to-purple-600 border-0">
+            <Card className="bg-gradient-to-r from-blue-600 to-purple-600 border-0 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-purple-500/25">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white/20 rounded-lg">
@@ -103,7 +103,7 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
 
-            <Card className="bg-gradient-to-r from-blue-600 to-purple-600 border-0">
+            <Card className="bg-gradient-to-r from-blue-600 to-purple-600 border-0 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-purple-500/25">
               <CardContent className="p-6">
                 <div className="flex items-start gap-3">
                   <div className="p-2 bg-white/20 rounded-lg">
