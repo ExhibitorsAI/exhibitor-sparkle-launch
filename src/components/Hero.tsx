@@ -48,7 +48,7 @@ const Hero = () => {
               className="w-16 h-16 rounded-full object-cover border-2 border-primary-foreground/30 shadow-lg"
             />
             <div className="text-left">
-              <p className="text-primary-foreground font-semibold italic text-lg">"A Game Changer"</p>
+              <p className="text-primary-foreground font-semibold italic text-2xl">"A Game Changer"</p>
               <p className="text-primary-foreground font-medium">Melanie Lucero</p>
               <p className="text-primary-foreground/70 text-sm">Director of Sales Optimization</p>
               <img 
