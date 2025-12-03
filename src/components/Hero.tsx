@@ -38,7 +38,7 @@ const Hero = () => {
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed">Turns every booth conversation into a personalized sales engagement—in seconds.</p>
           
           {/* Melanie Lucero */}
-          <div className="flex items-center justify-center gap-8 mt-10">
+          <div className="flex items-center justify-center gap-8 mt-16">
             <img 
               src={melanieLucero} 
               alt="Melanie Lucero" 
