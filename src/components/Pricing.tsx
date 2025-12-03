@@ -55,14 +55,14 @@ const Pricing = () => {
   ];
 
   return (
-    <section id="pricing" className="py-20 bg-gradient-to-br from-purple-900 via-purple-800 to-blue-900">
+    <section id="pricing" className="py-20 bg-gradient-to-b from-purple-100 via-purple-50 to-white">
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Plans Designed to Scale With Your Events
           </h2>
-          <p className="text-xl text-purple-100 max-w-2xl mx-auto">
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
             Choose the perfect plan for your trade show needs
           </p>
         </div>
