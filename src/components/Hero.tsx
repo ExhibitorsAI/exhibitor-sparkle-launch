@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-exhibition.jpg";
 import melanieLucero from "@/assets/melanie-lucero.jpg";
+import ballysLogo from "@/assets/logos/ballys-logo.png";
 
 const Hero = () => {
   return <section className="relative min-h-[94vh] flex items-center justify-center bg-gradient-hero overflow-hidden">
@@ -48,8 +49,13 @@ const Hero = () => {
             />
             <div className="text-left">
               <p className="text-primary-foreground font-semibold">Melanie Lucero</p>
-              <p className="text-primary-foreground/70 text-sm">Founder, Exhibitors.ai</p>
+              <p className="text-primary-foreground/70 text-sm">Director of Sales Optimization</p>
             </div>
+            <img 
+              src={ballysLogo} 
+              alt="Bally's" 
+              className="h-10 object-contain ml-2"
+            />
           </div>
         </div>
       </div>
