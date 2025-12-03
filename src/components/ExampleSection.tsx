@@ -1,26 +1,19 @@
 import { Card } from "@/components/ui/card";
-
 const ExampleSection = () => {
-  const leads = [
-    {
-      name: "Jennifer Martinez",
-      email: "j.martinez@apple.com",
-      notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
-    },
-    {
-      name: "Michael Chen",
-      email: "m.chen@techcorp.com",
-      notes: "No notes captured",
-    },
-    {
-      name: "Sarah Johnson",
-      email: "s.johnson@startup.io",
-      notes: "Interested in nurture campaigns for Q1 launch. Wants demo next week.",
-    },
-  ];
-
-  return (
-    <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
+  const leads = [{
+    name: "Jennifer Martinez",
+    email: "j.martinez@apple.com",
+    notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up."
+  }, {
+    name: "Michael Chen",
+    email: "m.chen@techcorp.com",
+    notes: "No notes captured"
+  }, {
+    name: "Sarah Johnson",
+    email: "s.johnson@startup.io",
+    notes: "Interested in nurture campaigns for Q1 launch. Wants demo next week."
+  }];
+  return <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
@@ -50,13 +43,11 @@ const ExampleSection = () => {
                     </tr>
                   </thead>
                   <tbody>
-                    {leads.map((lead, index) => (
-                      <tr key={index} className="border-b border-border/30 last:border-b-0">
+                    {leads.map((lead, index) => <tr key={index} className="border-b border-border/30 last:border-b-0">
                         <td className="py-3 px-3 text-sm text-foreground font-medium">{lead.name}</td>
                         <td className="py-3 px-3 text-sm text-blue-600">{lead.email}</td>
                         <td className="py-3 px-3 text-sm text-muted-foreground">{lead.notes}</td>
-                      </tr>
-                    ))}
+                      </tr>)}
                   </tbody>
                 </table>
               </div>
@@ -79,9 +70,17 @@ const ExampleSection = () => {
                   <span className="ml-2 text-sm text-foreground">Hyatt Denver Properties for WWDC 2026</span>
                 </div>
               </div>
-              <p className="text-sm text-foreground leading-relaxed">
-                Hi Jennifer,
-                <br /><br />
+              <p className="text-sm text-foreground leading-relaxed">Hi Jennifer,
+
+Great meeting you and John at the expo yesterday! You mentioned you're planning WWDC 2026 with 2,000+ attendees and considering Denver as the destination.
+
+Hyatt can help make your event exceptional for your 2,000 guests at properties like the Grand Hyatt or the Hyatt Regency Denver.
+
+For next steps, let's schedule to discuss your vision and share our award-winning group amenities with you!
+
+Warm regards,
+Sarah Thomas
+Sales Manager, Hyatt Hotels — Denver<br /><br />
                 It was wonderful connecting with you and John Thomas at the expo! I understand you're planning WWDC 2026 in Denver with 2,000 attendees — what an exciting event to bring to our city.
                 <br /><br />
                 Hyatt can help make your event exceptional for your 2,000 guests at properties like the Grand Hyatt or the Hyatt Regency Denver.
@@ -101,8 +100,6 @@ const ExampleSection = () => {
           </Card>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default ExampleSection;
