@@ -14,8 +14,7 @@ const ProposalCTA = () => {
         
         <Button 
           size="lg" 
-          variant="waitlist"
-          className="text-lg px-12 py-7 mb-8"
+          className="text-lg px-12 py-7 mb-8 bg-gray-200 hover:bg-gray-300 text-purple-600 font-semibold"
           onClick={() => window.open('https://5j5ywgl6e54.typeform.com/to/C9LUHQ2t', '_blank')}
         >
           Join Beta
