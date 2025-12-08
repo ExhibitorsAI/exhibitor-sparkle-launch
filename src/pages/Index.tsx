@@ -51,6 +51,9 @@ const Index = () => {
                 sales@exhibitors.ai
               </a>
             </div>
+            <p className="text-white/60 text-sm mt-8">
+              © 2025 Exhibitor Tech, LLC. All rights reserved.
+            </p>
           </div>
         </div>
       </footer>
