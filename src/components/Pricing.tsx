@@ -58,7 +58,7 @@ const Pricing = () => {
                 </h3>
                 
                 <div className="flex items-baseline justify-center gap-1 mb-2">
-                  <span className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-pink-500 via-purple-500 to-fuchsia-500 bg-clip-text text-transparent">
+                  <span className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-purple-300 via-purple-400 to-violet-500 bg-clip-text text-transparent">
                     {plan.price}
                   </span>
                   <span className="text-muted-foreground">
