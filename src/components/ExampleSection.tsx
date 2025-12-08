@@ -126,20 +126,39 @@ const ExampleSection = () => {
                           </span>
                         </td>
                         <td className="py-2 px-2 max-w-[180px]">
-                          <div className="space-y-1">
-                            <div>
-                              <span className="font-bold text-green-700">Needs:</span>
-                              <p className="text-muted-foreground line-clamp-2">{lead.expandedNotes.needs}</p>
+                          <div className="space-y-1 group/notes cursor-pointer relative">
+                            <div className="group-hover/notes:hidden">
+                              <div>
+                                <span className="font-bold text-green-700">Needs:</span>
+                                <p className="text-muted-foreground line-clamp-2">{lead.expandedNotes.needs}</p>
+                              </div>
+                              <div>
+                                <span className="font-bold text-blue-700">Solutions:</span>
+                                <p className="text-muted-foreground line-clamp-2">{lead.expandedNotes.solutions}</p>
+                              </div>
                             </div>
-                            <div>
-                              <span className="font-bold text-blue-700">Solutions:</span>
-                              <p className="text-muted-foreground line-clamp-2">{lead.expandedNotes.solutions}</p>
+                            <div className="hidden group-hover/notes:block absolute z-10 left-0 top-0 bg-white border border-purple-200 rounded-lg shadow-xl p-3 min-w-[300px] max-w-[400px]">
+                              <div className="space-y-2">
+                                <div>
+                                  <span className="font-bold text-green-700">Needs:</span>
+                                  <p className="text-muted-foreground">{lead.expandedNotes.needs}</p>
+                                </div>
+                                <div>
+                                  <span className="font-bold text-blue-700">Solutions:</span>
+                                  <p className="text-muted-foreground">{lead.expandedNotes.solutions}</p>
+                                </div>
+                              </div>
                             </div>
                           </div>
                         </td>
                         <td className="py-2 px-2 text-muted-foreground max-w-[140px]">
-                          <div className="line-clamp-4 bg-amber-50 p-1.5 rounded border border-amber-200">
-                            {lead.research}
+                          <div className="group/research cursor-pointer relative">
+                            <div className="line-clamp-4 bg-amber-50 p-1.5 rounded border border-amber-200 group-hover/research:invisible">
+                              {lead.research}
+                            </div>
+                            <div className="hidden group-hover/research:block absolute z-10 left-0 top-0 bg-amber-50 border border-amber-300 rounded-lg shadow-xl p-3 min-w-[280px] max-w-[350px]">
+                              {lead.research}
+                            </div>
                           </div>
                         </td>
                       </tr>
