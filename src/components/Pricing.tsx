@@ -24,7 +24,7 @@ const Pricing = () => {
     {
       name: "5 Event Pro Pack",
       price: "$1,999",
-      period: "($250/event)",
+      period: "$399/event",
       description: "Best value for regular exhibitors",
       badge: "20% Savings",
       popular: true,
