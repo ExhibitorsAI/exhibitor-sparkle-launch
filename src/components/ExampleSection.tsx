@@ -104,7 +104,7 @@ const ExampleSection = () => {
             </div>
             <div className="p-4">
               <div className="overflow-x-auto">
-                <table className="w-full text-xs">
+                <table className="w-full text-sm">
                   <thead>
                     <tr className="bg-purple-50/70">
                       <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Name</th>
