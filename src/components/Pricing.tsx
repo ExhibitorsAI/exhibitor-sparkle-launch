@@ -29,6 +29,7 @@ const Pricing = () => {
       badge: "20% Savings",
       popular: true,
       features: [
+        "5 events included",
         "All Starter features",
         "Pre-engagement add-on",
         "Better per-event value"
