@@ -11,10 +11,11 @@ const Pricing = () => {
       period: "/event",
       description: "Up to 500 leads",
       features: [
-        "AI Enrichment",
-        "AI Emails",
-        "Dedicated Manager",
-        "Priority Support"
+        "1 event included",
+        "Auto-enrichment for all leads",
+        "Lead Management dashboard",
+        "AI-personalized follow-up emails",
+        "Email support"
       ],
       buttonText: "Get Started",
       buttonVariant: "outline" as const,
