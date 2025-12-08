@@ -118,7 +118,7 @@ const ExampleSection = () => {
                       <tr key={index} className="border-b border-purple-100 last:border-b-0 align-top">
                         <td className="py-2 px-2 text-foreground font-medium align-middle">
                           <div>{lead.name.split(' ')[0]}</div>
-                          <div className="text-muted-foreground font-normal">{lead.name.split(' ').slice(1).join(' ')}</div>
+                          <div className="text-muted-foreground">{lead.name.split(' ').slice(1).join(' ')}</div>
                         </td>
                         <td className="py-2 px-2">
                           <span className={`${lead.typeColor} text-white px-2 py-0.5 rounded-full text-[10px] font-bold whitespace-nowrap`}>
