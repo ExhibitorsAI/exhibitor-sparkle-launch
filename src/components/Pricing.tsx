@@ -30,7 +30,6 @@ const Pricing = () => {
       popular: true,
       features: [
         "All Starter features",
-        "5 event package",
         "Pre-engagement add-on",
         "Better per-event value"
       ],
