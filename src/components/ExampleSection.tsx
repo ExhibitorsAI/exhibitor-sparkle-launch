@@ -104,7 +104,6 @@ const ExampleSection = () => {
                     <tr className="bg-purple-50/70">
                       <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Name</th>
                       <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Lead Type</th>
-                      <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Notes</th>
                       <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Expanded Notes</th>
                       <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Research</th>
                     </tr>
@@ -119,9 +118,6 @@ const ExampleSection = () => {
                           <span className={`${lead.typeColor} text-white px-2 py-0.5 rounded-full text-[10px] font-bold whitespace-nowrap`}>
                             {lead.type}
                           </span>
-                        </td>
-                        <td className="py-2 px-2 text-muted-foreground max-w-[100px]">
-                          <div className="line-clamp-3">{lead.notes}</div>
                         </td>
                         <td className="py-2 px-2 max-w-[180px]">
                           <div className="space-y-1">
