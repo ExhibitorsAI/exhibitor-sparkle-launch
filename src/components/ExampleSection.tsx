@@ -3,6 +3,7 @@ import { Card } from "@/components/ui/card";
 const ExampleSection = () => {
   const leads = [{
     name: "Jennifer Martinez",
+    company: "Apple Inc.",
     email: "j.martinez@apple.com",
     notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
     type: "Hot Lead",
@@ -14,6 +15,7 @@ const ExampleSection = () => {
     research: "Apple Inc. is a $3T tech giant hosting 20+ annual events. WWDC is their premier developer conference with 6,000 in-person attendees and millions streaming. Key decision-maker in events team."
   }, {
     name: "Michael Chen",
+    company: "TechCorp",
     email: "m.chen@techcorp.com",
     notes: "No notes captured",
     type: "Cold Lead",
@@ -25,6 +27,7 @@ const ExampleSection = () => {
     research: "TechCorp is a mid-size SaaS company ($50M ARR) with 500 employees. They host quarterly user conferences and an annual summit. Growing events team looking to scale operations."
   }, {
     name: "Sarah Johnson",
+    company: "Startup.io",
     email: "s.johnson@startup.io",
     notes: "Interested in nurture campaigns for Q1 launch. Wants demo next week.",
     type: "Reseller",
@@ -103,6 +106,7 @@ const ExampleSection = () => {
                   <thead>
                     <tr className="bg-purple-50/70">
                       <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Name</th>
+                      <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Company</th>
                       <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Lead Type</th>
                       <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Expanded Notes</th>
                       <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Research</th>
@@ -112,7 +116,10 @@ const ExampleSection = () => {
                     {leads.map((lead, index) => (
                       <tr key={index} className="border-b border-purple-100 last:border-b-0 align-top">
                         <td className="py-2 px-2 text-foreground font-medium whitespace-nowrap">
-                          {lead.name.split(' ')[0]}
+                          {lead.name}
+                        </td>
+                        <td className="py-2 px-2 text-muted-foreground whitespace-nowrap">
+                          {lead.company}
                         </td>
                         <td className="py-2 px-2">
                           <span className={`${lead.typeColor} text-white px-2 py-0.5 rounded-full text-[10px] font-bold whitespace-nowrap`}>
