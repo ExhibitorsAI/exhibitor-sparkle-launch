@@ -75,6 +75,7 @@ const ExampleSection = () => {
                   <thead>
                     <tr className="bg-gray-50">
                       <th className="text-left py-3 px-3 text-sm font-semibold text-gray-700 border-b border-gray-200">Name</th>
+                      <th className="text-left py-3 px-3 text-sm font-semibold text-gray-700 border-b border-gray-200">Company</th>
                       <th className="text-left py-3 px-3 text-sm font-semibold text-gray-700 border-b border-gray-200">Email</th>
                       <th className="text-left py-3 px-3 text-sm font-semibold text-gray-700 border-b border-gray-200">Notes</th>
                     </tr>
@@ -83,6 +84,7 @@ const ExampleSection = () => {
                     {leads.map((lead, index) => (
                       <tr key={index} className="border-b border-border/30 last:border-b-0">
                         <td className="py-3 px-3 text-sm text-foreground font-medium">{lead.name}</td>
+                        <td className="py-3 px-3 text-sm text-muted-foreground">{lead.company}</td>
                         <td className="py-3 px-3 text-sm text-blue-600">{lead.email}</td>
                         <td className="py-3 px-3 text-sm text-muted-foreground">{lead.notes}</td>
                       </tr>
