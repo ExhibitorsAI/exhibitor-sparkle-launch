@@ -32,7 +32,8 @@ const Pricing = () => {
         "5 events included",
         "All Starter features",
         "Pre-engagement add-on",
-        "Better per-event value"
+        "Better per-event value",
+        "Onboarding support for all users"
       ],
       buttonText: "Get Started",
       buttonVariant: "default" as const,
