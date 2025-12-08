@@ -47,7 +47,7 @@ const Pricing = () => {
 
         {/* Pricing Cards */}
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {plans.map((plan, index) => <Card key={index} className={`p-8 relative ${plan.highlighted ? "border-4 border-purple-400 shadow-2xl scale-105" : "border-border"}`}>
+          {plans.map((plan, index) => <Card key={index} className={`p-8 relative ${plan.highlighted ? "border-4 border-purple-400 shadow-2xl scale-105 bg-gradient-to-br from-purple-50 via-white to-purple-100" : "border-border"}`}>
               {plan.popular && <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-600 text-white">
                   Most Popular
                 </Badge>}
