@@ -52,7 +52,7 @@ const Index = () => {
               </a>
             </div>
             <p className="text-white/60 text-sm mt-8">
-              © 2025 Exhibitor Tech, LLC. All rights reserved.
+              © 2025 Exhibitor Tech, Inc. All rights reserved.
             </p>
           </div>
         </div>
