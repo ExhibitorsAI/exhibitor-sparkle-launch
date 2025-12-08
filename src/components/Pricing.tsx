@@ -22,7 +22,7 @@ const Pricing = () => {
       highlighted: false
     },
     {
-      name: "5 Events Pack",
+      name: "5 Event Pro Pack",
       price: "$1,250",
       period: "($250/event)",
       description: "Up to 500 leads/event",
