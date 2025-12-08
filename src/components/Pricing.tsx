@@ -31,6 +31,7 @@ const Pricing = () => {
       features: [
         "All Starter features",
         "5 event package",
+        "Comes with pre-engagement add-on",
         "Better per-event value",
         "Volume discount"
       ],
