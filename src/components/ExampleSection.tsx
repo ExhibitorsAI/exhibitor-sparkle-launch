@@ -45,10 +45,10 @@ const ExampleSection = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Sales personalization at scale
+            Turn your messy lead list into immediate, personalized, sales engagement.
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Turn your messy lead list into immediate, personalized, sales engagement.
+            Sales personalization at scale
           </p>
         </div>
 
