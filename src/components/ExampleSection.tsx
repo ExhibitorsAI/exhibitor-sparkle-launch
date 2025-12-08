@@ -120,7 +120,7 @@ const ExampleSection = () => {
                           <div>{lead.name.split(' ')[0]}</div>
                           <div className="text-muted-foreground">{lead.name.split(' ').slice(1).join(' ')}</div>
                         </td>
-                        <td className="py-2 px-2">
+                        <td className="py-2 px-2 align-middle">
                           <span className={`${lead.typeColor} text-white px-2 py-0.5 rounded-full text-[10px] font-bold whitespace-nowrap`}>
                             {lead.type}
                           </span>
