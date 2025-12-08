@@ -7,7 +7,7 @@ const Pricing = () => {
   const plans = [
     {
       name: "Starter",
-      price: "$99",
+      price: "$499",
       period: "",
       description: "Perfect for a strategic trade show",
       features: [
