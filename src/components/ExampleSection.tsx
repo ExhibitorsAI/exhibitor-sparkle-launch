@@ -1,19 +1,43 @@
 import { Card } from "@/components/ui/card";
+
 const ExampleSection = () => {
   const leads = [{
     name: "Jennifer Martinez",
     email: "j.martinez@apple.com",
-    notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up."
+    notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
+    type: "Hot Lead",
+    typeColor: "bg-red-500",
+    expandedNotes: {
+      needs: "Jennifer is organizing Apple's flagship WWDC 2026 event expecting 6,000+ attendees. She requires a seamless automated lead capture system and personalized follow-up workflows to manage high-volume attendee engagement.",
+      solutions: "Propose our enterprise lead capture suite with real-time badge scanning, automated CRM sync, and AI-powered personalized email sequences. Emphasize our experience with large-scale tech conferences."
+    },
+    research: "Apple Inc. is a $3T tech giant hosting 20+ annual events. WWDC is their premier developer conference with 6,000 in-person attendees and millions streaming. Key decision-maker in events team."
   }, {
     name: "Michael Chen",
     email: "m.chen@techcorp.com",
-    notes: "No notes captured"
+    notes: "No notes captured",
+    type: "Cold Lead",
+    typeColor: "bg-blue-500",
+    expandedNotes: {
+      needs: "Limited information available. Michael showed initial interest by visiting booth but no specific requirements were discussed or documented during the interaction.",
+      solutions: "Send introductory nurture sequence highlighting our value proposition. Schedule discovery call to understand their event management needs and current pain points."
+    },
+    research: "TechCorp is a mid-size SaaS company ($50M ARR) with 500 employees. They host quarterly user conferences and an annual summit. Growing events team looking to scale operations."
   }, {
     name: "Sarah Johnson",
     email: "s.johnson@startup.io",
-    notes: "Interested in nurture campaigns for Q1 launch. Wants demo next week."
+    notes: "Interested in nurture campaigns for Q1 launch. Wants demo next week.",
+    type: "Reseller",
+    typeColor: "bg-orange-500",
+    expandedNotes: {
+      needs: "Sarah's startup is launching Q1 and needs robust nurture campaign capabilities. She's actively evaluating solutions and requested a product demonstration for the following week.",
+      solutions: "Prioritize demo scheduling within 48 hours. Prepare custom presentation showcasing nurture automation features. Discuss potential reseller partnership given their agency background."
+    },
+    research: "Startup.io is a fast-growing event marketing agency serving 50+ clients. They're seeking white-label solutions to offer clients. High potential for recurring revenue through reseller agreement."
   }];
-  return <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
+
+  return (
+    <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
       <div className="container mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
@@ -25,39 +49,113 @@ const ExampleSection = () => {
           </p>
         </div>
 
-        {/* Content Grid - Side by side */}
-        <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
-          {/* Lead Capture Table */}
+        {/* Before/After Labels */}
+        <div className="grid md:grid-cols-2 gap-6 max-w-7xl mx-auto mb-4">
+          <div className="text-center">
+            <span className="inline-block bg-gray-200 text-gray-700 px-4 py-1 rounded-full text-sm font-semibold">BEFORE</span>
+          </div>
+          <div className="text-center">
+            <span className="inline-block bg-gradient-to-r from-purple-500 to-violet-600 text-white px-4 py-1 rounded-full text-sm font-semibold">AFTER</span>
+          </div>
+        </div>
+
+        {/* Content Grid - Before & After Side by Side */}
+        <div className="grid md:grid-cols-2 gap-6 max-w-7xl mx-auto mb-8">
+          {/* BEFORE: Lead Capture Table */}
           <Card className="bg-white border border-border/50 shadow-sm overflow-hidden">
-            <div className="bg-blue-50 px-5 py-3 border-b border-blue-100">
+            <div className="bg-gray-100 px-5 py-3 border-b border-gray-200">
               <h3 className="text-lg font-semibold text-foreground">Leads Captured at Event</h3>
             </div>
             <div className="p-5">
               <div className="overflow-x-auto">
                 <table className="w-full">
                   <thead>
-                    <tr className="bg-blue-50/70">
-                      <th className="text-left py-3 px-3 text-sm font-semibold text-blue-900/80 border-b border-blue-100">Name</th>
-                      <th className="text-left py-3 px-3 text-sm font-semibold text-blue-900/80 border-b border-blue-100">Email</th>
-                      <th className="text-left py-3 px-3 text-sm font-semibold text-blue-900/80 border-b border-blue-100">Notes</th>
+                    <tr className="bg-gray-50">
+                      <th className="text-left py-3 px-3 text-sm font-semibold text-gray-700 border-b border-gray-200">Name</th>
+                      <th className="text-left py-3 px-3 text-sm font-semibold text-gray-700 border-b border-gray-200">Email</th>
+                      <th className="text-left py-3 px-3 text-sm font-semibold text-gray-700 border-b border-gray-200">Notes</th>
                     </tr>
                   </thead>
                   <tbody>
-                    {leads.map((lead, index) => <tr key={index} className="border-b border-border/30 last:border-b-0">
+                    {leads.map((lead, index) => (
+                      <tr key={index} className="border-b border-border/30 last:border-b-0">
                         <td className="py-3 px-3 text-sm text-foreground font-medium">{lead.name}</td>
                         <td className="py-3 px-3 text-sm text-blue-600">{lead.email}</td>
                         <td className="py-3 px-3 text-sm text-muted-foreground">{lead.notes}</td>
-                      </tr>)}
+                      </tr>
+                    ))}
                   </tbody>
                 </table>
               </div>
             </div>
           </Card>
 
-          {/* AI-Generated Email */}
-          <Card className="bg-white border border-border/50 shadow-sm overflow-hidden">
-            <div className="bg-blue-50 px-5 py-3 border-b border-blue-100">
-              <h3 className="text-lg font-semibold text-foreground">AI-Generated Email</h3>
+          {/* AFTER: Enhanced Lead Intelligence Table */}
+          <Card className="bg-white border-2 border-purple-200 shadow-lg overflow-hidden">
+            <div className="bg-gradient-to-r from-purple-100 to-violet-100 px-5 py-3 border-b border-purple-200">
+              <h3 className="text-lg font-semibold text-foreground flex items-center gap-2">
+                <span className="text-purple-600">✨</span> AI-Enhanced Lead Intelligence
+              </h3>
+            </div>
+            <div className="p-4">
+              <div className="overflow-x-auto">
+                <table className="w-full text-xs">
+                  <thead>
+                    <tr className="bg-purple-50/70">
+                      <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Name</th>
+                      <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Lead Type</th>
+                      <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Notes</th>
+                      <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Expanded Notes</th>
+                      <th className="text-left py-2 px-2 font-semibold text-purple-900 border-b border-purple-200">Research</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {leads.map((lead, index) => (
+                      <tr key={index} className="border-b border-purple-100 last:border-b-0 align-top">
+                        <td className="py-2 px-2 text-foreground font-medium whitespace-nowrap">
+                          {lead.name.split(' ')[0]}
+                        </td>
+                        <td className="py-2 px-2">
+                          <span className={`${lead.typeColor} text-white px-2 py-0.5 rounded-full text-[10px] font-bold whitespace-nowrap`}>
+                            {lead.type}
+                          </span>
+                        </td>
+                        <td className="py-2 px-2 text-muted-foreground max-w-[100px]">
+                          <div className="line-clamp-3">{lead.notes}</div>
+                        </td>
+                        <td className="py-2 px-2 max-w-[180px]">
+                          <div className="space-y-1">
+                            <div>
+                              <span className="font-bold text-green-700">Needs:</span>
+                              <p className="text-muted-foreground line-clamp-2">{lead.expandedNotes.needs}</p>
+                            </div>
+                            <div>
+                              <span className="font-bold text-blue-700">Solutions:</span>
+                              <p className="text-muted-foreground line-clamp-2">{lead.expandedNotes.solutions}</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td className="py-2 px-2 text-muted-foreground max-w-[140px]">
+                          <div className="line-clamp-4 bg-amber-50 p-1.5 rounded border border-amber-200">
+                            {lead.research}
+                          </div>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </Card>
+        </div>
+
+        {/* AI-Generated Email - Full Width at Bottom */}
+        <div className="max-w-3xl mx-auto">
+          <Card className="bg-white border-2 border-purple-200 shadow-lg overflow-hidden">
+            <div className="bg-gradient-to-r from-purple-100 to-violet-100 px-5 py-3 border-b border-purple-200">
+              <h3 className="text-lg font-semibold text-foreground flex items-center gap-2">
+                <span className="text-purple-600">✨</span> AI-Generated Email
+              </h3>
             </div>
             <div className="p-5">
               <div className="space-y-1 mb-4 pb-3 border-b border-border/30">
@@ -82,7 +180,7 @@ const ExampleSection = () => {
                 </div>
               </div>
               <div className="mt-4 pt-3 border-t border-border/30">
-                <p className="text-xs text-blue-600 italic">
+                <p className="text-xs text-purple-600 italic">
                   ✨ Every email is uniquely crafted using AI to reference specific details from your booth conversations
                 </p>
               </div>
@@ -90,6 +188,8 @@ const ExampleSection = () => {
           </Card>
         </div>
       </div>
-    </section>;
+    </section>
+  );
 };
+
 export default ExampleSection;
