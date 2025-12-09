@@ -5,7 +5,7 @@ const ExampleSection = () => {
     name: "Jennifer Martinez",
     company: "Apple Inc.",
     email: "j.martinez@apple.com",
-    notes: "Planning 2026 WWDC with 2,000+ attendees. Looking for Hyatt properties in Denver.",
+    notes: "Planning 2026 WWDC with 6,000+ attendees. Denver.",
     type: "Hot Lead",
     typeColor: "bg-red-500",
     expandedNotes: {
