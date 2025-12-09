@@ -4,6 +4,7 @@ import Testimonial from "@/components/Testimonial";
 import ProblemsAndSolutions from "@/components/ProblemsAndSolutions";
 import ExampleSection from "@/components/ExampleSection";
 import LogosSection from "@/components/LogosSection";
+import Benefits from "@/components/Benefits";
 import Pricing from "@/components/Pricing";
 import ProposalCTA from "@/components/ProposalCTA";
 
@@ -22,6 +23,8 @@ const Index = () => {
         <ProblemsAndSolutions />
         
         <ExampleSection />
+        
+        <Benefits />
         
         <LogosSection />
         
