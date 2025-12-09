@@ -19,7 +19,7 @@ const Pricing = () => {
     description: "Best value for regular exhibitors",
     
     popular: true,
-    features: ["5 events included", "All Starter features", "Pre-engagement add-on", "Better per-event value", "Onboarding support for all users"],
+    features: ["5 events included", "All Starter features", "Pre-engagement add-on", "Onboarding support for all users"],
     buttonText: "Get Started",
     buttonVariant: "default" as const,
     highlighted: true
