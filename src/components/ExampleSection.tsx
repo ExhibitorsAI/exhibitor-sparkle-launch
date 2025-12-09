@@ -5,12 +5,12 @@ const ExampleSection = () => {
     name: "Jennifer Martinez",
     company: "Apple Inc.",
     email: "j.martinez@apple.com",
-    notes: "Planning 2026 WWDC with 6,000+ attendees. Needs automated lead capture and personalized follow-up.",
+    notes: "Planning 2026 WWDC with 2,000+ attendees. Looking for Hyatt properties in Denver.",
     type: "Hot Lead",
     typeColor: "bg-red-500",
     expandedNotes: {
-      needs: "Jennifer is organizing Apple's flagship WWDC 2026 event expecting 6,000+ attendees. She requires a seamless automated lead capture system and personalized follow-up workflows to manage high-volume attendee engagement.",
-      solutions: "Propose our enterprise lead capture suite with real-time badge scanning, automated CRM sync, and AI-powered personalized email sequences. Emphasize our experience with large-scale tech conferences."
+      needs: "Jennifer is organizing Apple's flagship WWDC 2026 event expecting 2,000+ attendees. She is actively searching for Hyatt hotel properties in Denver to accommodate her event guests and conference attendees.",
+      solutions: "Present our Denver Hyatt portfolio including Grand Hyatt Denver and Hyatt Regency Denver. Highlight group booking capabilities, meeting spaces, and proximity to convention center. Schedule property tour."
     },
     research: "Apple Inc. is a $3T tech giant hosting 20+ annual events. WWDC is their premier developer conference with 6,000 in-person attendees and millions streaming. Key decision-maker in events team."
   }, {
