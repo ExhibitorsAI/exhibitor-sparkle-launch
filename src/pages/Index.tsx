@@ -22,9 +22,9 @@ const Index = () => {
         
         <ProblemsAndSolutions />
         
-        <ExampleSection />
-        
         <Benefits />
+        
+        <ExampleSection />
         
         <LogosSection />
         
