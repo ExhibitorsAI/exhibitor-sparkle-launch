@@ -75,7 +75,12 @@ const Pricing = () => {
                   </li>)}
               </ul>
 
-              <Button variant={plan.buttonVariant} className="w-full" size="lg">
+              <Button 
+                variant={plan.buttonVariant} 
+                className="w-full" 
+                size="lg"
+                onClick={() => window.open('https://5j5ywgl6e54.typeform.com/to/C9LUHQ2t', '_blank')}
+              >
                 {plan.buttonText}
               </Button>
             </Card>)}
