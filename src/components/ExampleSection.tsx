@@ -52,8 +52,8 @@ const ExampleSection = () => {
           </p>
         </div>
 
-        {/* Before/After Labels */}
-        <div className="grid md:grid-cols-2 gap-6 max-w-7xl mx-auto mb-4">
+        {/* Before/After Labels - Hidden on mobile */}
+        <div className="hidden md:grid md:grid-cols-2 gap-6 max-w-7xl mx-auto mb-4">
           <div className="text-center">
             <span className="inline-block bg-gray-200 text-gray-700 px-4 py-1 rounded-full text-sm font-semibold">BEFORE</span>
           </div>
@@ -66,8 +66,11 @@ const ExampleSection = () => {
         <div className="grid md:grid-cols-2 gap-6 max-w-7xl mx-auto mb-8">
           {/* BEFORE: Lead Capture Table */}
           <Card className="bg-white border border-border/50 shadow-sm overflow-hidden">
-            <div className="bg-gray-100 px-5 py-3 border-b border-gray-200">
-              <h3 className="text-lg font-semibold text-foreground">Leads Captured at Event</h3>
+            <div className="bg-gray-100 px-4 md:px-5 py-3 border-b border-gray-200">
+              <div className="flex items-center justify-between">
+                <h3 className="text-base md:text-lg font-semibold text-foreground">Leads Captured at Event</h3>
+                <span className="md:hidden inline-block bg-gray-200 text-gray-700 px-3 py-0.5 rounded-full text-xs font-semibold">BEFORE</span>
+              </div>
             </div>
             <div className="p-5">
               <div className="overflow-x-auto">
@@ -97,10 +100,13 @@ const ExampleSection = () => {
 
           {/* AFTER: Enhanced Lead Intelligence Table */}
           <Card className="bg-white border-2 border-purple-200 shadow-lg overflow-hidden">
-            <div className="bg-gradient-to-r from-purple-100 to-violet-100 px-5 py-3 border-b border-purple-200">
-              <h3 className="text-lg font-semibold text-foreground flex items-center gap-2">
-                <span className="text-purple-600">✨</span> AI-Enhanced Lead Intelligence
-              </h3>
+            <div className="bg-gradient-to-r from-purple-100 to-violet-100 px-4 md:px-5 py-3 border-b border-purple-200">
+              <div className="flex items-center justify-between">
+                <h3 className="text-base md:text-lg font-semibold text-foreground flex items-center gap-2">
+                  <span className="text-purple-600">✨</span> AI-Enhanced Lead Intelligence
+                </h3>
+                <span className="md:hidden inline-block bg-gradient-to-r from-purple-500 to-violet-600 text-white px-3 py-0.5 rounded-full text-xs font-semibold">AFTER</span>
+              </div>
             </div>
             <div className="p-4">
               <div className="overflow-x-auto">
