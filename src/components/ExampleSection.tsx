@@ -1,4 +1,5 @@
 import { Card } from "@/components/ui/card";
+import { ScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const ExampleSection = () => {
   const leads = [{
@@ -43,14 +44,16 @@ const ExampleSection = () => {
     <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
       <div className="container mx-auto px-6">
         {/* Header */}
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Turn your messy lead list into immediate, personalized, sales engagement.
-          </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Sales personalization at scale
-          </p>
-        </div>
+        <ScrollAnimation>
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
+              Turn your messy lead list into immediate, personalized, sales engagement.
+            </h2>
+            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+              Sales personalization at scale
+            </p>
+          </div>
+        </ScrollAnimation>
 
         {/* Before/After Labels - Hidden on mobile */}
         <div className="hidden md:grid md:grid-cols-2 gap-6 max-w-7xl mx-auto mb-4">
@@ -63,6 +66,7 @@ const ExampleSection = () => {
         </div>
 
         {/* Content Grid - Before & After Side by Side */}
+        <ScrollAnimation delay={200}>
         <div className="grid md:grid-cols-2 gap-6 max-w-7xl mx-auto mb-8">
           {/* BEFORE: Lead Capture Table */}
           <Card className="bg-white border border-border/50 shadow-sm overflow-hidden">
@@ -175,8 +179,10 @@ const ExampleSection = () => {
             </div>
           </Card>
         </div>
+        </ScrollAnimation>
 
         {/* AI-Generated Email - Full Width at Bottom */}
+        <ScrollAnimation delay={400}>
         <div className="max-w-3xl mx-auto">
           <Card className="bg-white border-2 border-purple-200 shadow-lg overflow-hidden">
             <div className="bg-gradient-to-r from-purple-100 to-violet-100 px-5 py-3 border-b border-purple-200">
@@ -214,6 +220,7 @@ const ExampleSection = () => {
             </div>
           </Card>
         </div>
+        </ScrollAnimation>
       </div>
     </section>
   );

@@ -1,9 +1,12 @@
+import { ScrollAnimation } from "@/hooks/use-scroll-animation";
+
 const Testimonial = () => {
   return (
     <section className="py-20 bg-background">
       <div className="container mx-auto px-6">
-        <div className="max-w-4xl mx-auto">
-          <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-lg">
+        <ScrollAnimation>
+          <div className="max-w-4xl mx-auto">
+            <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-lg">
             <iframe
               src="https://www.youtube.com/embed/5Xq2yO_HoO0"
               className="absolute inset-0 w-full h-full"
@@ -12,8 +15,9 @@ const Testimonial = () => {
               allowFullScreen
               title="Exhibitors AI Promo"
             />
+            </div>
           </div>
-        </div>
+        </ScrollAnimation>
       </div>
     </section>
   );
