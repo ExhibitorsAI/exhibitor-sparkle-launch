@@ -32,7 +32,7 @@ const Benefits = () => {
             return (
               <Card 
                 key={index}
-                className="aspect-square flex flex-col items-center justify-center text-center p-8 bg-gradient-to-br from-primary/10 to-primary/5 border-primary/20 hover:shadow-lg transition-shadow"
+                className="aspect-auto md:aspect-square flex flex-col items-center justify-center text-center p-6 md:p-8 bg-gradient-to-br from-primary/10 to-primary/5 border-primary/20 hover:shadow-lg transition-shadow"
               >
                 <Icon className="w-12 h-12 text-primary mb-4" />
                 <span className="text-6xl md:text-7xl font-bold bg-gradient-to-r from-primary to-violet-500 bg-clip-text text-transparent">

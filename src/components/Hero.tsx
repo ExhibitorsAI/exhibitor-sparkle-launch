@@ -38,20 +38,20 @@ const Hero = () => {
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed bg-pink-200/40 backdrop-blur-md px-6 py-4 rounded-xl border border-pink-300/30 shadow-lg">Turns every booth conversation into a personalized sales engagement—in seconds.</p>
           
           {/* Melanie Lucero */}
-          <div className="flex items-center justify-center gap-8 mt-16">
+          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 mt-12 md:mt-16">
             <img 
               src={melanieLucero} 
               alt="Melanie Lucero" 
-              className="w-32 h-32 rounded-full object-cover border-4 border-pink-300 shadow-lg"
+              className="w-20 h-20 md:w-32 md:h-32 rounded-full object-cover border-4 border-pink-300 shadow-lg"
             />
-            <div className="text-left">
-              <p className="text-primary-foreground font-semibold italic text-3xl mb-3">"A Game Changer"</p>
-              <p className="text-primary-foreground font-medium text-lg">Melanie Lucero</p>
-              <p className="text-primary-foreground/70 text-base">Director of Sales Optimization</p>
+            <div className="text-center md:text-left">
+              <p className="text-primary-foreground font-semibold italic text-xl md:text-3xl mb-2 md:mb-3">"A Game Changer"</p>
+              <p className="text-primary-foreground font-medium text-base md:text-lg">Melanie Lucero</p>
+              <p className="text-primary-foreground/70 text-sm md:text-base">Director of Sales Optimization</p>
               <img 
                 src={ballysLogo} 
                 alt="Bally's" 
-                className="h-8 object-contain mt-2"
+                className="h-6 md:h-8 object-contain mt-2 mx-auto md:mx-0"
               />
             </div>
           </div>
