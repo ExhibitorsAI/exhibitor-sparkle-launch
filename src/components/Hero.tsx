@@ -4,7 +4,7 @@ import melanieLucero from "@/assets/melanie-lucero.jpg";
 import ballysLogo from "@/assets/logos/ballys-logo.png";
 
 const Hero = () => {
-  return <section className="relative min-h-[94vh] flex items-center justify-center bg-gradient-hero overflow-hidden">
+  return <section className="relative min-h-[94vh] flex items-center justify-center bg-gradient-hero overflow-hidden pt-20 md:pt-0">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img src={heroImage} alt="Modern exhibition hall with networking professionals" className="w-full h-full object-cover object-top opacity-50" />
