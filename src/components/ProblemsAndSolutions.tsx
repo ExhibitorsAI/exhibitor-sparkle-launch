@@ -1,27 +1,33 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Mail, Zap, Table, ChevronsRight, Clock, Cloud } from "lucide-react";
+import { ScrollAnimation } from "@/hooks/use-scroll-animation";
+
 const ProblemsAndSolutions = () => {
   return <section id="problem" className="py-20 px-6 bg-background">
       <div className="container max-w-6xl mx-auto space-y-12">
-        <div className="text-center">
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-2">
-              Immediate engagement with prospects
-          </h2>
-          
-        </div>
+        <ScrollAnimation>
+          <div className="text-center">
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-2">
+                Immediate engagement with prospects
+            </h2>
+          </div>
+        </ScrollAnimation>
 
         <div className="space-y-6">
           {/* Headers */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="text-center">
-              <h3 className="text-2xl font-bold text-red-600">Your Process Today</h3>
+          <ScrollAnimation delay={100}>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="text-center">
+                <h3 className="text-2xl font-bold text-red-600">Your Process Today</h3>
+              </div>
+              <div className="text-center">
+                <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">1-Hour Solution</h3>
+              </div>
             </div>
-            <div className="text-center">
-              <h3 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">1-Hour Solution</h3>
-            </div>
-          </div>
+          </ScrollAnimation>
 
           {/* Row 1 */}
+          <ScrollAnimation delay={200}>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Card className="border-2 border-red-200 bg-red-50">
               <CardContent className="p-6">
@@ -51,8 +57,10 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
           </div>
+          </ScrollAnimation>
 
           {/* Row 2 */}
+          <ScrollAnimation delay={300}>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Card className="border-2 border-red-200 bg-red-50">
               <CardContent className="p-6">
@@ -86,8 +94,10 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
           </div>
+          </ScrollAnimation>
 
           {/* Row 3 */}
+          <ScrollAnimation delay={400}>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Card className="border-2 border-red-200 bg-red-50">
               <CardContent className="p-6">
@@ -117,6 +127,7 @@ const ProblemsAndSolutions = () => {
               </CardContent>
             </Card>
           </div>
+          </ScrollAnimation>
         </div>
       </div>
     </section>;

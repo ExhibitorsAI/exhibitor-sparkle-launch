@@ -2,6 +2,8 @@ import { Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { ScrollAnimation } from "@/hooks/use-scroll-animation";
+
 const Pricing = () => {
   const plans = [{
     name: "Starter",
@@ -36,18 +38,22 @@ const Pricing = () => {
   return <section id="pricing" className="py-20 bg-gradient-to-b from-white via-purple-50 to-purple-100">
       <div className="container mx-auto px-6">
         {/* Header */}
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-            Plans Designed to Scale With Your Events
-          </h2>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Choose the perfect plan for your trade show needs
-          </p>
-        </div>
+        <ScrollAnimation>
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+              Plans Designed to Scale With Your Events
+            </h2>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+              Choose the perfect plan for your trade show needs
+            </p>
+          </div>
+        </ScrollAnimation>
 
         {/* Pricing Cards */}
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {plans.map((plan, index) => <Card key={index} className={`p-6 md:p-8 relative ${plan.highlighted ? "border-4 border-purple-400 shadow-2xl md:scale-105 bg-gradient-to-br from-purple-50 via-white to-purple-100" : "border-border"}`}>
+          {plans.map((plan, index) => (
+            <ScrollAnimation key={index} delay={index * 150}>
+              <Card className={`p-6 md:p-8 relative ${plan.highlighted ? "border-4 border-purple-400 shadow-2xl md:scale-105 bg-gradient-to-br from-purple-50 via-white to-purple-100" : "border-border"}`}>
               {plan.popular && <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-600 text-white">
                   Most Popular
                 </Badge>}
@@ -83,7 +89,9 @@ const Pricing = () => {
               >
                 {plan.buttonText}
               </Button>
-            </Card>)}
+            </Card>
+          </ScrollAnimation>
+          ))}
         </div>
       </div>
     </section>;
