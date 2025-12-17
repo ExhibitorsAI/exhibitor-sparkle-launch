@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ScrollAnimation } from "@/hooks/use-scroll-animation";
-
 const Pricing = () => {
   const plans = [{
     name: "Starter",
@@ -19,7 +18,6 @@ const Pricing = () => {
     price: "$1,999",
     period: "$399/event",
     description: "Best value for regular exhibitors",
-    
     popular: true,
     features: ["5 events included", "All Starter features", "Pre-engagement add-on", "Onboarding support for all users"],
     buttonText: "Get Started",
@@ -51,8 +49,7 @@ const Pricing = () => {
 
         {/* Pricing Cards */}
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {plans.map((plan, index) => (
-            <ScrollAnimation key={index} delay={index * 150}>
+          {plans.map((plan, index) => <ScrollAnimation key={index} delay={index * 150}>
               <Card className={`p-6 md:p-8 relative h-full flex flex-col ${plan.highlighted ? "border-4 border-purple-400 shadow-2xl md:scale-105 bg-gradient-to-br from-purple-50 via-white to-purple-100" : "border-border"}`}>
               {plan.popular && <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-600 text-white">
                   Most Popular
@@ -67,9 +64,7 @@ const Pricing = () => {
                   <span className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-purple-300 via-purple-400 to-violet-500 bg-clip-text text-transparent">
                     {plan.price}
                   </span>
-                  <span className="text-muted-foreground">
-                    {plan.period}
-                  </span>
+                  
                 </div>
                 <p className="text-muted-foreground">{plan.description}</p>
               </div>
@@ -81,17 +76,11 @@ const Pricing = () => {
                   </li>)}
               </ul>
 
-              <Button 
-                variant={plan.buttonVariant} 
-                className="w-full mt-auto" 
-                size="lg"
-                onClick={() => window.open('https://5j5ywgl6e54.typeform.com/to/C9LUHQ2t', '_blank')}
-              >
+              <Button variant={plan.buttonVariant} className="w-full mt-auto" size="lg" onClick={() => window.open('https://5j5ywgl6e54.typeform.com/to/C9LUHQ2t', '_blank')}>
                 {plan.buttonText}
               </Button>
             </Card>
-          </ScrollAnimation>
-          ))}
+          </ScrollAnimation>)}
         </div>
       </div>
     </section>;
