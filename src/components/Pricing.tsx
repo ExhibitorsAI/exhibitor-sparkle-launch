@@ -28,7 +28,7 @@ const Pricing = () => {
     price: "Custom",
     period: "",
     description: "Unlimited leads",
-    features: ["All Pro features", "Dedicated account team", "Custom integrations", "Volume discounts"],
+    features: ["All Pro Pack features", "Dedicated account team", "Custom integrations", "Volume discounts"],
     buttonText: "Contact Sales",
     buttonVariant: "outline" as const,
     highlighted: false
