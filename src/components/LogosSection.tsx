@@ -31,7 +31,7 @@ const LogosSection = () => {
               <div className="text-center md:text-left">
                 <blockquote className="text-base md:text-lg text-foreground/90 italic leading-relaxed mb-4 whitespace-pre-line">"We know that trade shows are a key sales channel today. But only if you follow-up with your leads!
 
-We see over and over again that B2B sellers walk away from events with a long list of leads, only to squander the opportunities by not following-up quickly enough.
+B2B sellers walk away from events with a long list of leads, only to squander the opportunities by not following-up quickly enough.
 
 Exhibitors.ai is here to solve this problem, and it will be a boon to the whole events industry."</blockquote>
                 <div>
