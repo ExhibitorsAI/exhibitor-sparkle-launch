@@ -14,7 +14,7 @@ const Pricing = () => {
     buttonVariant: "outline" as const,
     highlighted: false
   }, {
-    name: "5 Event Pro Pack",
+    name: "Pro Pack",
     price: "$1,999",
     period: "$399/event",
     description: "Best value for regular exhibitors",
