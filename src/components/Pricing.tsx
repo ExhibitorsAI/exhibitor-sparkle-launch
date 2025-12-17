@@ -53,7 +53,7 @@ const Pricing = () => {
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {plans.map((plan, index) => (
             <ScrollAnimation key={index} delay={index * 150}>
-              <Card className={`p-6 md:p-8 relative ${plan.highlighted ? "border-4 border-purple-400 shadow-2xl md:scale-105 bg-gradient-to-br from-purple-50 via-white to-purple-100" : "border-border"}`}>
+              <Card className={`p-6 md:p-8 relative h-full flex flex-col ${plan.highlighted ? "border-4 border-purple-400 shadow-2xl md:scale-105 bg-gradient-to-br from-purple-50 via-white to-purple-100" : "border-border"}`}>
               {plan.popular && <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-600 text-white">
                   Most Popular
                 </Badge>}
@@ -74,7 +74,7 @@ const Pricing = () => {
                 <p className="text-muted-foreground">{plan.description}</p>
               </div>
 
-              <ul className="space-y-3 mb-8">
+              <ul className="space-y-3 mb-8 flex-grow">
                 {plan.features.map((feature, idx) => <li key={idx} className="flex items-start gap-2">
                     <Check className="w-5 h-5 text-purple-600 flex-shrink-0 mt-0.5" />
                     <span className="text-foreground">{feature}</span>
@@ -83,7 +83,7 @@ const Pricing = () => {
 
               <Button 
                 variant={plan.buttonVariant} 
-                className="w-full" 
+                className="w-full mt-auto" 
                 size="lg"
                 onClick={() => window.open('https://5j5ywgl6e54.typeform.com/to/C9LUHQ2t', '_blank')}
               >
