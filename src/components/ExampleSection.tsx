@@ -43,7 +43,7 @@ const ExampleSection = () => {
         {/* Header */}
         <ScrollAnimation>
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">Turn your messy lead list into immediate sales engagement.</h2>
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">Turn your messy lead list into immediate sales engagement</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
               Sales personalization at scale
             </p>
