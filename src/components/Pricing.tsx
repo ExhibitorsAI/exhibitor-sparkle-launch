@@ -1,5 +1,4 @@
 import { Check } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ScrollAnimation } from "@/hooks/use-scroll-animation";
@@ -10,8 +9,6 @@ const Pricing = () => {
     period: "",
     description: "Perfect for a strategic trade show",
     features: ["1 event included", "Auto-enrichment for all leads", "Lead Management dashboard", "AI-personalized follow-up emails", "Email support"],
-    buttonText: "Get Started",
-    buttonVariant: "outline" as const,
     highlighted: false
   }, {
     name: "Pro Pack",
@@ -20,8 +17,6 @@ const Pricing = () => {
     description: "Best value for regular exhibitors",
     popular: true,
     features: ["All Starter features", "5 events included", "AI Profile Creation", "Pre-engagement outreach to schedule meetings onsite", "Know-Before-You-Go Trainings", "Priority Support"],
-    buttonText: "Get Started",
-    buttonVariant: "default" as const,
     highlighted: true
   }, {
     name: "Enterprise",
@@ -29,8 +24,6 @@ const Pricing = () => {
     period: "",
     description: "Unlimited leads",
     features: ["All Pro Pack features", "Dedicated account team", "Custom integrations", "Volume discounts"],
-    buttonText: "Contact Sales",
-    buttonVariant: "outline" as const,
     highlighted: false
   }];
   return <section id="pricing" className="py-20 bg-gradient-to-b from-white via-purple-50 to-purple-100">
@@ -69,16 +62,12 @@ const Pricing = () => {
                 <p className="text-muted-foreground">{plan.description}</p>
               </div>
 
-              <ul className="space-y-3 mb-8 flex-grow">
+              <ul className="space-y-3 flex-grow">
                 {plan.features.map((feature, idx) => <li key={idx} className="flex items-start gap-2">
                     <Check className="w-5 h-5 text-purple-600 flex-shrink-0 mt-0.5" />
                     <span className="text-foreground">{feature}</span>
                   </li>)}
               </ul>
-
-              <Button variant={plan.buttonVariant} className="w-full mt-auto" size="lg" onClick={() => window.open('https://5j5ywgl6e54.typeform.com/to/C9LUHQ2t', '_blank')}>
-                {plan.buttonText}
-              </Button>
             </Card>
           </ScrollAnimation>)}
         </div>
