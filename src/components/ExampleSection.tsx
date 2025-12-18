@@ -1,6 +1,5 @@
 import { Card } from "@/components/ui/card";
 import { ScrollAnimation } from "@/hooks/use-scroll-animation";
-
 const ExampleSection = () => {
   const leads = [{
     name: "Jennifer Martinez",
@@ -39,16 +38,12 @@ const ExampleSection = () => {
     },
     research: "Startup.io is a fast-growing event marketing agency serving 50+ clients. They're seeking white-label solutions to offer clients. High potential for recurring revenue through reseller agreement."
   }];
-
-  return (
-    <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
+  return <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
       <div className="container mx-auto px-6">
         {/* Header */}
         <ScrollAnimation>
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Turn your messy lead list into immediate, personalized, sales engagement.
-            </h2>
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">Turn your messy lead list into immediate sales engagement.</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
               Sales personalization at scale
             </p>
@@ -88,14 +83,12 @@ const ExampleSection = () => {
                     </tr>
                   </thead>
                   <tbody>
-                    {leads.map((lead, index) => (
-                      <tr key={index} className="border-b border-border/30 last:border-b-0">
+                    {leads.map((lead, index) => <tr key={index} className="border-b border-border/30 last:border-b-0">
                         <td className="py-3 px-3 text-sm text-foreground font-medium">{lead.name}</td>
                         <td className="py-3 px-3 text-sm text-muted-foreground">{lead.company}</td>
                         <td className="py-3 px-3 text-sm text-blue-600">{lead.email}</td>
                         <td className="py-3 px-3 text-sm text-muted-foreground">{lead.notes}</td>
-                      </tr>
-                    ))}
+                      </tr>)}
                   </tbody>
                 </table>
               </div>
@@ -124,8 +117,7 @@ const ExampleSection = () => {
                     </tr>
                   </thead>
                   <tbody>
-                    {leads.map((lead, index) => (
-                      <tr key={index} className="border-b border-purple-100 last:border-b-0 align-top">
+                    {leads.map((lead, index) => <tr key={index} className="border-b border-purple-100 last:border-b-0 align-top">
                         <td className="py-2 px-2 text-foreground font-medium align-middle">
                           <div>{lead.name.split(' ')[0]}</div>
                           <div className="text-muted-foreground">{lead.name.split(' ').slice(1).join(' ')}</div>
@@ -171,8 +163,7 @@ const ExampleSection = () => {
                             </div>
                           </div>
                         </td>
-                      </tr>
-                    ))}
+                      </tr>)}
                   </tbody>
                 </table>
               </div>
@@ -222,8 +213,6 @@ const ExampleSection = () => {
         </div>
         </ScrollAnimation>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default ExampleSection;
