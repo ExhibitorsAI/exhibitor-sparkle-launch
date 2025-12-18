@@ -19,7 +19,7 @@ const Pricing = () => {
     period: "$399/event",
     description: "Best value for regular exhibitors",
     popular: true,
-    features: ["All Starter features", "5 events included", "AI Profile Creation", "Pre-engagement outreach to schedule meetings onsite", "Know-Before-You-Go Trainings"],
+    features: ["All Starter features", "5 events included", "AI Profile Creation", "Pre-engagement outreach to schedule meetings onsite", "Know-Before-You-Go Trainings", "Priority Support"],
     buttonText: "Get Started",
     buttonVariant: "default" as const,
     highlighted: true
