@@ -31,7 +31,7 @@ const Hero = () => {
             Slow follow-up
             <br />
             <span className="bg-gradient-to-r from-pink-400 to-pink-600 bg-clip-text text-transparent">
-              kills deals
+              kills sales momentum
             </span>
             .
           </h1>
