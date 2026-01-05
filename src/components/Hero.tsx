@@ -28,7 +28,8 @@ const Hero = () => {
             </span>
             .
             <br />
-            Slow follow-up{" "}
+            Slow follow-up
+            <br />
             <span className="bg-gradient-to-r from-pink-400 to-pink-600 bg-clip-text text-transparent">
               kills deals
             </span>
