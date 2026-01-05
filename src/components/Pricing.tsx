@@ -8,23 +8,19 @@ const Pricing = () => {
     price: "$499",
     period: "",
     description: "Perfect for a strategic trade show",
-    features: ["1 event included", "Auto-enrichment for all leads", "Lead Management dashboard", "AI-personalized follow-up emails", "Email support"],
-    highlighted: false
+    features: ["1 event included", "Auto-enrichment for all leads", "Lead Management dashboard", "AI-personalized follow-up emails", "Email support"]
   }, {
     name: "Pro Pack",
     price: "$1,999",
     period: "$399/event",
     description: "Best value for regular exhibitors",
-    popular: true,
-    features: ["All Starter features", "5 events included", "AI Profile Creation", "Pre-engagement outreach to schedule meetings onsite", "Know-Before-You-Go Trainings", "Priority Support"],
-    highlighted: true
+    features: ["All Starter features", "5 events included", "AI Profile Creation", "Pre-engagement outreach to schedule meetings onsite", "Know-Before-You-Go Trainings", "Priority Support"]
   }, {
     name: "Enterprise",
     price: "Custom",
     period: "",
     description: "Unlimited leads",
-    features: ["All Pro Pack features", "Dedicated account team", "Custom integrations", "Volume discounts"],
-    highlighted: false
+    features: ["All Pro Pack features", "Dedicated account team", "Custom integrations", "Volume discounts"]
   }];
   return <section id="pricing" className="py-20 bg-gradient-to-b from-white via-purple-50 to-purple-100">
       <div className="container mx-auto px-6">
@@ -43,10 +39,7 @@ const Pricing = () => {
         {/* Pricing Cards */}
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {plans.map((plan, index) => <ScrollAnimation key={index} delay={index * 150}>
-              <Card className={`p-6 md:p-8 relative h-full flex flex-col ${plan.highlighted ? "border-4 border-purple-400 shadow-2xl md:scale-105 bg-gradient-to-br from-purple-50 via-white to-purple-100" : "border-border"}`}>
-              {plan.popular && <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-600 text-white">
-                  Most Popular
-                </Badge>}
+              <Card className="p-6 md:p-8 relative h-full flex flex-col border-4 border-purple-400 shadow-2xl bg-gradient-to-br from-purple-50 via-white to-purple-100">
               
               <div className="text-center mb-6">
                 <h3 className="text-2xl font-bold text-foreground mb-2">
