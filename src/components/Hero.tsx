@@ -22,11 +22,9 @@ const Hero = () => {
       <div className="relative z-20 text-center max-w-6xl mx-auto px-6">
         <div className="animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-bold text-primary-foreground mb-6 leading-tight bg-primary/10 backdrop-blur-md px-8 py-6 rounded-2xl border border-primary/20 shadow-xl">
-            Automating messy trade show leads into
+            Automating messy trade show leads
             <br />
-            <span className="bg-gradient-to-r from-blue-300 via-purple-300 to-violet-400 bg-clip-text text-transparent">
-              personalized sales engagement
-            </span>
+            into <span className="bg-gradient-to-r from-blue-300 via-purple-300 to-violet-400 bg-clip-text text-transparent">personalized sales engagement</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed bg-pink-200/40 backdrop-blur-md px-6 py-4 rounded-xl border border-pink-300/30 shadow-lg">Turns every booth conversation into a personalized sales engagement—in seconds.</p>
