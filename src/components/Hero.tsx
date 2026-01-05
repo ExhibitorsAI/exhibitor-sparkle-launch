@@ -23,7 +23,7 @@ const Hero = () => {
         <div className="animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-bold text-primary-foreground mb-6 leading-tight bg-primary/10 backdrop-blur-md px-8 py-6 rounded-2xl border border-primary/20 shadow-xl">
             Automating messy trade show leads into{" "}
-            <span className="bg-gradient-to-r from-pink-400 to-pink-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-violet-500 bg-clip-text text-transparent">
               personalized sales engagement
             </span>
             .
