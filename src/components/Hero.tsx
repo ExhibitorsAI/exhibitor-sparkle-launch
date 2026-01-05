@@ -21,7 +21,7 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-20 text-center max-w-6xl mx-auto px-6">
         <div className="animate-fade-in">
-          <h1 className="text-5xl md:text-7xl font-bold text-primary-foreground mb-6 leading-tight bg-primary/10 backdrop-blur-md px-8 py-6 rounded-2xl border border-primary/20 shadow-xl">
+          <h1 className="text-4xl md:text-6xl font-bold text-primary-foreground mb-6 leading-tight bg-primary/10 backdrop-blur-md px-8 py-6 rounded-2xl border border-primary/20 shadow-xl">
             Automating
             <br />
             messy trade show leads
