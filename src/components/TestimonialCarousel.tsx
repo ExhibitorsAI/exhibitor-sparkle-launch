@@ -57,13 +57,15 @@ const TestimonialCarousel = () => {
           isAnimating ? "opacity-0 translate-y-2" : "opacity-100 translate-y-0"
         }`}
       >
-        <img
-          src={current.image}
-          alt={current.name}
-          className="w-20 h-20 md:w-32 md:h-32 rounded-full object-cover border-4 border-pink-300 shadow-lg"
-        />
-        <div className="text-center md:text-left max-w-md">
-          <p className="text-primary-foreground font-semibold italic text-lg md:text-2xl mb-2 md:mb-3">
+        <div className="flex-shrink-0">
+          <img
+            src={current.image}
+            alt={current.name}
+            className="w-20 h-20 md:w-32 md:h-32 rounded-full object-cover border-4 border-pink-300 shadow-lg"
+          />
+        </div>
+        <div className="text-center md:text-left w-full md:w-80 min-h-[140px] md:min-h-[160px] flex flex-col justify-center">
+          <p className="text-primary-foreground font-semibold italic text-lg md:text-2xl mb-2 md:mb-3 line-clamp-3">
             "{current.quote}"
           </p>
           <p className="text-primary-foreground font-medium text-base md:text-lg">
