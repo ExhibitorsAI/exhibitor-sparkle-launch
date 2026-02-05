@@ -8,6 +8,7 @@ interface Testimonial {
   title: string;
   company: string;
   quote: string;
+  borderColor: string;
 }
 
 const testimonials: Testimonial[] = [
@@ -17,6 +18,7 @@ const testimonials: Testimonial[] = [
     title: "Director of Sales Optimization",
     company: "Bally's",
     quote: "A Game Changer",
+    borderColor: "border-pink-300",
   },
   {
     image: kevinHoff,
@@ -24,6 +26,7 @@ const testimonials: Testimonial[] = [
     title: "CEO",
     company: "Classroom Composers",
     quote: "Exhibitors.ai gave us a clear, repeatable trade show process and helped drive a 50% increase in sales after the event.",
+    borderColor: "border-red-500",
   },
 ];
 
@@ -59,7 +62,7 @@ const TestimonialCarousel = () => {
           <img
             src={displayedTestimonial.image}
             alt={displayedTestimonial.name}
-            className="w-20 h-20 md:w-32 md:h-32 rounded-full object-cover border-4 border-primary-foreground/30 shadow-lg"
+            className={`w-20 h-20 md:w-32 md:h-32 rounded-full object-cover border-4 shadow-lg ${displayedTestimonial.borderColor}`}
           />
         </div>
         <div className="text-center md:text-left w-full md:w-96 min-h-[160px] md:min-h-[180px] flex flex-col justify-center">
