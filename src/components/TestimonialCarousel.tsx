@@ -1,16 +1,13 @@
 import { useEffect, useState } from "react";
 import melanieLucero from "@/assets/melanie-lucero.jpg";
-import ballysLogo from "@/assets/logos/ballys-logo.png";
 import kevinHoff from "@/assets/kevin-hoff.png";
-import classroomComposersLogo from "@/assets/logos/classroom-composers-logo.png";
 
 interface Testimonial {
   image: string;
   name: string;
   title: string;
+  company: string;
   quote: string;
-  logo: string;
-  logoAlt: string;
 }
 
 const testimonials: Testimonial[] = [
@@ -18,17 +15,15 @@ const testimonials: Testimonial[] = [
     image: melanieLucero,
     name: "Melanie Lucero",
     title: "Director of Sales Optimization",
+    company: "Bally's",
     quote: "A Game Changer",
-    logo: ballysLogo,
-    logoAlt: "Bally's",
   },
   {
     image: kevinHoff,
     name: "Kevin Hoff",
-    title: "CEO of Classroom Composers",
+    title: "CEO",
+    company: "Classroom Composers",
     quote: "Exhibitors.ai gave us a clear, repeatable trade show process and helped drive a 50% increase in sales after the event.",
-    logo: classroomComposersLogo,
-    logoAlt: "Classroom Composers",
   },
 ];
 
@@ -72,13 +67,8 @@ const TestimonialCarousel = () => {
             {current.name}
           </p>
           <p className="text-primary-foreground/70 text-sm md:text-base">
-            {current.title}
+            {current.title}, {current.company}
           </p>
-          <img
-            src={current.logo}
-            alt={current.logoAlt}
-            className="h-6 md:h-8 object-contain mt-2 mx-auto md:mx-0"
-          />
         </div>
       </div>
 
