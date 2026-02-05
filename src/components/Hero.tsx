@@ -1,8 +1,5 @@
-import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-exhibition.jpg";
-import melanieLucero from "@/assets/melanie-lucero.jpg";
-import ballysLogo from "@/assets/logos/ballys-logo.png";
-
+import TestimonialCarousel from "@/components/TestimonialCarousel";
 const Hero = () => {
   return <section className="relative min-h-[94vh] flex items-center justify-center bg-gradient-hero overflow-hidden pt-20 md:pt-0">
       {/* Background Image with Overlay */}
@@ -31,24 +28,8 @@ const Hero = () => {
           
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-4xl mx-auto leading-relaxed bg-pink-200/40 backdrop-blur-md px-6 py-4 rounded-xl border border-pink-300/30 shadow-lg">Turns every booth conversation into a personalized sales engagement—in seconds.</p>
           
-          {/* Melanie Lucero */}
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 mt-12 md:mt-16">
-            <img 
-              src={melanieLucero} 
-              alt="Melanie Lucero" 
-              className="w-20 h-20 md:w-32 md:h-32 rounded-full object-cover border-4 border-pink-300 shadow-lg"
-            />
-            <div className="text-center md:text-left">
-              <p className="text-primary-foreground font-semibold italic text-xl md:text-3xl mb-2 md:mb-3">"A Game Changer"</p>
-              <p className="text-primary-foreground font-medium text-base md:text-lg">Melanie Lucero</p>
-              <p className="text-primary-foreground/70 text-sm md:text-base">Director of Sales Optimization</p>
-              <img 
-                src={ballysLogo} 
-                alt="Bally's" 
-                className="h-6 md:h-8 object-contain mt-2 mx-auto md:mx-0"
-              />
-            </div>
-          </div>
+          {/* Testimonial Carousel */}
+          <TestimonialCarousel />
         </div>
       </div>
 
