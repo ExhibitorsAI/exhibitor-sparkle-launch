@@ -64,8 +64,8 @@ const TestimonialCarousel = () => {
             className="w-20 h-20 md:w-32 md:h-32 rounded-full object-cover border-4 border-pink-300 shadow-lg"
           />
         </div>
-        <div className="text-center md:text-left w-full md:w-80 min-h-[140px] md:min-h-[160px] flex flex-col justify-center">
-          <p className="text-primary-foreground font-semibold italic text-lg md:text-2xl mb-2 md:mb-3 line-clamp-3">
+        <div className="text-center md:text-left w-full md:w-96 min-h-[160px] md:min-h-[180px] flex flex-col justify-center">
+          <p className="text-primary-foreground font-semibold italic text-lg md:text-xl mb-2 md:mb-3">
             "{current.quote}"
           </p>
           <p className="text-primary-foreground font-medium text-base md:text-lg">
