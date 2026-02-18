@@ -8,7 +8,7 @@ const ExampleSection = () => {
         <ScrollAnimation>
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Be the first exhibitor to engage your top prospects
+              Within minutes — Send personalized sales engagement
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
               Sales personalization at scale
