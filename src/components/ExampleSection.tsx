@@ -1,5 +1,5 @@
 import { ScrollAnimation } from "@/hooks/use-scroll-animation";
-import productShowcase from "@/assets/product-showcase.png";
+import ProductShowcase from "./ProductShowcase";
 
 const ExampleSection = () => {
   return (
@@ -17,13 +17,7 @@ const ExampleSection = () => {
         </ScrollAnimation>
 
         <ScrollAnimation delay={200}>
-          <div className="max-w-5xl mx-auto">
-            <img
-              src={productShowcase}
-              alt="AI Message Generator showing lead selection, personalized email follow-ups, LinkedIn messages, and lead details"
-              className="w-full rounded-2xl shadow-2xl border border-border/20"
-            />
-          </div>
+          <ProductShowcase />
         </ScrollAnimation>
       </div>
     </section>
