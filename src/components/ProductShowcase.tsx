@@ -3,7 +3,7 @@ import { Mail, Linkedin, Search, ChevronDown, Clock, Send, Copy, Sparkles } from
 const leads = [
   { name: "Andrew Walker", company: "Walker Digital", title: "VP of Development", badge: "Hot Leads", badgeColor: "bg-red-500" },
   { name: "Ashley Huft", company: "Life Time", title: "Membership Concierge", badge: "Warm Leads", badgeColor: "bg-orange-400" },
-  { name: "Sarah Chen", company: "Stripe", title: "Head of Partnerships", badge: "Hot Leads", badgeColor: "bg-red-500" },
+  { name: "Sarah Chen", company: "Stripe", title: "Head of Partnerships", badge: "Partner", badgeColor: "bg-purple-500" },
   { name: "Marcus Johnson", company: "Datadog", title: "Sales Director", badge: "Cold Leads", badgeColor: "bg-blue-500" },
 ];
 
