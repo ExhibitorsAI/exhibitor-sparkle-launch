@@ -1,110 +1,153 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import michaelHoffman from "@/assets/michael-hoffman.png";
 import melanieLucero from "@/assets/melanie-lucero.jpg";
-import kevinHoff from "@/assets/kevin-hoff.png";
+import { ScrollAnimation } from "@/hooks/use-scroll-animation";
 
-interface Testimonial {
-  image: string;
+interface TestimonialItem {
   name: string;
   title: string;
   company: string;
   quote: string;
-  borderColor: string;
+  image: string;
 }
 
-const testimonials: Testimonial[] = [
+const testimonials: TestimonialItem[] = [
   {
-    image: melanieLucero,
+    name: "Michael Hoffman",
+    title: "CEO",
+    company: "Gather Voices",
+    quote:
+      "We know that trade shows are a key sales channel today. But only if you follow-up with your leads! B2B sellers walk away from events with a long list of leads, only to squander the opportunities by not following-up quickly enough. Exhibitors.ai is here to solve this problem, and it will be a boon to the whole events industry.",
+    image: michaelHoffman,
+  },
+  {
     name: "Melanie Lucero",
     title: "Director of Sales Optimization",
     company: "Bally's",
-    quote: "A Game Changer",
-    borderColor: "border-pink-300",
-  },
-  {
-    image: kevinHoff,
-    name: "Kevin Hoff",
-    title: "CEO",
-    company: "Classroom Composers",
-    quote: "Exhibitors.ai gave us a clear, repeatable trade show process and helped drive a 50% increase in sales after the event.",
-    borderColor: "border-red-500",
+    quote: "A game changer.",
+    image: melanieLucero,
   },
 ];
 
+/**
+ * Desktop: static grid — all testimonials visible side-by-side (up to 3 columns).
+ * Mobile: native horizontal scroll-snap with dots that scroll to the selected slide.
+ */
 const TestimonialCarousel = () => {
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [displayedTestimonial, setDisplayedTestimonial] = useState(testimonials[0]);
-  const [isAnimating, setIsAnimating] = useState(false);
+  const scrollerRef = useRef<HTMLDivElement>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
-    const interval = setInterval(() => {
-      setIsAnimating(true);
-      setTimeout(() => {
-        const nextIndex = (currentIndex + 1) % testimonials.length;
-        setCurrentIndex(nextIndex);
-        setDisplayedTestimonial(testimonials[nextIndex]);
-        setTimeout(() => {
-          setIsAnimating(false);
-        }, 50);
-      }, 300);
-    }, 6000);
+    const el = scrollerRef.current;
+    if (!el) return;
+    const onScroll = () => {
+      const slideWidth = el.clientWidth;
+      if (slideWidth === 0) return;
+      const idx = Math.round(el.scrollLeft / slideWidth);
+      setActiveIndex(Math.max(0, Math.min(testimonials.length - 1, idx)));
+    };
+    el.addEventListener("scroll", onScroll, { passive: true });
+    return () => el.removeEventListener("scroll", onScroll);
+  }, []);
 
-    return () => clearInterval(interval);
-  }, [currentIndex]);
+  const scrollToIndex = (idx: number) => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    el.scrollTo({ left: idx * el.clientWidth, behavior: "smooth" });
+  };
 
   return (
-    <div className="mt-12 md:mt-16">
-      <div
-        className={`flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 transition-all duration-300 ${
-          isAnimating ? "opacity-0 translate-y-2" : "opacity-100 translate-y-0"
-        }`}
-      >
-        <div className="flex-shrink-0">
-          <img
-            src={displayedTestimonial.image}
-            alt={displayedTestimonial.name}
-            className={`w-20 h-20 md:w-32 md:h-32 rounded-full object-cover border-4 shadow-lg ${displayedTestimonial.borderColor}`}
-          />
-        </div>
-        <div className="text-center md:text-left w-full md:w-96 min-h-[160px] md:min-h-[180px] flex flex-col justify-center">
-          <p className="text-primary-foreground font-semibold italic text-lg md:text-xl mb-2 md:mb-3">
-            "{displayedTestimonial.quote}"
-          </p>
-          <p className="text-primary-foreground font-medium text-base md:text-lg">
-            {displayedTestimonial.name}
-          </p>
-          <p className="text-primary-foreground/70 text-sm md:text-base">
-            {displayedTestimonial.title}, {displayedTestimonial.company}
-          </p>
-        </div>
-      </div>
+    <section className="py-20 px-6 bg-background">
+      <div className="max-w-6xl mx-auto">
+        <ScrollAnimation>
+          <div className="text-center mb-12">
+            <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-primary mb-3">
+              What Exhibitors Say
+            </div>
+            <h2 className="font-serif text-3xl md:text-[44px] font-light leading-[1.15] tracking-[-0.01em] text-foreground">
+              Trusted by trade show professionals
+            </h2>
+          </div>
+        </ScrollAnimation>
 
-      {/* Dots Indicator */}
-      <div className="flex justify-center gap-2 mt-4">
-        {testimonials.map((_, index) => (
-          <button
-            key={index}
-            onClick={() => {
-              if (index !== currentIndex) {
-                setIsAnimating(true);
-                setTimeout(() => {
-                  setCurrentIndex(index);
-                  setDisplayedTestimonial(testimonials[index]);
-                  setTimeout(() => {
-                    setIsAnimating(false);
-                  }, 50);
-                }, 300);
-              }
-            }}
-            className={`w-2 h-2 rounded-full transition-all duration-300 ${
-              index === currentIndex
-                ? "bg-primary-foreground w-6"
-                : "bg-primary-foreground/40 hover:bg-primary-foreground/60"
-            }`}
-            aria-label={`Go to testimonial ${index + 1}`}
-          />
-        ))}
+        <ScrollAnimation delay={150}>
+          {/* Mobile: horizontal scroll-snap. Desktop: plain grid. */}
+          {/*
+            TODO: switch desktop grid to `lg:grid-cols-3` when we have a
+            third testimonial. Flagged in questions-for-michel.md.
+            Current: 2 cards, 2-col centered on desktop.
+          */}
+          <div
+            ref={scrollerRef}
+            className="
+              flex md:grid md:grid-cols-2
+              gap-5 md:gap-6
+              overflow-x-auto md:overflow-visible
+              snap-x snap-mandatory md:snap-none
+              -mx-6 px-6 md:mx-0 md:px-0
+              scrollbar-hide
+              md:max-w-3xl md:mx-auto
+            "
+            style={{ scrollbarWidth: "none" }}
+          >
+            {testimonials.map((t) => (
+              <div
+                key={t.name}
+                className="flex-shrink-0 w-full md:w-auto snap-center"
+              >
+                <div
+                  className="h-full bg-card rounded-[12px] p-7 border"
+                  style={{ borderColor: "var(--border-light)" }}
+                >
+                  <div
+                    className="text-sm mb-4 tracking-[2px]"
+                    style={{ color: "var(--clay)" }}
+                  >
+                    ★★★★★
+                  </div>
+                  <p className="font-serif italic text-[15px] leading-[1.7] text-ink-secondary mb-6">
+                    "{t.quote}"
+                  </p>
+                  <div className="flex items-center gap-3">
+                    <img
+                      src={t.image}
+                      alt={t.name}
+                      className="w-11 h-11 rounded-full object-cover flex-shrink-0"
+                    />
+                    <div>
+                      <div className="text-sm font-medium text-foreground">
+                        {t.name}
+                      </div>
+                      <div className="text-[11px] text-ink-muted">
+                        {t.title} &mdash; {t.company}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </ScrollAnimation>
+
+        {/* Dots — only visible on mobile since desktop shows all slides */}
+        <div className="flex justify-center gap-2 mt-8 md:hidden">
+          {testimonials.map((_, idx) => (
+            <button
+              key={idx}
+              onClick={() => scrollToIndex(idx)}
+              className="rounded-full transition-all duration-200"
+              style={{
+                width: idx === activeIndex ? "24px" : "8px",
+                height: "8px",
+                background:
+                  idx === activeIndex ? "var(--ink)" : "var(--border)",
+              }}
+              aria-label={`Go to testimonial ${idx + 1}`}
+            />
+          ))}
+        </div>
       </div>
-    </div>
+    </section>
   );
 };
 

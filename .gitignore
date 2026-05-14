@@ -12,6 +12,14 @@ dist
 dist-ssr
 *.local
 
+# Environment variables — keep secrets out of git.
+# VITE_-prefixed vars are inlined into the client bundle and not secret,
+# but gitignoring .env prevents accidental commits of SUPABASE_SERVICE_ROLE_KEY
+# or other server-side secrets if they're ever added here.
+.env
+.env.*
+!.env.example
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

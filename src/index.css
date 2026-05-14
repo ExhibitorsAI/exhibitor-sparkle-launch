@@ -1,125 +1,59 @@
+/*
+ * Import Exhibitors.ai design system tokens from the shared package.
+ * Single source of truth: https://github.com/Exhibitors-AI/DesignSystem
+ */
+@import "@exhibitors-ai/design-system/tokens.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
-
+/*
+ * shadcn-style semantic tokens in HSL-triplet format so `hsl(var(--primary))`
+ * works throughout the Tailwind config. Values below mirror the design-system
+ * palette (teal primary, warm cream background, ink-on-cream text).
+ */
 @layer base {
   :root {
-    /* Exhibitors.ai Brand Colors */
-    --background: 214 100% 98%; /* #F6FAFE */
-    --foreground: 244 100% 25%; /* #000081 */
+    --background: 40 33% 97%;        /* #faf8f4  bg-page */
+    --foreground: 0 0% 10%;          /* #1a1a1a  ink */
 
-    --card: 0 0% 100%;
-    --card-foreground: 244 100% 25%;
+    --card: 0 0% 100%;               /* #ffffff */
+    --card-foreground: 0 0% 10%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 244 100% 25%;
+    --popover-foreground: 0 0% 10%;
 
-    --primary: 248 69% 47%; /* #4128C5 */
+    --primary: 173 58% 39%;          /* #2a9d8f  teal */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 281 100% 84%; /* #D6BAFF */
-    --secondary-foreground: 244 100% 25%;
+    --secondary: 36 42% 93%;         /* #f5efe6  bg-warm */
+    --secondary-foreground: 0 0% 10%;
 
-    --muted: 214 100% 95%;
-    --muted-foreground: 244 35% 55%;
+    --muted: 36 23% 96%;             /* #f7f5f1  bg-hover */
+    --muted-foreground: 0 0% 47%;    /* #777777  ink-muted */
 
-    --accent: 287 98% 75%; /* #D385FE */
-    --accent-foreground: 244 100% 25%;
+    --accent: 170 42% 92%;           /* #e0f3f0  primary-light */
+    --accent-foreground: 173 61% 30%;/* #1e7a6f  primary-dark */
 
-    --purple-light: 281 100% 84%; /* #D6BAFF */
-    --purple-medium: 287 98% 75%; /* #D385FE */
-    --purple-blue: 240 100% 75%; /* #8484FF */
-    --brand-primary: 248 69% 47%; /* #4128C5 */
+    --destructive: 0 50% 54%;        /* #c25050  error */
+    --destructive-foreground: 0 0% 100%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --border: 35 23% 85%;            /* #e0dbd2 */
+    --input: 35 23% 85%;
+    --ring: 173 58% 39%;
 
-    --border: 214 100% 90%;
-    --input: 214 100% 95%;
-    --ring: 248 69% 47%;
+    --radius: 0.5rem;                /* 8px = radius-md */
 
-    /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--purple-blue)));
-    --gradient-card: linear-gradient(180deg, hsl(var(--background)), hsl(var(--secondary)));
-    --gradient-accent: linear-gradient(90deg, hsl(var(--accent)), hsl(var(--purple-blue)));
-    --gradient-white: linear-gradient(135deg, hsl(0 0% 100%), hsl(0 0% 95%));
-
-    /* Shadows */
-    --shadow-glow: 0 0 40px hsl(var(--primary) / 0.3);
-    --shadow-elegant: 0 10px 30px -10px hsl(var(--primary) / 0.2);
-
-    --radius: 0.5rem;
-
-    --sidebar-background: 0 0% 98%;
-
-    --sidebar-foreground: 240 5.3% 26.1%;
-
-    --sidebar-primary: 240 5.9% 10%;
-
-    --sidebar-primary-foreground: 0 0% 98%;
-
-    --sidebar-accent: 240 4.8% 95.9%;
-
-    --sidebar-accent-foreground: 240 5.9% 10%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 217.2 91.2% 59.8%;
-  }
-
-  .dark {
-    --background: 244 100% 8%;
-    --foreground: 214 100% 98%;
-
-    --card: 244 80% 12%;
-    --card-foreground: 214 100% 98%;
-
-    --popover: 244 80% 12%;
-    --popover-foreground: 214 100% 98%;
-
-    --primary: 287 98% 75%;
-    --primary-foreground: 244 100% 8%;
-
-    --secondary: 248 40% 20%;
-    --secondary-foreground: 214 100% 98%;
-
-    --muted: 248 40% 20%;
-    --muted-foreground: 214 50% 70%;
-
-    --accent: 240 100% 75%;
-    --accent-foreground: 244 100% 8%;
-
-    --purple-light: 281 60% 40%;
-    --purple-medium: 287 80% 60%;
-    --purple-blue: 240 80% 65%;
-    --brand-primary: 287 98% 75%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 248 40% 20%;
-    --input: 248 40% 20%;
-    --ring: 287 98% 75%;
-
-    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--purple-blue)));
-    --gradient-card: linear-gradient(180deg, hsl(var(--background)), hsl(var(--secondary)));
-    --gradient-accent: linear-gradient(90deg, hsl(var(--accent)), hsl(var(--purple-blue)));
-    --gradient-white: linear-gradient(135deg, hsl(0 0% 100%), hsl(0 0% 85%));
-
-    --shadow-glow: 0 0 40px hsl(var(--primary) / 0.4);
-    --shadow-elegant: 0 10px 30px -10px hsl(var(--primary) / 0.3);
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
+    /* Sidebar tokens (used by web-app pages: /leads, /admin) */
+    --sidebar-background: 0 0% 10%;
+    --sidebar-foreground: 0 0% 60%;
+    --sidebar-primary: 173 58% 39%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-accent: 0 0% 16%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 16%;
+    --sidebar-ring: 173 58% 39%;
   }
 }
 
@@ -133,6 +67,7 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 }

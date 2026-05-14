@@ -3,19 +3,21 @@ import ProductShowcase from "./ProductShowcase";
 
 const ExampleSection = () => {
   return (
-    <section id="examples" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
-      <div className="container mx-auto px-6">
+    <section id="examples" className="py-20 px-6 bg-background">
+      <div className="max-w-6xl mx-auto">
         <ScrollAnimation>
           <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Within minutes — Send personalized sales engagement
+            <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-primary mb-3">
+              The Platform
+            </div>
+            <h2 className="font-serif text-3xl md:text-[44px] font-light leading-[1.15] tracking-[-0.01em] text-foreground mb-4">
+              Built for trade show professionals
             </h2>
-            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Your unfair advantage after every show
+            <p className="text-[15px] text-ink-secondary max-w-lg mx-auto leading-[1.7]">
+              Your unfair advantage after every show.
             </p>
           </div>
         </ScrollAnimation>
-
         <ScrollAnimation delay={200}>
           <ProductShowcase />
         </ScrollAnimation>

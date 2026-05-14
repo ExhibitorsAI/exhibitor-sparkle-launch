@@ -126,23 +126,35 @@ const Auth = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background p-6">
-      <Card className="w-full max-w-md bg-gradient-card shadow-glow border-primary/20">
-        <CardHeader className="text-center">
-          <CardTitle className="text-3xl font-bold text-foreground">
-            {isLogin ? "Welcome Back" : "Create Account"}
+    <div
+      className="min-h-screen flex items-center justify-center p-6"
+      style={{ background: "var(--bg-warm)" }}
+    >
+      <Card
+        className="w-full max-w-md bg-card border"
+        style={{
+          borderColor: "var(--border-light)",
+          boxShadow: "var(--shadow-2)",
+        }}
+      >
+        <CardHeader className="text-center space-y-2 pb-6">
+          <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-primary">
+            {isLogin ? "Sign In" : "Sign Up"}
+          </div>
+          <CardTitle className="font-serif text-3xl md:text-[32px] font-light tracking-[-0.01em] text-foreground">
+            {isLogin ? "Welcome back." : "Create your account."}
           </CardTitle>
-          <CardDescription>
-            {isLogin 
-              ? "Sign in to access the admin panel" 
-              : "Sign up to get started"}
+          <CardDescription className="text-[14px] text-ink-secondary">
+            {isLogin
+              ? "Sign in to access the admin panel."
+              : "Sign up to join the beta."}
           </CardDescription>
         </CardHeader>
-        
+
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
-              <label className="block text-sm font-medium text-foreground mb-2">
+              <label className="block text-[12px] font-medium text-foreground mb-1.5">
                 Email
               </label>
               <Input
@@ -150,13 +162,14 @@ const Auth = () => {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@company.com"
+                className="h-10 bg-card border-border rounded-md focus-visible:ring-[3px] focus-visible:ring-[color:var(--primary-light)] focus-visible:border-primary focus-visible:ring-offset-0"
                 required
                 maxLength={255}
               />
             </div>
 
             <div>
-              <label className="block text-sm font-medium text-foreground mb-2">
+              <label className="block text-[12px] font-medium text-foreground mb-1.5">
                 Password
               </label>
               <Input
@@ -164,38 +177,44 @@ const Auth = () => {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
+                className="h-10 bg-card border-border rounded-md focus-visible:ring-[3px] focus-visible:ring-[color:var(--primary-light)] focus-visible:border-primary focus-visible:ring-offset-0"
                 required
                 minLength={8}
                 maxLength={100}
               />
             </div>
 
-            <Button 
-              type="submit" 
-              className="w-full"
+            <Button
+              type="submit"
+              size="lg"
+              className="w-full h-11 text-[14px] font-medium mt-2"
               disabled={isSubmitting}
             >
-              {isSubmitting 
-                ? (isLogin ? "Signing in..." : "Creating account...") 
-                : (isLogin ? "Sign In" : "Sign Up")}
+              {isSubmitting
+                ? isLogin
+                  ? "Signing in…"
+                  : "Creating account…"
+                : isLogin
+                ? "Sign In"
+                : "Sign Up"}
             </Button>
           </form>
 
           <div className="mt-6 text-center">
             <button
               onClick={() => setIsLogin(!isLogin)}
-              className="text-sm text-primary hover:underline"
+              className="text-[13px] text-primary hover:underline"
             >
-              {isLogin 
-                ? "Don't have an account? Sign up" 
+              {isLogin
+                ? "Don't have an account? Sign up"
                 : "Already have an account? Sign in"}
             </button>
           </div>
 
-          <div className="mt-4 text-center">
+          <div className="mt-3 text-center">
             <button
               onClick={() => navigate("/")}
-              className="text-sm text-muted-foreground hover:text-foreground"
+              className="text-[12px] text-ink-muted hover:text-foreground transition-colors"
             >
               ← Back to home
             </button>
